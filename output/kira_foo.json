@@ -99,211 +99,6 @@
     ]
   },
   {
-    "title": "Lazio Torino",
-    "category": "Lazio",
-    "logo": "https://cdn.img4every1.org/team/lazio/logo.webp",
-    "start_iso": "2026-11-28T17:00:00.000Z",
-    "end_iso": "2026-11-28T19:15:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/lazio-vs-torino",
-    "servers": [
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/lazio-vs-torino/4036",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Elche CF Atlético Madrid",
-    "category": "Elche CF",
-    "logo": "https://cdn.img4every1.org/team/elche-cf/logo.webp",
-    "start_iso": "2026-11-28T17:30:00.000Z",
-    "end_iso": "2026-11-28T19:45:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/elche-vs-atletico-madrid",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/elche-vs-atletico-madrid/4037",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/elche-vs-atletico-madrid/4038",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playerdee.top/alpha/elche-vs-atletico-madrid/4039",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Aston Villa Ipswich Town",
-    "category": "Aston Villa",
-    "logo": "https://cdn.img4every1.org/team/aston-villa/logo.webp",
-    "start_iso": "2026-11-28T17:30:00.000Z",
-    "end_iso": "2026-11-28T19:45:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/aston-villa-vs-ipswich-town",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/aston-villa-vs-ipswich-town/4040",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/aston-villa-vs-ipswich-town/4041",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/aston-villa-vs-ipswich-town/4042",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/aston-villa-vs-ipswich-town/4043",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/aston-villa-vs-ipswich-town/4044",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/aston-villa-vs-ipswich-town/4051",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playerdee.top/alpha/aston-villa-vs-ipswich-town/4052",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Eintracht Frankfurt Stuttgart",
-    "category": "Eintracht Frankfurt",
-    "logo": "https://cdn.img4every1.org/team/eintracht-frankfurt/logo.webp",
-    "start_iso": "2026-11-28T17:30:00.000Z",
-    "end_iso": "2026-11-28T19:45:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-stuttgart",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/eintracht-frankfurt-vs-stuttgart/4022",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/eintracht-frankfurt-vs-stuttgart/4023",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Academico Viseu Alverca",
-    "category": "Academico Viseu",
-    "logo": "https://cdn.img4every1.org/team/academico-viseu/logo.webp",
-    "start_iso": "2026-11-28T18:00:00.000Z",
-    "end_iso": "2026-11-28T20:15:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/academico-viseu-vs-alverca",
-    "servers": [
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/academico-viseu-vs-alverca/4045",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
     "title": "PSG Lorient",
     "category": "PSG",
     "logo": "https://cdn.img4every1.org/team/psg/logo.webp",
@@ -311,7 +106,7 @@
     "end_iso": "2026-11-28T22:00:00.000Z",
     "date": "Saturday, 28 November 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/psg-vs-lorient",
     "servers": [
       {
@@ -333,6 +128,16 @@
           "ads": "2",
           "language": "Portuguese"
         }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/psg-vs-lorient/4058",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
       }
     ]
   },
@@ -344,7 +149,7 @@
     "end_iso": "2026-11-28T22:00:00.000Z",
     "date": "Saturday, 28 November 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/inter-milan-vs-genoa",
     "servers": [
       {
@@ -377,7 +182,7 @@
     "end_iso": "2026-11-28T22:15:00.000Z",
     "date": "Saturday, 28 November 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/real-madrid-vs-alaves",
     "servers": [
       {
@@ -440,7 +245,7 @@
     "end_iso": "2026-11-28T22:45:00.000Z",
     "date": "Saturday, 28 November 2026",
     "time": "22:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/vitoria-guimaraes-vs-estrela",
     "servers": []
   },
@@ -516,18 +321,6 @@
     ]
   },
   {
-    "title": "Olympique Marseille Auxerre",
-    "category": "Olympique Marseille",
-    "logo": "https://cdn.img4every1.org/team/olympique-marseille/logo.webp",
-    "start_iso": "2026-11-29T14:00:00.000Z",
-    "end_iso": "2026-11-29T16:05:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/olympique-marseille-vs-auxerre",
-    "servers": []
-  },
-  {
     "title": "Napoli Sassuolo",
     "category": "Napoli",
     "logo": "https://cdn.img4every1.org/team/napoli/logo.webp",
@@ -537,6 +330,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/napoli-vs-sassuolo",
+    "servers": []
+  },
+  {
+    "title": "Olympique Marseille Auxerre",
+    "category": "Olympique Marseille",
+    "logo": "https://cdn.img4every1.org/team/olympique-marseille/logo.webp",
+    "start_iso": "2026-11-29T14:00:00.000Z",
+    "end_iso": "2026-11-29T16:05:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/olympique-marseille-vs-auxerre",
     "servers": []
   },
   {
@@ -719,18 +524,6 @@
     "servers": []
   },
   {
-    "title": "Olympique Lyonnais AS Monaco",
-    "category": "Olympique Lyonnais",
-    "logo": "https://cdn.img4every1.org/team/olympique-lyonnais/logo.webp",
-    "start_iso": "2026-11-29T19:45:00.000Z",
-    "end_iso": "2026-11-29T21:50:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "21:45",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/ol-lyon-vs-monaco",
-    "servers": []
-  },
-  {
     "title": "Como Juventus",
     "category": "Como",
     "logo": "https://cdn.img4every1.org/team/como/logo.webp",
@@ -740,6 +533,18 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/como-vs-juventus",
+    "servers": []
+  },
+  {
+    "title": "Olympique Lyonnais AS Monaco",
+    "category": "Olympique Lyonnais",
+    "logo": "https://cdn.img4every1.org/team/olympique-lyonnais/logo.webp",
+    "start_iso": "2026-11-29T19:45:00.000Z",
+    "end_iso": "2026-11-29T21:50:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/ol-lyon-vs-monaco",
     "servers": []
   },
   {

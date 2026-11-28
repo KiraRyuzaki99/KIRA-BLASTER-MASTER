@@ -99,157 +99,6 @@
     ]
   },
   {
-    "title": "PSG Lorient",
-    "category": "PSG",
-    "logo": "https://cdn.img4every1.org/team/psg/logo.webp",
-    "start_iso": "2026-11-28T19:45:00.000Z",
-    "end_iso": "2026-11-28T22:00:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "21:45",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/psg-vs-lorient",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/psg-vs-lorient/4048",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/psg-vs-lorient/4049",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/psg-vs-lorient/4058",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Inter Milan Genoa",
-    "category": "Inter Milan",
-    "logo": "https://cdn.img4every1.org/team/inter-milan/logo.webp",
-    "start_iso": "2026-11-28T19:45:00.000Z",
-    "end_iso": "2026-11-28T22:00:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "21:45",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/inter-milan-vs-genoa",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/inter-milan-vs-genoa/4046",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "SD",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Italiano",
-        "url": "https://playerdee.top/alpha/inter-milan-vs-genoa/4047",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Italiano"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Real Madrid Deportivo Alavés",
-    "category": "Real Madrid",
-    "logo": "https://cdn.img4every1.org/team/real-madrid/logo.webp",
-    "start_iso": "2026-11-28T20:00:00.000Z",
-    "end_iso": "2026-11-28T22:15:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "22:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/real-madrid-vs-alaves",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-alaves/4053",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-alaves/4054",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-alaves/4055",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-alaves/4056",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-alaves/4057",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Vitória Guimarães Estrela",
-    "category": "Vitória Guimarães",
-    "logo": "https://cdn.img4every1.org/team/vitoria-guimaraes/logo.webp",
-    "start_iso": "2026-11-28T20:30:00.000Z",
-    "end_iso": "2026-11-28T22:45:00.000Z",
-    "date": "Saturday, 28 November 2026",
-    "time": "22:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/vitoria-guimaraes-vs-estrela",
-    "servers": []
-  },
-  {
     "title": "Fiorentina Udinese",
     "category": "Fiorentina",
     "logo": "https://cdn.img4every1.org/team/fiorentina/logo.webp",
@@ -500,6 +349,78 @@
     "servers": []
   },
   {
+    "title": "Miami Dolphins New York Jets",
+    "category": "Miami Dolphins",
+    "logo": "https://cdn.img4every1.org/team/miami-dolphins/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/miami-dolphins-vs-jets",
+    "servers": []
+  },
+  {
+    "title": "Minnesota Vikings Atlanta Falcons",
+    "category": "Minnesota Vikings",
+    "logo": "https://cdn.img4every1.org/team/minnesota-vikings/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/minnesota-vikings-vs-falcons",
+    "servers": []
+  },
+  {
+    "title": "Tennessee Titans Jacksonville Jaguars",
+    "category": "Tennessee Titans",
+    "logo": "https://cdn.img4every1.org/team/tennessee-titans/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/titans-vs-jaguars",
+    "servers": []
+  },
+  {
+    "title": "Baltimore Ravens Houston Texans",
+    "category": "Baltimore Ravens",
+    "logo": "https://cdn.img4every1.org/team/baltimore-ravens/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/ravens-vs-texans",
+    "servers": []
+  },
+  {
+    "title": "New Orleans Saints Cincinnati Bengals",
+    "category": "New Orleans Saints",
+    "logo": "https://cdn.img4every1.org/team/new-orleans-saints/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/saints-vs-bengals",
+    "servers": []
+  },
+  {
+    "title": "New York Giants Indianapolis Colts",
+    "category": "New York Giants",
+    "logo": "https://cdn.img4every1.org/team/new-york-giants/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/giants-vs-colts",
+    "servers": []
+  },
+  {
     "title": "Gil Vicente Estoril",
     "category": "Gil Vicente",
     "logo": "https://cdn.img4every1.org/team/gil-vicente/logo.webp",
@@ -569,6 +490,30 @@
     "time": "22:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/porto-vs-sporting-cp",
+    "servers": []
+  },
+  {
+    "title": "Los Angeles Chargers New England Patriots",
+    "category": "Los Angeles Chargers",
+    "logo": "https://cdn.img4every1.org/team/los-angeles-chargers/logo.webp",
+    "start_iso": "2026-11-29T21:05:00.000Z",
+    "end_iso": "2026-11-30T00:15:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "23:05",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/chargers-vs-patriots",
+    "servers": []
+  },
+  {
+    "title": "Seattle Seahawks San Francisco 49ers",
+    "category": "Seattle Seahawks",
+    "logo": "https://cdn.img4every1.org/team/seattle-seahawks/logo.webp",
+    "start_iso": "2026-11-29T21:25:00.000Z",
+    "end_iso": "2026-11-30T00:35:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "23:25",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/seahawks-vs-49ers",
     "servers": []
   },
   {

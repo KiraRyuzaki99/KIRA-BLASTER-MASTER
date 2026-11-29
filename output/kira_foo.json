@@ -1,28 +1,5 @@
 [
   {
-    "title": "Motogp Valencia MotoGP",
-    "category": "Motogp Valencia",
-    "logo": "https://cdn.img4every1.org/league/motogp-streams/logo.webp",
-    "start_iso": "2026-11-27T08:00:00.000Z",
-    "end_iso": "2026-11-29T16:00:00.000Z",
-    "date": "Friday, 27 November 2026",
-    "time": "10:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/motogp-valencia",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/motogp-valencia/3974",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "f1 Qatar Grand Prix Formula 1",
     "category": "f1 Qatar Grand Prix",
     "logo": "https://cdn.img4every1.org/league/formula-1-live-stream/logo.webp",
@@ -111,290 +88,6 @@
     "servers": []
   },
   {
-    "title": "Argentina Scotland",
-    "category": "Argentina",
-    "logo": "https://cdn.img4every1.org/team/argentina/logo.webp",
-    "start_iso": "2026-11-29T13:10:00.000Z",
-    "end_iso": "2026-11-29T15:25:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "15:10",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/scotland-vs-argentina",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/scotland-vs-argentina/3980",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Olympique Marseille Auxerre",
-    "category": "Olympique Marseille",
-    "logo": "https://cdn.img4every1.org/team/olympique-marseille/logo.webp",
-    "start_iso": "2026-11-29T14:00:00.000Z",
-    "end_iso": "2026-11-29T16:05:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/olympique-marseille-vs-auxerre",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/olympique-marseille-vs-auxerre/4072",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playerdee.top/alpha/olympique-marseille-vs-auxerre/4073",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Napoli Sassuolo",
-    "category": "Napoli",
-    "logo": "https://cdn.img4every1.org/team/napoli/logo.webp",
-    "start_iso": "2026-11-29T14:00:00.000Z",
-    "end_iso": "2026-11-29T16:05:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/napoli-vs-sassuolo",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/napoli-vs-sassuolo/4071",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Fulham AFC Bournemouth",
-    "category": "Fulham",
-    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
-    "start_iso": "2026-11-29T14:05:00.000Z",
-    "end_iso": "2026-11-29T16:10:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:05",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/fulham-vs-bournemouth",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/fulham-vs-bournemouth/4075",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/fulham-vs-bournemouth/4079",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playerdee.top/alpha/fulham-vs-bournemouth/4084",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Newcastle United Brighton & Hove Albion",
-    "category": "Newcastle United",
-    "logo": "https://cdn.img4every1.org/team/newcastle-united/logo.webp",
-    "start_iso": "2026-11-29T14:05:00.000Z",
-    "end_iso": "2026-11-29T16:10:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:05",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/newcastle-vs-brighton",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/newcastle-vs-brighton/4077",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/newcastle-vs-brighton/4080",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/newcastle-vs-brighton/4083",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Hull City Crystal Palace",
-    "category": "Hull City",
-    "logo": "https://cdn.img4every1.org/team/hull-city/logo.webp",
-    "start_iso": "2026-11-29T14:05:00.000Z",
-    "end_iso": "2026-11-29T16:10:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:05",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/hull-city-vs-crystal-palace",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/hull-city-vs-crystal-palace/4076",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/hull-city-vs-crystal-palace/4082",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Sunderland Tottenham Hotspur",
-    "category": "Sunderland",
-    "logo": "https://cdn.img4every1.org/team/sunderland/logo.webp",
-    "start_iso": "2026-11-29T14:05:00.000Z",
-    "end_iso": "2026-11-29T16:10:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:05",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/sunderland-vs-tottenham-hotspur",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/sunderland-vs-tottenham-hotspur/4074",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/sunderland-vs-tottenham-hotspur/4081",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/sunderland-vs-tottenham-hotspur/4085",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/sunderland-vs-tottenham-hotspur/4086",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
-    "title": "RB Leipzig Freiburg",
-    "category": "RB Leipzig",
-    "logo": "https://cdn.img4every1.org/team/rb-leipzig/logo.webp",
-    "start_iso": "2026-11-29T14:30:00.000Z",
-    "end_iso": "2026-11-29T16:35:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "16:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/rb-leipzig-vs-freiburg",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/rb-leipzig-vs-freiburg/4087",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/rb-leipzig-vs-freiburg/4088",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
     "title": "FC Barcelona Deportivo La Coruña",
     "category": "FC Barcelona",
     "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
@@ -402,7 +95,7 @@
     "end_iso": "2026-11-29T17:20:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "17:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/barcelona-vs-deportivo-la-coruna",
     "servers": [
       {
@@ -465,7 +158,7 @@
     "end_iso": "2026-11-29T18:20:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "18:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/toulouse-vs-rennes",
     "servers": [
       {
@@ -498,7 +191,7 @@
     "end_iso": "2026-11-29T18:35:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "18:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/augsburg-vs-hoffenheim",
     "servers": [
       {
@@ -531,7 +224,7 @@
     "end_iso": "2026-11-29T18:35:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "18:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/arsenal-vs-manchester-city",
     "servers": [
       {
@@ -604,7 +297,7 @@
     "end_iso": "2026-11-29T18:55:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "18:40",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/france-vs-south-africa",
     "servers": [
       {
@@ -627,7 +320,7 @@
     "end_iso": "2026-11-29T19:05:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "19:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/roma-vs-monza",
     "servers": [
       {
@@ -803,18 +496,6 @@
     ]
   },
   {
-    "title": "Olympique Lyonnais AS Monaco",
-    "category": "Olympique Lyonnais",
-    "logo": "https://cdn.img4every1.org/team/olympique-lyonnais/logo.webp",
-    "start_iso": "2026-11-29T19:45:00.000Z",
-    "end_iso": "2026-11-29T21:50:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "21:45",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/ol-lyon-vs-monaco",
-    "servers": []
-  },
-  {
     "title": "Como Juventus",
     "category": "Como",
     "logo": "https://cdn.img4every1.org/team/como/logo.webp",
@@ -824,6 +505,18 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/como-vs-juventus",
+    "servers": []
+  },
+  {
+    "title": "Olympique Lyonnais AS Monaco",
+    "category": "Olympique Lyonnais",
+    "logo": "https://cdn.img4every1.org/team/olympique-lyonnais/logo.webp",
+    "start_iso": "2026-11-29T19:45:00.000Z",
+    "end_iso": "2026-11-29T21:50:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/ol-lyon-vs-monaco",
     "servers": []
   },
   {

@@ -88,231 +88,6 @@
     "servers": []
   },
   {
-    "title": "FC Barcelona Deportivo La Coruña",
-    "category": "FC Barcelona",
-    "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
-    "start_iso": "2026-11-29T15:15:00.000Z",
-    "end_iso": "2026-11-29T17:20:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "17:15",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/barcelona-vs-deportivo-la-coruna",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/barcelona-vs-deportivo-la-coruna/4093",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/barcelona-vs-deportivo-la-coruna/4094",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/barcelona-vs-deportivo-la-coruna/4095",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playerdee.top/alpha/barcelona-vs-deportivo-la-coruna/4096",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playerdee.top/alpha/barcelona-vs-deportivo-la-coruna/4097",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Toulouse Rennes",
-    "category": "Toulouse",
-    "logo": "https://cdn.img4every1.org/team/toulouse/logo.webp",
-    "start_iso": "2026-11-29T16:15:00.000Z",
-    "end_iso": "2026-11-29T18:20:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "18:15",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/toulouse-vs-rennes",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/toulouse-vs-rennes/4098",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playerdee.top/alpha/toulouse-vs-rennes/4099",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Augsburg Hoffenheim",
-    "category": "Augsburg",
-    "logo": "https://cdn.img4every1.org/team/augsburg/logo.webp",
-    "start_iso": "2026-11-29T16:30:00.000Z",
-    "end_iso": "2026-11-29T18:35:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "18:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/augsburg-vs-hoffenheim",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/augsburg-vs-hoffenheim/4091",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/augsburg-vs-hoffenheim/4092",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Arsenal Manchester City",
-    "category": "Arsenal",
-    "logo": "https://cdn.img4every1.org/team/arsenal/logo.webp",
-    "start_iso": "2026-11-29T16:30:00.000Z",
-    "end_iso": "2026-11-29T18:35:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "18:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/arsenal-vs-manchester-city",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/arsenal-vs-manchester-city/4078",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/arsenal-vs-manchester-city/4100",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/arsenal-vs-manchester-city/4101",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/arsenal-vs-manchester-city/4102",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/arsenal-vs-manchester-city/4103",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playerdee.top/alpha/arsenal-vs-manchester-city/4104",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
-    "title": "France South Africa",
-    "category": "France",
-    "logo": "https://cdn.img4every1.org/team/france/logo.webp",
-    "start_iso": "2026-11-29T16:40:00.000Z",
-    "end_iso": "2026-11-29T18:55:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "18:40",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/france-vs-south-africa",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/france-vs-south-africa/3981",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "AS Roma Monza",
     "category": "AS Roma",
     "logo": "https://cdn.img4every1.org/team/as-roma/logo.webp",
@@ -343,7 +118,7 @@
     "end_iso": "2026-11-29T19:35:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/celta-vigo-vs-villarreal",
     "servers": [
       {
@@ -386,9 +161,20 @@
     "end_iso": "2026-11-29T21:10:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/miami-dolphins-vs-jets",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/miami-dolphins-vs-jets/4111",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Minnesota Vikings Atlanta Falcons",
@@ -398,9 +184,20 @@
     "end_iso": "2026-11-29T21:10:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/minnesota-vikings-vs-falcons",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/minnesota-vikings-vs-falcons/4116",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Tennessee Titans Jacksonville Jaguars",
@@ -410,7 +207,7 @@
     "end_iso": "2026-11-29T21:10:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/titans-vs-jaguars",
     "servers": []
   },
@@ -422,32 +219,8 @@
     "end_iso": "2026-11-29T21:10:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/ravens-vs-texans",
-    "servers": []
-  },
-  {
-    "title": "New Orleans Saints Cincinnati Bengals",
-    "category": "New Orleans Saints",
-    "logo": "https://cdn.img4every1.org/team/new-orleans-saints/logo.webp",
-    "start_iso": "2026-11-29T18:00:00.000Z",
-    "end_iso": "2026-11-29T21:10:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "20:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/saints-vs-bengals",
-    "servers": []
-  },
-  {
-    "title": "New York Giants Indianapolis Colts",
-    "category": "New York Giants",
-    "logo": "https://cdn.img4every1.org/team/new-york-giants/logo.webp",
-    "start_iso": "2026-11-29T18:00:00.000Z",
-    "end_iso": "2026-11-29T21:10:00.000Z",
-    "date": "Sunday, 29 November 2026",
-    "time": "20:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/giants-vs-colts",
     "servers": []
   },
   {
@@ -458,8 +231,54 @@
     "end_iso": "2026-11-29T20:05:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/gil-vicente-vs-estoril",
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/gil-vicente-vs-estoril/4110",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
+  },
+  {
+    "title": "New Orleans Saints Cincinnati Bengals",
+    "category": "New Orleans Saints",
+    "logo": "https://cdn.img4every1.org/team/new-orleans-saints/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "live",
+    "event_url": "https://footystreams.pk/events/saints-vs-bengals",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/saints-vs-bengals/4117",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "New York Giants Indianapolis Colts",
+    "category": "New York Giants",
+    "logo": "https://cdn.img4every1.org/team/new-york-giants/logo.webp",
+    "start_iso": "2026-11-29T18:00:00.000Z",
+    "end_iso": "2026-11-29T21:10:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "20:00",
+    "status": "live",
+    "event_url": "https://footystreams.pk/events/giants-vs-colts",
     "servers": []
   },
   {
@@ -470,7 +289,7 @@
     "end_iso": "2026-11-29T20:35:00.000Z",
     "date": "Sunday, 29 November 2026",
     "time": "20:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/borussia-dortmund-vs-bayer-leverkusen",
     "servers": [
       {
@@ -484,8 +303,18 @@
         }
       },
       {
-        "label": "Deutsch",
+        "label": "English",
         "url": "https://playerdee.top/alpha/borussia-dortmund-vs-bayer-leverkusen/4090",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Deutsch",
+        "url": "https://playerdee.top/alpha/borussia-dortmund-vs-bayer-leverkusen/4113",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -505,7 +334,18 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/como-vs-juventus",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/como-vs-juventus/4112",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Olympique Lyonnais AS Monaco",
@@ -517,7 +357,28 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/ol-lyon-vs-monaco",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/ol-lyon-vs-monaco/4114",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/ol-lyon-vs-monaco/4115",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Real Sociedad Sevilla",
@@ -529,7 +390,38 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/real-sociedad-vs-sevilla",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/real-sociedad-vs-sevilla/4118",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/real-sociedad-vs-sevilla/4119",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/real-sociedad-vs-sevilla/4120",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Porto Sporting CP",
@@ -541,7 +433,18 @@
     "time": "22:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/porto-vs-sporting-cp",
-    "servers": []
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/porto-vs-sporting-cp/4121",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Los Angeles Chargers New England Patriots",
@@ -565,6 +468,125 @@
     "time": "23:25",
     "status": "next",
     "event_url": "https://footystreams.pk/events/seahawks-vs-49ers",
+    "servers": []
+  },
+  {
+    "title": "Washington Commanders Arizona Cardinals",
+    "category": "Washington Commanders",
+    "logo": "https://cdn.img4every1.org/team/washington-commanders/logo.webp",
+    "start_iso": "2026-11-29T21:25:00.000Z",
+    "end_iso": "2026-11-30T00:35:00.000Z",
+    "date": "Sunday, 29 November 2026",
+    "time": "23:25",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/commanders-vs-cardinals",
+    "servers": []
+  },
+  {
+    "title": "Las Vegas Raiders Cleveland Browns",
+    "category": "Las Vegas Raiders",
+    "logo": "https://cdn.img4every1.org/team/las-vegas-raiders/logo.webp",
+    "start_iso": "2026-11-30T01:20:00.000Z",
+    "end_iso": "2026-11-30T04:30:00.000Z",
+    "date": "Monday, 30 November 2026",
+    "time": "03:20",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/las-vegas-raiders-vs-cleveland-browns",
+    "servers": []
+  },
+  {
+    "title": "Punjab FC NorthEast United",
+    "category": "Punjab FC",
+    "logo": "https://cdn.img4every1.org/team/punjab-fc/logo.webp",
+    "start_iso": "2026-11-30T14:00:00.000Z",
+    "end_iso": "2026-11-30T16:05:00.000Z",
+    "date": "Monday, 30 November 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/punjab-vs-northeast-united",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/punjab-vs-northeast-united/4122",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Atalanta Lecce",
+    "category": "Atalanta",
+    "logo": "https://cdn.img4every1.org/team/atalanta/logo.webp",
+    "start_iso": "2026-11-30T17:30:00.000Z",
+    "end_iso": "2026-11-30T19:35:00.000Z",
+    "date": "Monday, 30 November 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/atalanta-vs-lecce",
+    "servers": []
+  },
+  {
+    "title": "AC Milan Cagliari",
+    "category": "AC Milan",
+    "logo": "https://cdn.img4every1.org/team/ac-milan/logo.webp",
+    "start_iso": "2026-11-30T19:45:00.000Z",
+    "end_iso": "2026-11-30T21:50:00.000Z",
+    "date": "Monday, 30 November 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/milan-vs-cagliari",
+    "servers": []
+  },
+  {
+    "title": "Getafe Espanyol",
+    "category": "Getafe",
+    "logo": "https://cdn.img4every1.org/team/getafe/logo.webp",
+    "start_iso": "2026-11-30T20:00:00.000Z",
+    "end_iso": "2026-11-30T22:05:00.000Z",
+    "date": "Monday, 30 November 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/getafe-vs-espanyol",
+    "servers": []
+  },
+  {
+    "title": "Benfica Famalicão",
+    "category": "Benfica",
+    "logo": "https://cdn.img4every1.org/team/benfica/logo.webp",
+    "start_iso": "2026-11-30T20:15:00.000Z",
+    "end_iso": "2026-11-30T22:20:00.000Z",
+    "date": "Monday, 30 November 2026",
+    "time": "22:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/benfica-vs-famalicao",
+    "servers": []
+  },
+  {
+    "title": "Casa Pia Sporting Braga",
+    "category": "Casa Pia",
+    "logo": "https://cdn.img4every1.org/team/casa-pia/logo.webp",
+    "start_iso": "2026-11-30T20:15:00.000Z",
+    "end_iso": "2026-11-30T22:20:00.000Z",
+    "date": "Monday, 30 November 2026",
+    "time": "22:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/casa-pia-vs-sporting-braga",
+    "servers": []
+  },
+  {
+    "title": "Carolina Panthers Tampa Bay Buccaneers",
+    "category": "Carolina Panthers",
+    "logo": "https://cdn.img4every1.org/team/carolina-panthers/logo.webp",
+    "start_iso": "2026-12-01T01:15:00.000Z",
+    "end_iso": "2026-12-01T04:25:00.000Z",
+    "date": "Tuesday, 01 December 2026",
+    "time": "03:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/panthers-vs-buccaneers",
     "servers": []
   },
   {
@@ -601,6 +623,42 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/arsenal-vs-brentford",
+    "servers": []
+  },
+  {
+    "title": "Kansas City Chiefs Los Angeles Rams",
+    "category": "Kansas City Chiefs",
+    "logo": "https://cdn.img4every1.org/team/kansas-city-chiefs/logo.webp",
+    "start_iso": "2026-12-04T01:15:00.000Z",
+    "end_iso": "2026-12-04T04:25:00.000Z",
+    "date": "Friday, 04 December 2026",
+    "time": "03:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/chiefs-vs-rams",
+    "servers": []
+  },
+  {
+    "title": "Bengaluru SC Delhi",
+    "category": "Bengaluru",
+    "logo": "https://cdn.img4every1.org/team/bengaluru/logo.webp",
+    "start_iso": "2026-12-04T11:30:00.000Z",
+    "end_iso": "2026-12-04T13:35:00.000Z",
+    "date": "Friday, 04 December 2026",
+    "time": "13:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/bengaluru-vs-delhi",
+    "servers": []
+  },
+  {
+    "title": "East Bengal Punjab FC",
+    "category": "East Bengal",
+    "logo": "https://cdn.img4every1.org/team/east-bengal/logo.webp",
+    "start_iso": "2026-12-04T14:00:00.000Z",
+    "end_iso": "2026-12-04T16:05:00.000Z",
+    "date": "Friday, 04 December 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/eastt-bengal-vs-punjab",
     "servers": []
   }
 ]

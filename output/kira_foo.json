@@ -131,7 +131,28 @@
     "time": "14:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/cardiff-city-vs-swansea-city",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/cardiff-city-vs-swansea-city/4066",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/cardiff-city-vs-swansea-city/4067",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Liverpool Everton",
@@ -206,7 +227,38 @@
     "time": "15:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/valencia-vs-osasuna",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/valencia-vs-osasuna/4068",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/valencia-vs-osasuna/4069",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/valencia-vs-osasuna/4070",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Argentina Scotland",
@@ -241,7 +293,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/napoli-vs-sassuolo",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/napoli-vs-sassuolo/4071",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Olympique Marseille Auxerre",
@@ -253,7 +316,28 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/olympique-marseille-vs-auxerre",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/olympique-marseille-vs-auxerre/4072",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/olympique-marseille-vs-auxerre/4073",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Fulham AFC Bournemouth",

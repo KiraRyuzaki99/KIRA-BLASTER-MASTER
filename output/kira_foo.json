@@ -33,29 +33,6 @@
     ]
   },
   {
-    "title": "Punjab FC NorthEast United",
-    "category": "Punjab FC",
-    "logo": "https://cdn.img4every1.org/team/punjab-fc/logo.webp",
-    "start_iso": "2026-11-30T14:00:00.000Z",
-    "end_iso": "2026-11-30T16:05:00.000Z",
-    "date": "Monday, 30 November 2026",
-    "time": "16:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/punjab-vs-northeast-united",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/punjab-vs-northeast-united/4122",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Atalanta Lecce",
     "category": "Atalanta",
     "logo": "https://cdn.img4every1.org/team/atalanta/logo.webp",
@@ -88,7 +65,18 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/milan-vs-cagliari",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/milan-vs-cagliari/4128",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Getafe Espanyol",
@@ -100,7 +88,48 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/getafe-vs-espanyol",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/getafe-vs-espanyol/4133",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/getafe-vs-espanyol/4134",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/getafe-vs-espanyol/4135",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playerdee.top/alpha/getafe-vs-espanyol/4136",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "Benfica Famalicão",
@@ -112,7 +141,38 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/benfica-vs-famalicao",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/benfica-vs-famalicao/4129",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/benfica-vs-famalicao/4130",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/benfica-vs-famalicao/4131",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Casa Pia Sporting Braga",
@@ -124,7 +184,18 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/casa-pia-vs-sporting-braga",
-    "servers": []
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/casa-pia-vs-sporting-braga/4132",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Carolina Panthers Tampa Bay Buccaneers",

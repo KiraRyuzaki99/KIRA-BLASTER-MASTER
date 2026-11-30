@@ -40,7 +40,7 @@
     "end_iso": "2026-11-30T19:35:00.000Z",
     "date": "Monday, 30 November 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/atalanta-vs-lecce",
     "servers": [
       {
@@ -207,7 +207,28 @@
     "time": "03:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/panthers-vs-buccaneers",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/panthers-vs-buccaneers/4137",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/panthers-vs-buccaneers/4138",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Stuttgart Dynamo Dresden",

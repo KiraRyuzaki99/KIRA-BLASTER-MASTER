@@ -1,17 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA PPVTV - Playlist
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 01:20 - Las Vegas Raiders at Cleveland Browns [HD | NBC]
-https://august.ppvtv.icu/embed.html?match=c618dqi&server=0
-
-#EXTINF:-1 group-title="American Football – NFL",Oggi 01:20 - Las Vegas Raiders at Cleveland Browns [SD | NBC]
-https://august.ppvtv.icu/embed.html?match=c618dqi&server=1
-
 #EXTINF:-1 group-title="Football – Serie A",Oggi 17:30 - Lecce vs. Atalanta [HD | Paramount+]
 https://august.ppvtv.icu/embed.html?match=f40oxcu&server=0
 
 #EXTINF:-1 group-title="Football – Serie A",Oggi 17:30 - Lecce vs. Atalanta [SD | Paramount+]
 https://august.ppvtv.icu/embed.html?match=f40oxcu&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 18:00 - Ottawa Senators vs. Nashville Predators [HD | Scripps Sports]
+https://august.ppvtv.icu/embed.html?match=f16o1aco&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 18:00 - Ottawa Senators vs. Nashville Predators [SD | Scripps Sports]
+https://august.ppvtv.icu/embed.html?match=f16o1aco&server=1
 
 #EXTINF:-1 group-title="Football – Serie A",Oggi 19:45 - Cagliari vs. AC Milan [HD | Paramount+]
 https://august.ppvtv.icu/embed.html?match=f1o9zt7l&server=0
@@ -103,6 +103,54 @@ https://august.ppvtv.icu/embed.html?match=f1cqkfbs&server=0
 #EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Denver Nuggets vs. Detroit Pistons [SD | Home]
 https://august.ppvtv.icu/embed.html?match=f1cqkfbs&server=1
 
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Indiana Pacers vs. Cleveland Cavaliers [HD | Home]
+https://august.ppvtv.icu/embed.html?match=f1ln6ae4&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Indiana Pacers vs. Cleveland Cavaliers [SD | Home]
+https://august.ppvtv.icu/embed.html?match=f1ln6ae4&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Indiana Pacers vs. Cleveland Cavaliers [HD | Away]
+https://august.ppvtv.icu/embed.html?match=f1ln6ae4&server=2
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Indiana Pacers vs. Cleveland Cavaliers [SD | Away]
+https://august.ppvtv.icu/embed.html?match=f1ln6ae4&server=3
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Memphis Grizzlies vs. Philadelphia 76ers [HD | Home]
+https://august.ppvtv.icu/embed.html?match=fu6k2kw&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Memphis Grizzlies vs. Philadelphia 76ers [SD | Home]
+https://august.ppvtv.icu/embed.html?match=fu6k2kw&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Memphis Grizzlies vs. Philadelphia 76ers [HD | Away]
+https://august.ppvtv.icu/embed.html?match=fu6k2kw&server=2
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Memphis Grizzlies vs. Philadelphia 76ers [SD | Away]
+https://august.ppvtv.icu/embed.html?match=fu6k2kw&server=3
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 00:00 - Florida State Seminoles at Tennessee Volunteers [HD | ESPN2]
+https://august.ppvtv.icu/embed.html?match=c1mdv0m1&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 00:00 - Florida State Seminoles at Tennessee Volunteers [SD | ESPN2]
+https://august.ppvtv.icu/embed.html?match=c1mdv0m1&server=1
+
+#EXTINF:-1 group-title="Football – MLS",Domani 00:00 - New England Revolution vs. Philadelphia Union [HD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=f1tuosff&server=0
+
+#EXTINF:-1 group-title="Football – MLS",Domani 00:00 - New England Revolution vs. Philadelphia Union [SD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=f1tuosff&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Carolina Hurricanes vs. New York Rangers [HD | MSG]
+https://august.ppvtv.icu/embed.html?match=f1d28r9x&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Carolina Hurricanes vs. New York Rangers [SD | MSG]
+https://august.ppvtv.icu/embed.html?match=f1d28r9x&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Columbus Blue Jackets vs. Pittsburgh Penguins [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f47udcv&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Columbus Blue Jackets vs. Pittsburgh Penguins [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f47udcv&server=1
+
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 00:00 - 24/7 SpongeBob Squarepants [HD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c10yqzo0&server=0
 
@@ -148,6 +196,42 @@ https://august.ppvtv.icu/embed.html?match=f1kwq0ok&server=0
 #EXTINF:-1 group-title="Basketball – NBA",Domani 00:30 - Los Angeles Lakers vs. Houston Rockets [SD | NBCSN]
 https://august.ppvtv.icu/embed.html?match=f1kwq0ok&server=1
 
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:30 - Atlanta Hawks vs. Miami Heat [HD | Home]
+https://august.ppvtv.icu/embed.html?match=fk4sc72&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 00:30 - Atlanta Hawks vs. Miami Heat [SD | Home]
+https://august.ppvtv.icu/embed.html?match=fk4sc72&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:30 - Philadelphia Flyers vs. Toronto Maple Leafs [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=faigi8i&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:30 - Philadelphia Flyers vs. Toronto Maple Leafs [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=faigi8i&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:30 - Chicago Blackhawks vs. Winnipeg Jets [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1oksl37&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:30 - Chicago Blackhawks vs. Winnipeg Jets [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1oksl37&server=1
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 01:00 - Texas Tech Red Raiders at Utah Utes [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=cuxy7aw&server=0
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 01:00 - Texas Tech Red Raiders at Utah Utes [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=cuxy7aw&server=1
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 01:00 - Texas Tech Red Raiders at Utah Utes [HD | SkyCast]
+https://august.ppvtv.icu/embed.html?match=cuxy7aw&server=2
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 01:00 - Texas Tech Red Raiders at Utah Utes [SD | SkyCast]
+https://august.ppvtv.icu/embed.html?match=cuxy7aw&server=3
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 01:00 - Indiana Hoosiers at UCLA Bruins [HD | Fox]
+https://august.ppvtv.icu/embed.html?match=c976ch9&server=0
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 01:00 - Indiana Hoosiers at UCLA Bruins [SD | Fox]
+https://august.ppvtv.icu/embed.html?match=c976ch9&server=1
+
 #EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Boston Celtics vs. Dallas Mavericks [HD | Home]
 https://august.ppvtv.icu/embed.html?match=f1jfzvmq&server=0
 
@@ -166,11 +250,137 @@ https://august.ppvtv.icu/embed.html?match=fvvssof&server=2
 #EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - San Antonio Spurs vs. Milwaukee Bucks [SD | Away]
 https://august.ppvtv.icu/embed.html?match=fvvssof&server=3
 
+#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - New York Knicks vs. Chicago Bulls [HD | NBC]
+https://august.ppvtv.icu/embed.html?match=f19w26vq&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - New York Knicks vs. Chicago Bulls [SD | NBC]
+https://august.ppvtv.icu/embed.html?match=f19w26vq&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 01:00 - Northern Iowa Panthers at Kansas Jayhawks [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=c1qe2xxj&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 01:00 - Northern Iowa Panthers at Kansas Jayhawks [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=c1qe2xxj&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 01:00 - Rutgers Scarlet Knights at Indiana Hoosiers [HD | FS1]
+https://august.ppvtv.icu/embed.html?match=c6f0paf&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 01:00 - Rutgers Scarlet Knights at Indiana Hoosiers [SD | FS1]
+https://august.ppvtv.icu/embed.html?match=c6f0paf&server=1
+
+#EXTINF:-1 group-title="Football – MLS",Domani 01:00 - FC Dallas vs. Portland Timbers [HD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=fycvzmj&server=0
+
+#EXTINF:-1 group-title="Football – MLS",Domani 01:00 - FC Dallas vs. Portland Timbers [SD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=fycvzmj&server=1
+
+#EXTINF:-1 group-title="Football – MLS",Domani 01:00 - St. Louis CITY SC vs. LAFC [HD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=f17hc5gv&server=0
+
+#EXTINF:-1 group-title="Football – MLS",Domani 01:00 - St. Louis CITY SC vs. LAFC [SD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=f17hc5gv&server=1
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - WWE NXT [HD | CW on ESPN]
+https://august.ppvtv.icu/embed.html?match=c12z1szz&server=0
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - WWE NXT [SD | CW on ESPN]
+https://august.ppvtv.icu/embed.html?match=c12z1szz&server=1
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - AEW Wednesday Night Dynamite [HD | TBS]
+https://august.ppvtv.icu/embed.html?match=c9mnosy&server=0
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - AEW Wednesday Night Dynamite [SD | TBS]
+https://august.ppvtv.icu/embed.html?match=c9mnosy&server=1
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - WWE Friday Night Smackdown [HD | USA]
+https://august.ppvtv.icu/embed.html?match=c1auumh5&server=0
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - WWE Friday Night Smackdown [SD | USA]
+https://august.ppvtv.icu/embed.html?match=c1auumh5&server=1
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - AEW Saturday Night Collision [HD | TNT]
+https://august.ppvtv.icu/embed.html?match=co5lsi2&server=0
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - AEW Saturday Night Collision [SD | TNT]
+https://august.ppvtv.icu/embed.html?match=co5lsi2&server=1
+
 #EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - Carolina Panthers at Tampa Bay Buccaneers [HD | ESPN]
 https://august.ppvtv.icu/embed.html?match=cy4zk0j&server=0
 
 #EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - Carolina Panthers at Tampa Bay Buccaneers [SD | ESPN]
 https://august.ppvtv.icu/embed.html?match=cy4zk0j&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - Kansas City Chiefs at Los Angeles Rams [HD | Prime Video]
+https://august.ppvtv.icu/embed.html?match=c1raw7ep&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - Kansas City Chiefs at Los Angeles Rams [SD | Prime Video]
+https://august.ppvtv.icu/embed.html?match=c1raw7ep&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - Dallas Cowboys at Seattle Seahawks [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=cem56yt&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - Dallas Cowboys at Seattle Seahawks [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=cem56yt&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 01:20 - Houston Texans at Pittsburgh Steelers [HD | NBC]
+https://august.ppvtv.icu/embed.html?match=ckoip1d&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 01:20 - Houston Texans at Pittsburgh Steelers [SD | NBC]
+https://august.ppvtv.icu/embed.html?match=ckoip1d&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 01:30 - Toronto Raptors vs. Houston Rockets [HD | Home]
+https://august.ppvtv.icu/embed.html?match=fi02ou3&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 01:30 - Toronto Raptors vs. Houston Rockets [SD | Home]
+https://august.ppvtv.icu/embed.html?match=fi02ou3&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 02:00 - LA Clippers vs. Phoenix Suns [HD | Home]
+https://august.ppvtv.icu/embed.html?match=f1y3rmmd&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 02:00 - LA Clippers vs. Phoenix Suns [SD | Home]
+https://august.ppvtv.icu/embed.html?match=f1y3rmmd&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 02:00 - LA Clippers vs. Phoenix Suns [HD | Away]
+https://august.ppvtv.icu/embed.html?match=f1y3rmmd&server=2
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 02:00 - LA Clippers vs. Phoenix Suns [SD | Away]
+https://august.ppvtv.icu/embed.html?match=f1y3rmmd&server=3
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:00 - Texas Longhorns at Louisville Cardinals [HD | ESPN2]
+https://august.ppvtv.icu/embed.html?match=c1mn1egv&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:00 - Texas Longhorns at Louisville Cardinals [SD | ESPN2]
+https://august.ppvtv.icu/embed.html?match=c1mn1egv&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:00 - LSU New Orleans Privateers at Arizona Wildcats [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=c1i73xvp&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:00 - LSU New Orleans Privateers at Arizona Wildcats [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=c1i73xvp&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:00 - Wake Forest Demon Deacons at LSU Tigers [HD | SEC Network]
+https://august.ppvtv.icu/embed.html?match=c4tnwyk&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:00 - Wake Forest Demon Deacons at LSU Tigers [SD | SEC Network]
+https://august.ppvtv.icu/embed.html?match=c4tnwyk&server=1
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 02:00 - TNA Impact [HD | AMC]
+https://august.ppvtv.icu/embed.html?match=c1se54xr&server=0
+
+#EXTINF:-1 group-title="Wrestling – Wrestling",Domani 02:00 - TNA Impact [SD | AMC]
+https://august.ppvtv.icu/embed.html?match=c1se54xr&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:30 - Duke Blue Devils at Florida Gators [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=c1nq5hva&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:30 - Duke Blue Devils at Florida Gators [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=c1nq5hva&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 02:30 - Montreal Canadiens vs. Utah Mammoth [HD | Utah 16]
+https://august.ppvtv.icu/embed.html?match=f7a8osw&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 02:30 - Montreal Canadiens vs. Utah Mammoth [SD | Utah 16]
+https://august.ppvtv.icu/embed.html?match=f7a8osw&server=1
 
 #EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - New Orleans Pelicans vs. Sacramento Kings [HD | Home]
 https://august.ppvtv.icu/embed.html?match=f1adeoh8&server=0
@@ -183,6 +393,42 @@ https://august.ppvtv.icu/embed.html?match=f1adeoh8&server=2
 
 #EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - New Orleans Pelicans vs. Sacramento Kings [SD | Away]
 https://august.ppvtv.icu/embed.html?match=f1adeoh8&server=3
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - Utah Jazz vs. Golden State Warriors [HD | Home]
+https://august.ppvtv.icu/embed.html?match=ffngoii&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - Utah Jazz vs. Golden State Warriors [SD | Home]
+https://august.ppvtv.icu/embed.html?match=ffngoii&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 03:00 - Oregon Ducks at UCLA Bruins [HD | FS1]
+https://august.ppvtv.icu/embed.html?match=c1fsjynn&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 03:00 - Oregon Ducks at UCLA Bruins [SD | FS1]
+https://august.ppvtv.icu/embed.html?match=c1fsjynn&server=1
+
+#EXTINF:-1 group-title="Football – MLS",Domani 03:00 - San Jose Earthquakes vs. Houston Dynamo FC [HD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=f738q8b&server=0
+
+#EXTINF:-1 group-title="Football – MLS",Domani 03:00 - San Jose Earthquakes vs. Houston Dynamo FC [SD | Apple TV]
+https://august.ppvtv.icu/embed.html?match=f738q8b&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 04:00 - Minnesota Timberwolves vs. Portland Trail Blazers [HD | NBC]
+https://august.ppvtv.icu/embed.html?match=fqfpgx0&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 04:00 - Minnesota Timberwolves vs. Portland Trail Blazers [SD | NBC]
+https://august.ppvtv.icu/embed.html?match=fqfpgx0&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 04:00 - Minnesota Timberwolves vs. Portland Trail Blazers [HD | Home]
+https://august.ppvtv.icu/embed.html?match=fqfpgx0&server=2
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 04:00 - Minnesota Timberwolves vs. Portland Trail Blazers [SD | Home]
+https://august.ppvtv.icu/embed.html?match=fqfpgx0&server=3
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 04:00 - Minnesota Timberwolves vs. Portland Trail Blazers [HD | Away]
+https://august.ppvtv.icu/embed.html?match=fqfpgx0&server=4
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 04:00 - Minnesota Timberwolves vs. Portland Trail Blazers [SD | Away]
+https://august.ppvtv.icu/embed.html?match=fqfpgx0&server=5
 
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 05:00 - 24/7 COWS [HD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c1dc895w&server=0
@@ -202,8 +448,518 @@ https://august.ppvtv.icu/embed.html?match=c1j7a3d7&server=0
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 10:28 - 24/7 The Simpsons [SD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c1j7a3d7&server=1
 
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 11:15 - Heerenveen vs. SC Cambuur [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f115i4z6&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 11:15 - Heerenveen vs. SC Cambuur [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f115i4z6&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 11:30 - Genoa vs. Torino [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f1p2yafj&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 11:30 - Genoa vs. Torino [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f1p2yafj&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 12:30 - Chelsea vs. Liverpool [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=ftumet9&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 12:30 - Chelsea vs. Liverpool [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=ftumet9&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 13:00 - Racing Santander vs. Deportivo [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1tjw8h&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 13:00 - Racing Santander vs. Deportivo [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1tjw8h&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 13:00 - Osasuna vs. Elche [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f13ah52q&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 13:00 - Osasuna vs. Elche [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f13ah52q&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 13:30 - Ajax Amsterdam vs. FC Utrecht [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1ghc7xi&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 13:30 - Ajax Amsterdam vs. FC Utrecht [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1ghc7xi&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 13:30 - Go Ahead Eagles vs. FC Twente [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1ummfzy&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 13:30 - Go Ahead Eagles vs. FC Twente [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1ummfzy&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 14:00 - Monza vs. Como [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f1bf3gx1&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 14:00 - Monza vs. Como [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f1bf3gx1&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 14:00 - Everton vs. Fulham [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fkpq07i&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 14:00 - Everton vs. Fulham [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fkpq07i&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 14:00 - Newcastle United vs. Sunderland [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fdpc9l1&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 14:00 - Newcastle United vs. Sunderland [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fdpc9l1&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 14:00 - Lazio vs. Atalanta [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f1mcp5dr&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 14:00 - Lazio vs. Atalanta [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f1mcp5dr&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 14:00 - Troyes vs. Lyon [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=fjuhx3e&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 14:00 - Troyes vs. Lyon [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=fjuhx3e&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - 1. FC Union Berlin vs. Hamburg SV [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f1r9efqx&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - 1. FC Union Berlin vs. Hamburg SV [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f1r9efqx&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - Bayer Leverkusen vs. Borussia Mönchengladbach [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f1rsvfhe&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - Bayer Leverkusen vs. Borussia Mönchengladbach [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f1rsvfhe&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - FC Augsburg vs. FC Cologne [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fx0uori&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - FC Augsburg vs. FC Cologne [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fx0uori&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - RB Leipzig vs. Mainz [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f1yyj4o8&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - RB Leipzig vs. Mainz [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f1yyj4o8&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - SC Freiburg vs. TSG Hoffenheim [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fzmbs7u&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - SC Freiburg vs. TSG Hoffenheim [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fzmbs7u&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - Schalke 04 vs. Borussia Dortmund [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fptlfln&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 14:30 - Schalke 04 vs. Borussia Dortmund [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fptlfln&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - AFC Bournemouth vs. Hull City [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1yuz8ne&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - AFC Bournemouth vs. Hull City [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1yuz8ne&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - Aston Villa vs. Crystal Palace [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fs9zha9&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - Aston Villa vs. Crystal Palace [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fs9zha9&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - Leeds United vs. Ipswich Town [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1ugw7hv&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - Leeds United vs. Ipswich Town [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1ugw7hv&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - Manchester United vs. Coventry City [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fcru9m&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 15:00 - Manchester United vs. Coventry City [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fcru9m&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 15:15 - Rayo Vallecano vs. Levante [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1uylbug&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 15:15 - Rayo Vallecano vs. Levante [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1uylbug&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 15:15 - Athletic Club vs. Real Madrid [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fcu9dlu&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 15:15 - Athletic Club vs. Real Madrid [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fcu9dlu&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 15:30 - Willem II vs. Feyenoord Rotterdam [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fkt0kr9&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 15:30 - Willem II vs. Feyenoord Rotterdam [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fkt0kr9&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 15:45 - ADO Den Haag vs. Excelsior [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fshpxz2&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 15:45 - ADO Den Haag vs. Excelsior [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fshpxz2&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 16:15 - Lille vs. AJ Auxerre [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=ffe4sfl&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 16:15 - Lille vs. AJ Auxerre [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=ffe4sfl&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 16:15 - Stade Rennais vs. Brest [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f1t677g3&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 16:15 - Stade Rennais vs. Brest [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f1t677g3&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 16:30 - SV Elversberg vs. VfB Stuttgart [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fp47j5h&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 16:30 - SV Elversberg vs. VfB Stuttgart [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fp47j5h&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 16:30 - Tottenham Hotspur vs. Arsenal [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1hfqexj&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 16:30 - Tottenham Hotspur vs. Arsenal [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1hfqexj&server=1
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 17:00 - Wake Forest Demon Deacons at Miami Hurricanes [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=c1vnht8n&server=0
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 17:00 - Wake Forest Demon Deacons at Miami Hurricanes [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=c1vnht8n&server=1
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 17:00 - Wake Forest Demon Deacons at Miami Hurricanes [HD | SkyCast]
+https://august.ppvtv.icu/embed.html?match=c1vnht8n&server=2
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 17:00 - Wake Forest Demon Deacons at Miami Hurricanes [SD | SkyCast]
+https://august.ppvtv.icu/embed.html?match=c1vnht8n&server=3
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 17:00 - Frosinone vs. Inter Milan [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f19moiyo&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 17:00 - Frosinone vs. Inter Milan [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f19moiyo&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 17:00 - Juventus vs. Udinese [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=flw9v0h&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 17:00 - Juventus vs. Udinese [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=flw9v0h&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 17:30 - Villarreal vs. Real Sociedad [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fypmbpz&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 17:30 - Villarreal vs. Real Sociedad [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fypmbpz&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 17:30 - Eintracht Frankfurt vs. Werder Bremen [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f115npvc&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 17:30 - Eintracht Frankfurt vs. Werder Bremen [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=f115npvc&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 17:30 - Nottingham Forest vs. Brighton & Hove Albion [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fcup372&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 17:30 - Nottingham Forest vs. Brighton & Hove Albion [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fcup372&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 17:30 - Getafe vs. Valencia [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f150zplm&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 17:30 - Getafe vs. Valencia [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f150zplm&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 17:30 - Venezia vs. Sassuolo [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=fhbko61&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 17:30 - Venezia vs. Sassuolo [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=fhbko61&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 17:45 - Sparta Rotterdam vs. NEC Nijmegen [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fn3m6z0&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 17:45 - Sparta Rotterdam vs. NEC Nijmegen [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fn3m6z0&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Detroit Lions at Atlanta Falcons [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=ckjf2x2&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Detroit Lions at Atlanta Falcons [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=ckjf2x2&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Jacksonville Jaguars at Chicago Bears [HD | Fox]
+https://august.ppvtv.icu/embed.html?match=c4krd82&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Jacksonville Jaguars at Chicago Bears [SD | Fox]
+https://august.ppvtv.icu/embed.html?match=c4krd82&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Cincinnati Bengals at Cleveland Browns [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=cqn4lzw&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Cincinnati Bengals at Cleveland Browns [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=cqn4lzw&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Washington Commanders at Tennessee Titans [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=c1tvtojn&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Washington Commanders at Tennessee Titans [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=c1tvtojn&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Green Bay Packers at New Orleans Saints [HD | Fox]
+https://august.ppvtv.icu/embed.html?match=cgstix1&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Green Bay Packers at New Orleans Saints [SD | Fox]
+https://august.ppvtv.icu/embed.html?match=cgstix1&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - San Francisco 49ers at New York Giants [HD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1yyykop&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - San Francisco 49ers at New York Giants [SD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1yyykop&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Los Angeles Chargers at Tampa Bay Buccaneers [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=c1vfsrxp&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Los Angeles Chargers at Tampa Bay Buccaneers [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=c1vfsrxp&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 18:00 - Real Sociedad vs. Real Madrid [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f85gdr0&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 18:00 - Real Sociedad vs. Real Madrid [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f85gdr0&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 19:00 - Telstar vs. FC Groningen [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fvedbp5&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 19:00 - Telstar vs. FC Groningen [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fvedbp5&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 19:00 - AZ Alkmaar vs. PSV Eindhoven [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1l2lvql&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 19:00 - AZ Alkmaar vs. PSV Eindhoven [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1l2lvql&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Chelsea vs. Crystal Palace [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1aij23p&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Chelsea vs. Crystal Palace [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1aij23p&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Hull City vs. Nottingham Forest [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1k1ks3w&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Hull City vs. Nottingham Forest [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1k1ks3w&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Liverpool vs. Sunderland [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f130u95w&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Liverpool vs. Sunderland [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f130u95w&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Manchester City vs. Leeds United [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f14pipxh&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 19:30 - Manchester City vs. Leeds United [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f14pipxh&server=1
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 19:30 - Bayern Munich vs. SC Paderborn 07 [HD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fmq60by&server=0
+
+#EXTINF:-1 group-title="Football – Bundesliga",Domani 19:30 - Bayern Munich vs. SC Paderborn 07 [SD | Bundesliga]
+https://august.ppvtv.icu/embed.html?match=fmq60by&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - Bologna vs. AS Roma [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f14k3gu3&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - Bologna vs. AS Roma [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f14k3gu3&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Toulouse vs. Paris Saint-Germain [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f2pw2f4&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Toulouse vs. Paris Saint-Germain [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f2pw2f4&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - Napoli vs. Lecce [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=fqdyskp&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - Napoli vs. Lecce [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=fqdyskp&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - AS Monaco vs. Angers [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f64pvrt&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - AS Monaco vs. Angers [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f64pvrt&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Lens vs. Le Havre AC [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=fqjqbxz&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Lens vs. Le Havre AC [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=fqjqbxz&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Paris FC vs. Le Mans [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f1tat2q2&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Paris FC vs. Le Mans [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f1tat2q2&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Strasbourg vs. Lorient [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f1l9jj4h&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Strasbourg vs. Lorient [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=f1l9jj4h&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - AC Milan vs. Parma [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f17bvzfe&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - AC Milan vs. Parma [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=f17bvzfe&server=1
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Marseille vs. Nice [HD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=fizmle3&server=0
+
+#EXTINF:-1 group-title="Football – Ligue 1",Domani 19:45 - Marseille vs. Nice [SD | Ligue 1+]
+https://august.ppvtv.icu/embed.html?match=fizmle3&server=1
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - Fiorentina vs. Cagliari [HD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=feeaxzr&server=0
+
+#EXTINF:-1 group-title="Football – Serie A",Domani 19:45 - Fiorentina vs. Cagliari [SD | Paramount+]
+https://august.ppvtv.icu/embed.html?match=feeaxzr&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Coventry City vs. Ipswich Town [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=far93o&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Coventry City vs. Ipswich Town [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=far93o&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Tottenham Hotspur vs. Fulham [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fmkkfns&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Tottenham Hotspur vs. Fulham [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fmkkfns&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Alavés vs. Espanyol [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1dm8f6k&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Alavés vs. Espanyol [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1dm8f6k&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Barcelona vs. Celta Vigo [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1snqtw&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Barcelona vs. Celta Vigo [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1snqtw&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Brentford vs. Manchester City [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f123ir13&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Brentford vs. Manchester City [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f123ir13&server=1
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 20:00 - Fortuna Sittard vs. PEC Zwolle [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fn0pfhd&server=0
+
+#EXTINF:-1 group-title="Football – Eredivisie",Domani 20:00 - Fortuna Sittard vs. PEC Zwolle [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fn0pfhd&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Atlético Madrid vs. Real Betis [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1b8uht6&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Atlético Madrid vs. Real Betis [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1b8uht6&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Sevilla vs. Málaga [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fkczazs&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Sevilla vs. Málaga [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fkczazs&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - AFC Bournemouth vs. Brighton & Hove Albion [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fqcck9o&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - AFC Bournemouth vs. Brighton & Hove Albion [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fqcck9o&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - Aston Villa vs. Everton [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f126kzd4&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - Aston Villa vs. Everton [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f126kzd4&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - Brentford vs. Arsenal [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1dahjzu&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - Brentford vs. Arsenal [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1dahjzu&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - Newcastle United vs. Manchester United [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1hp31ly&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Domani 20:15 - Newcastle United vs. Manchester United [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=f1hp31ly&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:30 - Barcelona vs. Atlético Madrid [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1vx73fe&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Domani 20:30 - Barcelona vs. Atlético Madrid [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=f1vx73fe&server=1
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 21:00 - Texas Longhorns at Georgia Bulldogs [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=c1im16nc&server=0
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 21:00 - Texas Longhorns at Georgia Bulldogs [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=c1im16nc&server=1
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 21:00 - Texas Longhorns at Georgia Bulldogs [HD | SkyCast]
+https://august.ppvtv.icu/embed.html?match=c1im16nc&server=2
+
+#EXTINF:-1 group-title="American Football – College Football",Domani 21:00 - Texas Longhorns at Georgia Bulldogs [SD | SkyCast]
+https://august.ppvtv.icu/embed.html?match=c1im16nc&server=3
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:05 - Miami Dolphins at Denver Broncos [HD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1koyyp9&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:05 - Miami Dolphins at Denver Broncos [SD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1koyyp9&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:05 - Philadelphia Eagles at Arizona Cardinals [HD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1q0bdfi&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:05 - Philadelphia Eagles at Arizona Cardinals [SD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1q0bdfi&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:25 - Carolina Panthers at Minnesota Vikings [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=cjdwdta&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:25 - Carolina Panthers at Minnesota Vikings [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=cjdwdta&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:25 - Buffalo Bills at New England Patriots [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=c10yjd2d&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Domani 21:25 - Buffalo Bills at New England Patriots [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=c10yjd2d&server=1
+
 #EXTINF:-1 group-title="Miscellaneous – PPV",Domani 23:00 - Kill Tony LIVE New Year's Eve 2026 [HD | PPV]
 https://august.ppvtv.icu/embed.html?match=cizna4&server=0
 
 #EXTINF:-1 group-title="Miscellaneous – PPV",Domani 23:00 - Kill Tony LIVE New Year's Eve 2026 [SD | PPV]
 https://august.ppvtv.icu/embed.html?match=cizna4&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 23:30 - Columbia Lions at St. John's Red Storm [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=cp4ijvc&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Domani 23:30 - Columbia Lions at St. John's Red Storm [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=cp4ijvc&server=1

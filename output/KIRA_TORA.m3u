@@ -1,18 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Cricket",10:00 - South Africa vs Bangladesh
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",10:00 - South Africa vs Bangladesh
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
-
-#EXTINF:-1 group-title="Cricket",16:30 - Sharjah Warriorz vs Gulf Giants
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F91a93f700c.m3u8&name=Willow%202%20Cricket
-
-#EXTINF:-1 group-title="Cricket",16:30 - Sharjah Warriorz vs Gulf Giants
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
-
 #EXTINF:-1 group-title="Motor-sports",11:00 - MotoGP: Valencia Test Day
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
 
@@ -28,6 +16,18 @@ https://ondemand.st/player/hls/?v=540&url=%2Fc%2Ff79d4eb395.m3u8&name=Ziggo%20Sp
 #EXTINF:-1 group-title="Motor-sports",11:00 - MotoGP: Valencia Test Day
 https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fe335b9cfeb.m3u8&name=V%20Sport%20Motor%20Sweden
 
+#EXTINF:-1 group-title="Cricket",10:00 - South Africa vs Bangladesh
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
+
+#EXTINF:-1 group-title="Cricket",10:00 - South Africa vs Bangladesh
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
+
+#EXTINF:-1 group-title="Cricket",16:30 - Sharjah Warriorz vs Gulf Giants
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F91a93f700c.m3u8&name=Willow%202%20Cricket
+
+#EXTINF:-1 group-title="Cricket",16:30 - Sharjah Warriorz vs Gulf Giants
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
+
 #EXTINF:-1 group-title="Football",12:00 - Kashiwa Reysol vs Cong An Ha Noi
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa689f79d90.m3u8&name=Sportklub%202%20Croatia
 
@@ -38,10 +38,10 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F38
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffe1e618f3a.m3u8&name=Nova%20Sport%20Bulgaria
 
 #EXTINF:-1 group-title="Football",12:00 - Pohang Steelers vs Shanghai Port FC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F16b0e743ba.m3u8&name=beIN%20Sports%20HD%204
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fda637297b6.m3u8&name=Sportklub%204%20Croatia
 
 #EXTINF:-1 group-title="Football",12:00 - Pohang Steelers vs Shanghai Port FC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4d789d60e8.m3u8&name=beIN%20Sports%20English%202
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F16b0e743ba.m3u8&name=beIN%20Sports%20HD%204
 
 #EXTINF:-1 group-title="Football",12:00 - Vissel Kobe vs Newcastle Jets
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff95d4763f5.m3u8&name=Astro%20Grandstand
@@ -361,41 +361,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe1
 #EXTINF:-1 group-title="Handball",21:45 - S.L. Benfica vs TTH Holstebro
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F12933cfd1c.m3u8&name=Benfica%20TV
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",11:00 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",11:00 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",11:00 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Willow
+#EXTINF:-1 group-title="24/7-streams",11:00 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",11:00 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",11:00 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Fox League
+#EXTINF:-1 group-title="24/7-streams",11:00 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - South Park
+#EXTINF:-1 group-title="24/7-streams",11:00 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",11:00 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",11:00 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",11:00 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",11:00 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",09:00 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",11:00 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

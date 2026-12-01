@@ -33,72 +33,6 @@
     ]
   },
   {
-    "title": "Stuttgart Dynamo Dresden",
-    "category": "Stuttgart",
-    "logo": "https://cdn.img4every1.org/team/stuttgart/logo.webp",
-    "start_iso": "2026-12-01T17:00:00.000Z",
-    "end_iso": "2026-12-01T19:05:00.000Z",
-    "date": "Tuesday, 01 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/stuttgart-vs-dynamo-dresden",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/stuttgart-vs-dynamo-dresden/4142",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/stuttgart-vs-dynamo-dresden/4146",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/stuttgart-vs-dynamo-dresden/4149",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Köln Holstein Kiel",
-    "category": "Köln",
-    "logo": "https://cdn.img4every1.org/team/koln/logo.webp",
-    "start_iso": "2026-12-01T17:00:00.000Z",
-    "end_iso": "2026-12-01T19:05:00.000Z",
-    "date": "Tuesday, 01 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/koln-vs-holstein-kiel",
-    "servers": [
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/koln-vs-holstein-kiel/4147",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
     "title": "Bayern München Hertha BSC",
     "category": "Bayern München",
     "logo": "https://cdn.img4every1.org/team/bayern-munchen/logo.webp",
@@ -106,7 +40,7 @@
     "end_iso": "2026-12-01T21:50:00.000Z",
     "date": "Tuesday, 01 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/bayern-munchen-vs-hertha-bsc",
     "servers": [
       {
@@ -169,7 +103,7 @@
     "end_iso": "2026-12-01T21:50:00.000Z",
     "date": "Tuesday, 01 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/borussia-mgladbach-vs-darmstadt-98",
     "servers": [
       {
@@ -192,7 +126,7 @@
     "end_iso": "2026-12-01T22:05:00.000Z",
     "date": "Tuesday, 01 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/coventry-city-vs-ipswich-town",
     "servers": [
       {
@@ -265,7 +199,7 @@
     "end_iso": "2026-12-01T22:05:00.000Z",
     "date": "Tuesday, 01 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/inter-milan-vs-genoa",
     "servers": [
       {
@@ -454,6 +388,18 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/arsenal-vs-brentford",
+    "servers": []
+  },
+  {
+    "title": "Manchester United Newcastle United",
+    "category": "Manchester United",
+    "logo": "https://cdn.img4every1.org/team/manchester-united/logo.webp",
+    "start_iso": "2026-12-02T20:15:00.000Z",
+    "end_iso": "2026-12-02T22:20:00.000Z",
+    "date": "Wednesday, 02 December 2026",
+    "time": "22:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/manchester-utd-vs-newcastle-united",
     "servers": []
   },
   {

@@ -33,125 +33,6 @@
     ]
   },
   {
-    "title": "Bayer Leverkusen RB Leipzig",
-    "category": "Bayer Leverkusen",
-    "logo": "https://cdn.img4every1.org/team/bayer-leverkusen/logo.webp",
-    "start_iso": "2026-12-02T17:00:00.000Z",
-    "end_iso": "2026-12-02T19:05:00.000Z",
-    "date": "Wednesday, 02 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/bayer-leverkusen-vs-rb-leipzig",
-    "servers": [
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/bayer-leverkusen-vs-rb-leipzig/4161",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/bayer-leverkusen-vs-rb-leipzig/4163",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Kaiserslautern Freiburg",
-    "category": "Kaiserslautern",
-    "logo": "https://cdn.img4every1.org/team/kaiserslautern/logo.webp",
-    "start_iso": "2026-12-02T17:00:00.000Z",
-    "end_iso": "2026-12-02T19:05:00.000Z",
-    "date": "Wednesday, 02 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/kaiserslautern-vs-freiburg",
-    "servers": [
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/kaiserslautern-vs-freiburg/4162",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Real Madrid Real Sociedad",
-    "category": "Real Madrid",
-    "logo": "https://cdn.img4every1.org/team/real-madrid/logo.webp",
-    "start_iso": "2026-12-02T18:00:00.000Z",
-    "end_iso": "2026-12-02T20:05:00.000Z",
-    "date": "Wednesday, 02 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/real-madrid-vs-real-sociedad",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-real-sociedad/4164",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-real-sociedad/4165",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-real-sociedad/4166",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-real-sociedad/4167",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playerdee.top/alpha/real-madrid-vs-real-sociedad/4168",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
     "title": "Chelsea Crystal Palace",
     "category": "Chelsea",
     "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
@@ -159,7 +40,7 @@
     "end_iso": "2026-12-02T21:35:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/chelsea-vs-crystal-palace",
     "servers": [
       {
@@ -202,7 +83,7 @@
     "end_iso": "2026-12-02T21:35:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/liverpool-vs-sunderland",
     "servers": [
       {
@@ -255,7 +136,7 @@
     "end_iso": "2026-12-02T21:35:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/manchester-city-vs-leeds-united",
     "servers": [
       {
@@ -298,7 +179,7 @@
     "end_iso": "2026-12-02T21:35:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/hull-city-vs-nottingham-forest",
     "servers": [
       {
@@ -331,7 +212,7 @@
     "end_iso": "2026-12-02T21:50:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-dortmund",
     "servers": [
       {
@@ -364,7 +245,7 @@
     "end_iso": "2026-12-02T21:50:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/augsburg-vs-bochum",
     "servers": [
       {
@@ -387,7 +268,7 @@
     "end_iso": "2026-12-02T22:05:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/como-vs-cremonese",
     "servers": [
       {
@@ -410,7 +291,7 @@
     "end_iso": "2026-12-02T22:20:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "22:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/brighton-vs-bournemouth",
     "servers": [
       {
@@ -443,7 +324,7 @@
     "end_iso": "2026-12-02T22:20:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "22:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/everton-vs-aston-villa",
     "servers": [
       {
@@ -476,7 +357,7 @@
     "end_iso": "2026-12-02T22:20:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "22:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/arsenal-vs-brentford",
     "servers": [
       {
@@ -519,7 +400,7 @@
     "end_iso": "2026-12-02T22:20:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "22:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/manchester-utd-vs-newcastle-united",
     "servers": [
       {
@@ -562,7 +443,7 @@
     "end_iso": "2026-12-02T22:35:00.000Z",
     "date": "Wednesday, 02 December 2026",
     "time": "22:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/barcelona-vs-atletico-madrid",
     "servers": [
       {
@@ -627,6 +508,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/juventus-vs-sassuolo",
+    "servers": []
+  },
+  {
+    "title": "Fulham Tottenham Hotspur",
+    "category": "Fulham",
+    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
+    "start_iso": "2026-12-03T20:00:00.000Z",
+    "end_iso": "2026-12-03T22:05:00.000Z",
+    "date": "Thursday, 03 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/fulham-vs-tottenham-hotspur",
     "servers": []
   },
   {
@@ -774,6 +667,18 @@
     "servers": []
   },
   {
+    "title": "Liverpool Chelsea",
+    "category": "Liverpool",
+    "logo": "https://cdn.img4every1.org/team/liverpool/logo.webp",
+    "start_iso": "2026-12-05T12:30:00.000Z",
+    "end_iso": "2026-12-05T14:35:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "14:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/liverpool-vs-chelsea",
+    "servers": []
+  },
+  {
     "title": "Inter Kashi Mohun Bagan",
     "category": "Inter Kashi",
     "logo": "https://cdn.img4every1.org/team/inter-kashi/logo.webp",
@@ -840,5 +745,17 @@
         }
       }
     ]
+  },
+  {
+    "title": "Arsenal Tottenham Hotspur",
+    "category": "Arsenal",
+    "logo": "https://cdn.img4every1.org/team/arsenal/logo.webp",
+    "start_iso": "2026-12-06T16:30:00.000Z",
+    "end_iso": "2026-12-06T18:35:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "18:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/arsenal-vs-spurs",
+    "servers": []
   }
 ]

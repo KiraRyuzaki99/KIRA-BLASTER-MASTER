@@ -1,20 +1,140 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Football",04:00 - Toluca vs Cruz Azul
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fda07f60d06.m3u8&name=TUDN%20USA
+#EXTINF:-1 group-title="Golf",02:00 - PGA Tour of Australasia Capital.com Australian Open
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F69e817d35c.m3u8&name=Golf%20Channel%20USA
 
-#EXTINF:-1 group-title="Football",04:00 - Toluca vs Cruz Azul
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4b3aadcbe5.m3u8&name=Univision
+#EXTINF:-1 group-title="Golf",02:00 - PGA Tour of Australasia Capital.com Australian Open
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf%20UK
 
-#EXTINF:-1 group-title="Football",04:00 - Toluca vs Cruz Azul
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Falfa%2Fadmin2%2Faztecadeportesmx.m3u8&name=HD%20Server
+#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Hero World Challenge
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F69e817d35c.m3u8&name=GOLF%20Channel%20USA
 
-#EXTINF:-1 group-title="Football",05:00 - San Jose Earthquakes vs Houston Dynamo FC
-https://ondemand.st/embed/?id=m401933715
+#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Hero World Challenge
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf%20UK
 
-#EXTINF:-1 group-title="Football",05:00 - San Jose Earthquakes vs Houston Dynamo FC
-https://ondemand.st/embed/?id=mls%2F2026-12-02%2Fsj-hou_540p
+#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Hero World Challenge
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4a2c801ab2.m3u8&name=Sky%20Sports%20Main%20Event%20UK
+
+#EXTINF:-1 group-title="Fight",03:00 - AEW Dynamite #374
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2f11cc481f.m3u8&name=TBS%20USA
+
+#EXTINF:-1 group-title="Fight",03:00 - AEW Dynamite #374
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd25f2e314a.m3u8&name=TSN2
+
+#EXTINF:-1 group-title="Fight",03:00 - AEW Dynamite #374
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F50360de24a.m3u8&name=RMC%20Sport%201%20France
+
+#EXTINF:-1 group-title="Basketball",11:00 - Brisbane Bullets vs Perth Wildcats
+https://ondemand.st/embed/?id=m401875304
+
+#EXTINF:-1 group-title="Basketball",11:00 - Brisbane Bullets vs Perth Wildcats
+https://ondemand.st/embed/?id=nbl%2F2026-12-03%2Fbri-per_540p
+
+#EXTINF:-1 group-title="Basketball",17:30 - Elitzur Ramla vs Universitatea Cluj-Napoca Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc48db597b1.m3u8&name=Sport%205%20Plus%20Israel
+
+#EXTINF:-1 group-title="Basketball",19:00 - AEL Limassol B.C. vs HKK Zrinjski Mostar
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4b2fd7e5f9.m3u8&name=Cytavision%20Sports%207%20Cyprus
+
+#EXTINF:-1 group-title="Basketball",19:30 - Skyliners Frankfurt vs s.Oliver Würzburg
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1bf0493f3b.m3u8&name=DYN%20DE
+
+#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=Magenta%20Sport%20302
+
+#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F07d63d0e65.m3u8&name=Nova%20Sports%205%20Greece
+
+#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
+
+#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
+
+#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb964da3ec0.m3u8&name=Magenta%20Sport%20303
+
+#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdce2e75902.m3u8&name=Nova%20Sports%202%20Greece
+
+#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F409ba10b0f.m3u8&name=M%2B%20Baloncesto%203%20Spain
+
+#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
+
+#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3d4513c685.m3u8&name=Magenta%20Sport%20305
+
+#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4ed1efb5e4.m3u8&name=Arena%203%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb1ec718583.m3u8&name=M%2B%20Baloncesto%205%20Spain
+
+#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
+
+#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F36d51eda59.m3u8&name=Magenta%20Sport%20304
+
+#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2f0830880.m3u8&name=Arena%204%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb50d6e58d4.m3u8&name=M%2B%20Baloncesto%204%20Spain
+
+#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
+
+#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
+
+#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
+
+#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
+
+#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
+
+#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
+
+#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
+
+#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
 
 #EXTINF:-1 group-title="Football",12:00 - Machida Zelvia vs Tampines Rovers
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ed8084122.m3u8&name=Diema%20Sport%203%20Bulgaria
@@ -205,198 +325,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a
 #EXTINF:-1 group-title="Football",23:00 - San Pedro Sacatepéquez vs Mixco
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe5d6157638.m3u8&name=Fox%20Deportes
 
-#EXTINF:-1 group-title="Fight",02:00 - TNA iMPACT #1167
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F514caab7d2.m3u8&name=AMC%20USA
-
-#EXTINF:-1 group-title="Fight",02:00 - TNA iMPACT #1167
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360%20Canada
-
-#EXTINF:-1 group-title="Fight",03:00 - AEW Dynamite #374
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2f11cc481f.m3u8&name=TBS%20USA
-
-#EXTINF:-1 group-title="Fight",03:00 - AEW Dynamite #374
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd25f2e314a.m3u8&name=TSN2
-
-#EXTINF:-1 group-title="Fight",03:00 - AEW Dynamite #374
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F50360de24a.m3u8&name=RMC%20Sport%201%20France
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour of Australasia Capital.com Australian Open
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F69e817d35c.m3u8&name=Golf%20Channel%20USA
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour of Australasia Capital.com Australian Open
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf%20UK
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Hero World Challenge
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F69e817d35c.m3u8&name=GOLF%20Channel%20USA
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Hero World Challenge
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf%20UK
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Hero World Challenge
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4a2c801ab2.m3u8&name=Sky%20Sports%20Main%20Event%20UK
-
-#EXTINF:-1 group-title="Basketball",04:00 - Phoenix Suns vs Sacramento Kings
-https://ondemand.st/embed/?id=m401910083
-
-#EXTINF:-1 group-title="Basketball",04:00 - Phoenix Suns vs Sacramento Kings
-https://ondemand.st/embed/?id=nba%2F2026-12-02%2Fsac-phx_540p
-
-#EXTINF:-1 group-title="Basketball",04:00 - Phoenix Suns vs Sacramento Kings
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F351b9e9a45.m3u8&name=NBC%20Sports%20California
-
-#EXTINF:-1 group-title="Basketball",04:00 - Phoenix Suns vs Sacramento Kings
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Falfa%2Fadmin2%2Fnba10.m3u8&name=HD%20Server
-
-#EXTINF:-1 group-title="Basketball",04:15 - Miami Hurricanes vs Alabama Crimson Tide
-https://ondemand.st/embed/?id=m401906763
-
-#EXTINF:-1 group-title="Basketball",04:15 - Miami Hurricanes vs Alabama Crimson Tide
-https://ondemand.st/embed/?id=cbb%2F2026-12-02%2Fala-mia_540p
-
-#EXTINF:-1 group-title="Basketball",05:30 - LA Clippers vs Minnesota Timberwolves
-https://ondemand.st/embed/?id=m401910084
-
-#EXTINF:-1 group-title="Basketball",05:30 - LA Clippers vs Minnesota Timberwolves
-https://ondemand.st/embed/?id=nba%2F2026-12-02%2Fmin-lac_540p
-
-#EXTINF:-1 group-title="Basketball",05:30 - LA Clippers vs Minnesota Timberwolves
-https://ondemand.st/embed/?id=nba%2F2026-12-02%2Fmin-lac%2Fhome_540p
-
-#EXTINF:-1 group-title="Basketball",05:30 - LA Clippers vs Minnesota Timberwolves
-https://ondemand.st/embed/?id=nba%2F2026-12-02%2Fmin-lac%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",05:30 - LA Clippers vs Minnesota Timberwolves
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa27df851ef.m3u8&name=NBA%20League%20Pass
-
-#EXTINF:-1 group-title="Basketball",05:30 - USC Trojans vs Washington Huskies
-https://ondemand.st/embed/?id=m401921879
-
-#EXTINF:-1 group-title="Basketball",05:30 - USC Trojans vs Washington Huskies
-https://ondemand.st/embed/?id=cbb%2F2026-12-02%2Fwash-usc_540p
-
-#EXTINF:-1 group-title="Basketball",11:00 - Brisbane Bullets vs Perth Wildcats
-https://ondemand.st/embed/?id=m401875304
-
-#EXTINF:-1 group-title="Basketball",11:00 - Brisbane Bullets vs Perth Wildcats
-https://ondemand.st/embed/?id=nbl%2F2026-12-03%2Fbri-per_540p
-
-#EXTINF:-1 group-title="Basketball",17:30 - Elitzur Ramla vs Universitatea Cluj-Napoca Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc48db597b1.m3u8&name=Sport%205%20Plus%20Israel
-
-#EXTINF:-1 group-title="Basketball",19:00 - AEL Limassol B.C. vs HKK Zrinjski Mostar
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4b2fd7e5f9.m3u8&name=Cytavision%20Sports%207%20Cyprus
-
-#EXTINF:-1 group-title="Basketball",19:30 - Skyliners Frankfurt vs s.Oliver Würzburg
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1bf0493f3b.m3u8&name=DYN%20DE
-
-#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=Magenta%20Sport%20302
-
-#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F07d63d0e65.m3u8&name=Nova%20Sports%205%20Greece
-
-#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
-
-#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",19:30 - Anadolu Efes vs Valencia
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
-
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb964da3ec0.m3u8&name=Magenta%20Sport%20303
-
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdce2e75902.m3u8&name=Nova%20Sports%202%20Greece
-
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F409ba10b0f.m3u8&name=M%2B%20Baloncesto%203%20Spain
-
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
-
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Crvena Zvezda
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3d4513c685.m3u8&name=Magenta%20Sport%20305
-
-#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4ed1efb5e4.m3u8&name=Arena%203%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb1ec718583.m3u8&name=M%2B%20Baloncesto%205%20Spain
-
-#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
-
-#EXTINF:-1 group-title="Basketball",20:45 - Hapoel TLV vs Milan
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F36d51eda59.m3u8&name=Magenta%20Sport%20304
-
-#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2f0830880.m3u8&name=Arena%204%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb50d6e58d4.m3u8&name=M%2B%20Baloncesto%204%20Spain
-
-#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
-
-#EXTINF:-1 group-title="Basketball",21:00 - Bayern Munich vs Paris
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
-
-#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
-
-#EXTINF:-1 group-title="Basketball",21:45 - Real Madrid vs FC Barcelona
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virtus Bologna vs Partizan
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
-
-#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
-
-#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
-
-#EXTINF:-1 group-title="Basketball",22:00 - Baskonia vs Maccabi
-https://ondemand.st/player/hls/?v=540&url=%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
-
-#EXTINF:-1 group-title="Hockey",04:30 - Utah Mammoth vs Winnipeg Jets
-https://ondemand.st/embed/?id=m401892842
-
-#EXTINF:-1 group-title="Hockey",04:30 - Utah Mammoth vs Winnipeg Jets
-https://ondemand.st/embed/?id=nhl%2F2026-12-02%2Fwpg-uta_540p
-
-#EXTINF:-1 group-title="Hockey",04:30 - Utah Mammoth vs Winnipeg Jets
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5ba39a95b5.m3u8&name=Viaplay%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Hockey",04:30 - Utah Mammoth vs Winnipeg Jets
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3
-
 #EXTINF:-1 group-title="Snooker",15:00 - World Snooker Leasing Options UK Championship, Round 2, day 2
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdaa3b12552.m3u8&name=BBC%20Two%20UK
 
@@ -430,41 +358,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fea
 #EXTINF:-1 group-title="Rugby",22:00 - Biarritz Olympique vs Provence
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5caa22b446.m3u8&name=Canal%2B%20Sport%20France
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",09:00 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",09:00 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",09:00 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",09:00 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",09:00 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",09:00 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",09:00 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",09:00 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",09:00 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",09:00 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",09:00 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",09:00 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",06:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",09:00 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

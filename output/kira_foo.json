@@ -106,7 +106,7 @@
     "end_iso": "2026-12-04T13:35:00.000Z",
     "date": "Friday, 04 December 2026",
     "time": "13:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/bengaluru-vs-delhi",
     "servers": [
       {
@@ -154,7 +154,28 @@
     "time": "21:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/bayern-munchen-vs-paderborn",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/bayern-munchen-vs-paderborn/4244",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Deutsch",
+        "url": "https://playerdee.top/alpha/bayern-munchen-vs-paderborn/4245",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
+        }
+      }
+    ]
   },
   {
     "title": "Bradford City Wimborne Town",
@@ -166,7 +187,41 @@
     "time": "21:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/bradford-city-vs-wimborne-town",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/bradford-city-vs-wimborne-town/4246",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Bath Rugby Bristol Bears",
+    "category": "Bath Rugby",
+    "logo": "https://cdn.img4every1.org/team/bath-rugby/logo.webp",
+    "start_iso": "2026-12-04T19:45:00.000Z",
+    "end_iso": "2026-12-04T22:00:00.000Z",
+    "date": "Friday, 04 December 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/bath-vs-bristol-bears",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/bath-vs-bristol-bears/4227",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "AS Roma Bologna",
@@ -178,7 +233,28 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/roma-vs-bologna",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/roma-vs-bologna/4247",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "SD",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/roma-vs-bologna/4248",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Leinster Ospreys",
@@ -236,7 +312,38 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/psg-vs-toulouse",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/psg-vs-toulouse/4249",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/psg-vs-toulouse/4250",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/psg-vs-toulouse/4251",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Deportivo Alavés Espanyol",
@@ -248,7 +355,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/alaves-vs-espanyol",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/alaves-vs-espanyol/4252",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "West Ham United Sheffield United",
@@ -287,6 +405,62 @@
     "servers": []
   },
   {
+    "title": "Bulls Lions",
+    "category": "Bulls",
+    "logo": "https://cdn.img4every1.org/team/bulls/logo.webp",
+    "start_iso": "2026-12-05T12:30:00.000Z",
+    "end_iso": "2026-12-05T14:45:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "14:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/bulls-vs-lions",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/bulls-vs-lions/4229",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Bolton Wanderers Blackburn Rovers",
+    "category": "Bolton Wanderers",
+    "logo": "https://cdn.img4every1.org/team/bolton-wanderers/logo.webp",
+    "start_iso": "2026-12-05T12:30:00.000Z",
+    "end_iso": "2026-12-05T14:40:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "14:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/bolton-wanderers-vs-blackburn-rovers",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/bolton-wanderers-vs-blackburn-rovers/4239",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/bolton-wanderers-vs-blackburn-rovers/4240",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
     "title": "Liverpool Chelsea",
     "category": "Liverpool",
     "logo": "https://cdn.img4every1.org/team/liverpool/logo.webp",
@@ -299,6 +473,18 @@
     "servers": []
   },
   {
+    "title": "Racing Santander Deportivo La Coruña",
+    "category": "Racing Santander",
+    "logo": "https://cdn.img4every1.org/team/racing-santander/logo.webp",
+    "start_iso": "2026-12-05T13:00:00.000Z",
+    "end_iso": "2026-12-05T15:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "15:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/racing-santander-vs-deportivo-la-coruna",
+    "servers": []
+  },
+  {
     "title": "Inter Kashi Mohun Bagan",
     "category": "Inter Kashi",
     "logo": "https://cdn.img4every1.org/team/inter-kashi/logo.webp",
@@ -308,6 +494,205 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/inter-kashi-vs-mohun-bagan",
+    "servers": []
+  },
+  {
+    "title": "Bayer Leverkusen Borussia M'gladbach",
+    "category": "Bayer Leverkusen",
+    "logo": "https://cdn.img4every1.org/team/bayer-leverkusen/logo.webp",
+    "start_iso": "2026-12-05T14:30:00.000Z",
+    "end_iso": "2026-12-05T16:40:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "16:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/bayer-leverkusen-vs-borussia-mgladbach",
+    "servers": []
+  },
+  {
+    "title": "Exeter Chiefs Sale Sharks",
+    "category": "Exeter Chiefs",
+    "logo": "https://cdn.img4every1.org/team/exeter-chiefs/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:15:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/exeter-chiefs-vs-sale-sharks",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/exeter-chiefs-vs-sale-sharks/4238",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Newcastle Falcons Gloucester Rugby",
+    "category": "Newcastle Falcons",
+    "logo": "https://cdn.img4every1.org/team/newcastle-falcons/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:15:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/newcastle-vs-gloucester",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/newcastle-vs-gloucester/4232",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cardiff Blues Ulster",
+    "category": "Cardiff Blues",
+    "logo": "https://cdn.img4every1.org/team/cardiff-blues/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:15:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/cardiff-blues-vs-ulster",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/cardiff-blues-vs-ulster/4231",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "The Sharks Stormers",
+    "category": "The Sharks",
+    "logo": "https://cdn.img4every1.org/team/the-sharks/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:15:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/sharks-vs-stormers",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/sharks-vs-stormers/4230",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Aston Villa Crystal Palace",
+    "category": "Aston Villa",
+    "logo": "https://cdn.img4every1.org/team/aston-villa/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/aston-villa-vs-crystal-palace",
+    "servers": []
+  },
+  {
+    "title": "Manchester United Coventry City",
+    "category": "Manchester United",
+    "logo": "https://cdn.img4every1.org/team/manchester-united/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/manchester-united-vs-coventry-city",
+    "servers": []
+  },
+  {
+    "title": "AFC Bournemouth Hull City",
+    "category": "AFC Bournemouth",
+    "logo": "https://cdn.img4every1.org/team/afc-bournemouth/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/bournemouth-vs-hull-city",
+    "servers": []
+  },
+  {
+    "title": "Leeds United Ipswich Town",
+    "category": "Leeds United",
+    "logo": "https://cdn.img4every1.org/team/leeds-united/logo.webp",
+    "start_iso": "2026-12-05T15:00:00.000Z",
+    "end_iso": "2026-12-05T17:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/leeds-united-vs-ipswich-town",
+    "servers": []
+  },
+  {
+    "title": "Leicester Tigers Harlequins",
+    "category": "Leicester Tigers",
+    "logo": "https://cdn.img4every1.org/team/leicester-tigers/logo.webp",
+    "start_iso": "2026-12-05T15:05:00.000Z",
+    "end_iso": "2026-12-05T17:20:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:05",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/leicester-tigers-vs-harlequins",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/leicester-tigers-vs-harlequins/4233",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Levante Rayo Vallecano",
+    "category": "Levante",
+    "logo": "https://cdn.img4every1.org/team/levante/logo.webp",
+    "start_iso": "2026-12-05T15:15:00.000Z",
+    "end_iso": "2026-12-05T17:20:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/levante-vs-rayo-vallecano",
+    "servers": []
+  },
+  {
+    "title": "Benfica Nacional de Madeira",
+    "category": "Benfica",
+    "logo": "https://cdn.img4every1.org/team/benfica/logo.webp",
+    "start_iso": "2026-12-05T15:30:00.000Z",
+    "end_iso": "2026-12-05T17:40:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "17:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/benfica-vs-nacional",
     "servers": []
   },
   {
@@ -332,6 +717,147 @@
         }
       }
     ]
+  },
+  {
+    "title": "Inter Milan Frosinone Calcio",
+    "category": "Inter Milan",
+    "logo": "https://cdn.img4every1.org/team/inter-milan/logo.webp",
+    "start_iso": "2026-12-05T17:00:00.000Z",
+    "end_iso": "2026-12-05T19:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/inter-milan-vs-frosinone",
+    "servers": []
+  },
+  {
+    "title": "Leicester City Dover Athletic",
+    "category": "Leicester City",
+    "logo": "https://cdn.img4every1.org/team/leicester-city/logo.webp",
+    "start_iso": "2026-12-05T17:15:00.000Z",
+    "end_iso": "2026-12-05T19:25:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/leicester-city-vs-dover-athletic",
+    "servers": []
+  },
+  {
+    "title": "Scarlets Connacht",
+    "category": "Scarlets",
+    "logo": "https://cdn.img4every1.org/team/scarlets/logo.webp",
+    "start_iso": "2026-12-05T17:15:00.000Z",
+    "end_iso": "2026-12-05T19:30:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/scarlets-vs-connacht",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/scarlets-vs-connacht/4234",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Eintracht Frankfurt Werder Bremen",
+    "category": "Eintracht Frankfurt",
+    "logo": "https://cdn.img4every1.org/team/eintracht-frankfurt/logo.webp",
+    "start_iso": "2026-12-05T17:30:00.000Z",
+    "end_iso": "2026-12-05T19:40:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-werder-bremen",
+    "servers": []
+  },
+  {
+    "title": "Saracens Northampton Saints",
+    "category": "Saracens",
+    "logo": "https://cdn.img4every1.org/team/saracens/logo.webp",
+    "start_iso": "2026-12-05T17:30:00.000Z",
+    "end_iso": "2026-12-05T19:45:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/saracens-vs-northampton",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/saracens-vs-northampton/4235",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Real Sociedad Villarreal",
+    "category": "Real Sociedad",
+    "logo": "https://cdn.img4every1.org/team/real-sociedad/logo.webp",
+    "start_iso": "2026-12-05T17:30:00.000Z",
+    "end_iso": "2026-12-05T19:35:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/real-sociedad-vs-villarreal",
+    "servers": []
+  },
+  {
+    "title": "Nottingham Forest Brighton & Hove Albion",
+    "category": "Nottingham Forest",
+    "logo": "https://cdn.img4every1.org/team/nottingham-forest/logo.webp",
+    "start_iso": "2026-12-05T17:30:00.000Z",
+    "end_iso": "2026-12-05T19:35:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/nottm-forest-vs-brighton",
+    "servers": []
+  },
+  {
+    "title": "England Ukraine",
+    "category": "England",
+    "logo": "https://cdn.img4every1.org/team/england/logo.webp",
+    "start_iso": "2026-12-05T17:30:00.000Z",
+    "end_iso": "2026-12-05T19:40:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/england-vs-ukraine",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/england-vs-ukraine/4241",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Porto Santa Clara",
+    "category": "Porto",
+    "logo": "https://cdn.img4every1.org/team/porto/logo.webp",
+    "start_iso": "2026-12-05T18:00:00.000Z",
+    "end_iso": "2026-12-05T20:10:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/porto-vs-santa-clara",
+    "servers": []
   },
   {
     "title": "Adesanya Magomedov",
@@ -367,111 +893,97 @@
     ]
   },
   {
-    "title": "Arsenal Tottenham Hotspur",
-    "category": "Arsenal",
-    "logo": "https://cdn.img4every1.org/team/arsenal/logo.webp",
-    "start_iso": "2026-12-06T16:30:00.000Z",
-    "end_iso": "2026-12-06T18:35:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "18:30",
+    "title": "Lecce Napoli",
+    "category": "Lecce",
+    "logo": "https://cdn.img4every1.org/team/lecce/logo.webp",
+    "start_iso": "2026-12-05T19:45:00.000Z",
+    "end_iso": "2026-12-05T21:50:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "21:45",
     "status": "next",
-    "event_url": "https://footystreams.pk/events/arsenal-vs-spurs",
+    "event_url": "https://footystreams.pk/events/lecce-vs-napoli",
     "servers": []
   },
   {
-    "title": "Cincinnati Bengals Cleveland Browns",
-    "category": "Cincinnati Bengals",
-    "logo": "https://cdn.img4every1.org/team/cincinnati-bengals/logo.webp",
-    "start_iso": "2026-12-06T18:00:00.000Z",
-    "end_iso": "2026-12-06T21:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:00",
+    "title": "Munster Zebre",
+    "category": "Munster",
+    "logo": "https://cdn.img4every1.org/team/munster/logo.webp",
+    "start_iso": "2026-12-05T19:45:00.000Z",
+    "end_iso": "2026-12-05T22:00:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "21:45",
     "status": "next",
-    "event_url": "https://footystreams.pk/events/bengals-vs-browns-live-stream",
+    "event_url": "https://footystreams.pk/events/munster-vs-zebre",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/munster-vs-zebre/4237",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Glasgow Warriors Benetton",
+    "category": "Glasgow Warriors",
+    "logo": "https://cdn.img4every1.org/team/glasgow-warriors/logo.webp",
+    "start_iso": "2026-12-05T19:45:00.000Z",
+    "end_iso": "2026-12-05T22:00:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/glasgow-warriors-vs-benetton-treviso",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/glasgow-warriors-vs-benetton-treviso/4236",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Barrow AFC Kidderminster Harriers",
+    "category": "Barrow AFC",
+    "logo": "https://cdn.img4every1.org/team/barrow-afc/logo.webp",
+    "start_iso": "2026-12-05T20:00:00.000Z",
+    "end_iso": "2026-12-05T22:10:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/barrow-vs-kidderminster-harriers",
     "servers": []
   },
   {
-    "title": "Green Bay Packers New Orleans Saints",
-    "category": "Green Bay Packers",
-    "logo": "https://cdn.img4every1.org/team/green-bay-packers/logo.webp",
-    "start_iso": "2026-12-06T18:00:00.000Z",
-    "end_iso": "2026-12-06T21:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:00",
+    "title": "FC Barcelona Celta de Vigo",
+    "category": "FC Barcelona",
+    "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
+    "start_iso": "2026-12-05T20:00:00.000Z",
+    "end_iso": "2026-12-05T22:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "22:00",
     "status": "next",
-    "event_url": "https://footystreams.pk/events/packers-vs-saints",
+    "event_url": "https://footystreams.pk/events/barcelona-vs-celta-vigo",
     "servers": []
   },
   {
-    "title": "New York Giants San Francisco 49ers",
-    "category": "New York Giants",
-    "logo": "https://cdn.img4every1.org/team/new-york-giants/logo.webp",
-    "start_iso": "2026-12-06T18:00:00.000Z",
-    "end_iso": "2026-12-06T21:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:00",
+    "title": "Manchester City Brentford",
+    "category": "Manchester City",
+    "logo": "https://cdn.img4every1.org/team/manchester-city/logo.webp",
+    "start_iso": "2026-12-05T20:00:00.000Z",
+    "end_iso": "2026-12-05T22:05:00.000Z",
+    "date": "Saturday, 05 December 2026",
+    "time": "22:00",
     "status": "next",
-    "event_url": "https://footystreams.pk/events/new-york-giants-vs-san-francisco-49ers",
-    "servers": []
-  },
-  {
-    "title": "Washington Commanders Tennessee Titans",
-    "category": "Washington Commanders",
-    "logo": "https://cdn.img4every1.org/team/washington-commanders/logo.webp",
-    "start_iso": "2026-12-06T18:00:00.000Z",
-    "end_iso": "2026-12-06T21:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/commanders-vs-titans",
-    "servers": []
-  },
-  {
-    "title": "Chicago Bears Jacksonville Jaguars",
-    "category": "Chicago Bears",
-    "logo": "https://cdn.img4every1.org/team/chicago-bears/logo.webp",
-    "start_iso": "2026-12-06T18:00:00.000Z",
-    "end_iso": "2026-12-06T21:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/bears-vs-jaguars",
-    "servers": []
-  },
-  {
-    "title": "Atlanta Falcons Detroit Lions",
-    "category": "Atlanta Falcons",
-    "logo": "https://cdn.img4every1.org/team/atlanta-falcons/logo.webp",
-    "start_iso": "2026-12-06T18:00:00.000Z",
-    "end_iso": "2026-12-06T21:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/falcons-vs-lions",
-    "servers": []
-  },
-  {
-    "title": "Los Angeles Chargers Tampa Bay Buccaneers",
-    "category": "Los Angeles Chargers",
-    "logo": "https://cdn.img4every1.org/team/los-angeles-chargers/logo.webp",
-    "start_iso": "2026-12-06T18:15:00.000Z",
-    "end_iso": "2026-12-06T21:25:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:15",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/chargers-vs-buccaneers",
-    "servers": []
-  },
-  {
-    "title": "Denver Broncos Miami Dolphins",
-    "category": "Denver Broncos",
-    "logo": "https://cdn.img4every1.org/team/denver-broncos/logo.webp",
-    "start_iso": "2026-12-06T21:05:00.000Z",
-    "end_iso": "2026-12-07T00:15:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "23:05",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/denver-broncos-vs-miami-dolphins",
+    "event_url": "https://footystreams.pk/events/manchester-city-vs-brentford",
     "servers": []
   }
 ]

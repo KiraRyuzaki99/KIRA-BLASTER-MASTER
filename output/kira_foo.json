@@ -99,29 +99,6 @@
     ]
   },
   {
-    "title": "East Bengal Punjab FC",
-    "category": "East Bengal",
-    "logo": "https://cdn.img4every1.org/team/east-bengal/logo.webp",
-    "start_iso": "2026-12-04T14:00:00.000Z",
-    "end_iso": "2026-12-04T16:05:00.000Z",
-    "date": "Friday, 04 December 2026",
-    "time": "16:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/eastt-bengal-vs-punjab",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/eastt-bengal-vs-punjab/4224",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Bayern München Paderborn",
     "category": "Bayern München",
     "logo": "https://cdn.img4every1.org/team/bayern-munchen/logo.webp",
@@ -973,6 +950,18 @@
     "time": "22:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/sporting-braga-vs-arouca",
+    "servers": []
+  },
+  {
+    "title": "Torino Genoa",
+    "category": "Torino",
+    "logo": "https://cdn.img4every1.org/team/torino/logo.webp",
+    "start_iso": "2026-12-06T11:30:00.000Z",
+    "end_iso": "2026-12-06T13:40:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "13:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/torino-vs-genoa",
     "servers": []
   }
 ]

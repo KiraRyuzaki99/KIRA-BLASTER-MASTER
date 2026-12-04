@@ -1,14 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Football",04:40 - Monterrey vs Guadalajara
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F37f5ebbe52.m3u8&name=TUDN%20MX
-
-#EXTINF:-1 group-title="Football",04:40 - Monterrey vs Guadalajara
+#EXTINF:-1 group-title="Football",05:00 - Monterrey vs Guadalajara
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fda07f60d06.m3u8&name=TUDN%20USA
-
-#EXTINF:-1 group-title="Football",04:40 - Monterrey vs Guadalajara
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4b3aadcbe5.m3u8&name=Univision%20USA
 
 #EXTINF:-1 group-title="Football",12:30 - Slavia Sofia vs Botev Vratsa
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8683fa2a7c.m3u8&name=Diema%20Sport%20Bulgaria
@@ -34,6 +28,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec
 #EXTINF:-1 group-title="Football",15:00 - Maccabi Herzliya vs Hapoel Rishon LeZion
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0f67b4c6cc.m3u8&name=Server%201
 
+#EXTINF:-1 group-title="Football",15:00 - Al-Ramtha vs Shabab Al-Ordon
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe3c05f3d87.m3u8&name=Jordan%20TV%20Sport
+
 #EXTINF:-1 group-title="Football",15:15 - Beroe vs Chernomorets 1919 Burgas
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8683fa2a7c.m3u8&name=Diema%20Sport%20Bulgaria
 
@@ -50,13 +47,13 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1e
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F72b2e9ded6.m3u8&name=Match%20Premier%20Russia
 
 #EXTINF:-1 group-title="Football",17:15 - Al Ahli vs Al Faisaly
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcfbbfda8f8.m3u8&name=Thmanyah%202
+
+#EXTINF:-1 group-title="Football",17:15 - Al Ahli vs Al Faisaly
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb7c2124b85.m3u8&name=Sport%20TV2%20Portugal
 
 #EXTINF:-1 group-title="Football",17:15 - Al Ahli vs Al Faisaly
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7ec69e034e.m3u8&name=Movistar%20Liga%20de%20Campeones%202
-
-#EXTINF:-1 group-title="Football",17:15 - Al Ahli vs Al Faisaly
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=Vamos%202%20Spain
 
 #EXTINF:-1 group-title="Football",18:00 - Pardubice vs Slavia Prague
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec916bda15.m3u8&name=Oneplay%20Sport%201%20CZ
@@ -67,11 +64,17 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F38
 #EXTINF:-1 group-title="Football",18:00 - Durban City vs Azam
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc48db597b1.m3u8&name=Sport%205%20Plus%20Israel
 
+#EXTINF:-1 group-title="Football",18:00 - Durban City vs Azam
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd58cd0bd41.m3u8&name=beIN%20Sports%20HD%201
+
 #EXTINF:-1 group-title="Football",18:30 - Dynamo Makhachkala vs Krylia Sovetov
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F72b2e9ded6.m3u8&name=Match%20Premier%20Russia
 
 #EXTINF:-1 group-title="Football",18:30 - Dynamo Makhachkala vs Krylia Sovetov
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98ab9a4bba.m3u8&name=Arena%20Sport%201x2%20Serbia
+
+#EXTINF:-1 group-title="Football",18:35 - Qadsia vs Kazma
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F59b807e4a5.m3u8&name=KTV%20Sport
 
 #EXTINF:-1 group-title="Football",19:00 - Wieczysta Kraków vs Korona Kielce
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F41808b2ae3.m3u8&name=Canal%2B%20Sport%203%20Poland
@@ -130,9 +133,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffc
 #EXTINF:-1 group-title="Football",20:00 - Farul Constanța vs FCSB
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fab8d608b66.m3u8&name=Prima%20Sport%201%20Romania
 
-#EXTINF:-1 group-title="Football",20:00 - Leixões vs Feirense
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff9e5b3bdd3.m3u8&name=Sport%20TV%2B%20Portugal
-
 #EXTINF:-1 group-title="Football",20:30 - SC Rheindorf Altach vs RB Salzburg
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe2d6b45cd1.m3u8&name=Sky%20Sport%20Austria%201
 
@@ -176,6 +176,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F43
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2b482b535f.m3u8&name=beIN%20Sports%20MAX%205%20France
 
 #EXTINF:-1 group-title="Football",21:00 - Montpellier vs Nantes
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec14aa2419.m3u8&name=beIN%20Sports%201%20France
+
+#EXTINF:-1 group-title="Football",21:00 - Montpellier vs Nantes
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff39e5b08d0.m3u8&name=Arena%20Sport%207%20Serbia
 
 #EXTINF:-1 group-title="Football",21:00 - Montpellier vs Nantes
@@ -192,6 +195,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc7
 
 #EXTINF:-1 group-title="Football",21:00 - MC Alger vs Zamalek
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc17b7963e3.m3u8&name=beIN%20SPORTS%20XTRA
+
+#EXTINF:-1 group-title="Football",21:00 - MC Alger vs Zamalek
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd58cd0bd41.m3u8&name=beIN%20Sports%20HD%201
 
 #EXTINF:-1 group-title="Football",21:15 - Stade Nyonnais vs Kriens
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=Blue%20Sport%20D%201
@@ -277,9 +283,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28
 #EXTINF:-1 group-title="Football",22:00 - Marco 09 vs Varzim
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7971ad90be.m3u8&name=Canal%2011%20Portugal
 
-#EXTINF:-1 group-title="Football",22:00 - Union Saint-Gilloise vs Westerlo
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb50d6e58d4.m3u8&name=Tipik%20Belgium
-
 #EXTINF:-1 group-title="Football",22:00 - Alavés vs Espanyol
 https://ondemand.st/embed/?id=mm-own-276260c736
 
@@ -313,158 +316,35 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f
 #EXTINF:-1 group-title="Football",22:15 - Sporting CP vs Maritimo
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a8fb69cb6.m3u8&name=ESPN4%20Brazil
 
-#EXTINF:-1 group-title="Hockey",02:00 - Toronto Maple Leafs vs Florida Panthers
-https://ondemand.st/embed/?id=m401892843
+#EXTINF:-1 group-title="Fight",04:00 - TNA Impact
+https://ondemand.st/embed/?id=mm-fight-ppv-33231
 
-#EXTINF:-1 group-title="Hockey",02:00 - Toronto Maple Leafs vs Florida Panthers
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Ffla-tor_540p
+#EXTINF:-1 group-title="Fight",04:00 - TNA Impact
+https://ondemand.st/embed/?id=tna%2F2026-12-03_540p
 
-#EXTINF:-1 group-title="Hockey",02:00 - Toronto Maple Leafs vs Florida Panthers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe9c0ee8ab4.m3u8&name=TSN4
+#EXTINF:-1 group-title="Fight",15:30 - ONE Friday Fights 181 Petsangwan vs Jomhod
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd43268eb45.m3u8&name=beIN%20Sports%20USA
 
-#EXTINF:-1 group-title="Hockey",02:00 - Ottawa Senators vs New Jersey Devils
-https://ondemand.st/embed/?id=m401892844
+#EXTINF:-1 group-title="Fight",15:30 - ONE Friday Fights 181 Petsangwan vs Jomhod
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Faf1507623a.m3u8&name=beIN%20Sports%203%20Malaysia
 
-#EXTINF:-1 group-title="Hockey",02:00 - Ottawa Senators vs New Jersey Devils
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fnj-ott_540p
+#EXTINF:-1 group-title="Fight",15:30 - ONE Friday Fights 181 Petsangwan vs Jomhod
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28e67da889.m3u8&name=beIN%20Sport%20Espanol
 
-#EXTINF:-1 group-title="Hockey",02:00 - Ottawa Senators vs New Jersey Devils
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd750eeeaec.m3u8&name=TSN5
+#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
+https://ondemand.st/embed/?id=m401873096
 
-#EXTINF:-1 group-title="Hockey",02:00 - Ottawa Senators vs New Jersey Devils
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa9b015c29e.m3u8&name=RDS%20CA
+#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
+https://ondemand.st/embed/?id=nfl%2F2026-12-03%2Fkc-lar_540p
 
-#EXTINF:-1 group-title="Hockey",02:00 - Detroit Red Wings vs Colorado Avalanche
-https://ondemand.st/embed/?id=m401892845
+#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F472c235c30.m3u8&name=Sky%20Sports%20NFL%20UK
 
-#EXTINF:-1 group-title="Hockey",02:00 - Detroit Red Wings vs Colorado Avalanche
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fcol-det_540p
+#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26e4646f90.m3u8&name=TSN1
 
-#EXTINF:-1 group-title="Hockey",02:00 - Detroit Red Wings vs Colorado Avalanche
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4d6dffafb2.m3u8&name=Altitude%20USA
-
-#EXTINF:-1 group-title="Hockey",02:00 - Detroit Red Wings vs Colorado Avalanche
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa0393c255a.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Hockey",02:00 - New York Rangers vs San Jose Sharks
-https://ondemand.st/embed/?id=m401892846
-
-#EXTINF:-1 group-title="Hockey",02:00 - New York Rangers vs San Jose Sharks
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fsj-nyr_540p
-
-#EXTINF:-1 group-title="Hockey",02:00 - New York Rangers vs San Jose Sharks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F351b9e9a45.m3u8&name=NBC%20Sports%20California
-
-#EXTINF:-1 group-title="Hockey",02:00 - New York Rangers vs San Jose Sharks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2f0830880.m3u8&name=V%20Sport%20Vinter
-
-#EXTINF:-1 group-title="Hockey",02:00 - Carolina Hurricanes vs Columbus Blue Jackets
-https://ondemand.st/embed/?id=m401892848
-
-#EXTINF:-1 group-title="Hockey",02:00 - Carolina Hurricanes vs Columbus Blue Jackets
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fcbj-car_540p
-
-#EXTINF:-1 group-title="Hockey",02:30 - Philadelphia Flyers vs New York Islanders
-https://ondemand.st/embed/?id=m401892847
-
-#EXTINF:-1 group-title="Hockey",02:30 - Philadelphia Flyers vs New York Islanders
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fnyi-phi_540p
-
-#EXTINF:-1 group-title="Hockey",03:00 - Nashville Predators vs Chicago Blackhawks
-https://ondemand.st/embed/?id=m401892849
-
-#EXTINF:-1 group-title="Hockey",03:00 - Nashville Predators vs Chicago Blackhawks
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fchi-nsh_540p
-
-#EXTINF:-1 group-title="Hockey",03:00 - Calgary Flames vs Buffalo Sabres
-https://ondemand.st/embed/?id=m401892850
-
-#EXTINF:-1 group-title="Hockey",03:00 - Calgary Flames vs Buffalo Sabres
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fbuf-cgy_540p
-
-#EXTINF:-1 group-title="Hockey",03:00 - Edmonton Oilers vs Washington Capitals
-https://ondemand.st/embed/?id=m401892851
-
-#EXTINF:-1 group-title="Hockey",03:00 - Edmonton Oilers vs Washington Capitals
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fwsh-edm_540p
-
-#EXTINF:-1 group-title="Hockey",03:00 - Edmonton Oilers vs Washington Capitals
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdf3f9217ec.m3u8&name=TVA%20Sports%202%20CA
-
-#EXTINF:-1 group-title="Hockey",05:00 - Seattle Kraken vs Dallas Stars
-https://ondemand.st/embed/?id=m401892852
-
-#EXTINF:-1 group-title="Hockey",05:00 - Seattle Kraken vs Dallas Stars
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fdal-sea_540p
-
-#EXTINF:-1 group-title="Hockey",05:00 - Seattle Kraken vs Dallas Stars
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F409ba10b0f.m3u8&name=NHL%20Gamecenter
-
-#EXTINF:-1 group-title="Hockey",05:00 - Seattle Kraken vs Dallas Stars
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e1f6867a7.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vegas Golden Knights vs Utah Mammoth
-https://ondemand.st/embed/?id=m401892853
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vegas Golden Knights vs Utah Mammoth
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Futa-vgk_540p
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vegas Golden Knights vs Utah Mammoth
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vegas Golden Knights vs Utah Mammoth
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360
-
-#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
-https://ondemand.st/embed/?id=m401892854
-
-#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
-https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fmin-la_540p
-
-#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb50d6e58d4.m3u8&name=NHL%20Gamecenter
-
-#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbb2138291b.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2f0830880.m3u8&name=V%20Sport%20Vinter
-
-#EXTINF:-1 group-title="Basketball",02:30 - Miami Heat vs Washington Wizards
-https://ondemand.st/embed/?id=m401910086
-
-#EXTINF:-1 group-title="Basketball",02:30 - Miami Heat vs Washington Wizards
-https://ondemand.st/embed/?id=nba%2F2026-12-03%2Fwsh-mia_540p
-
-#EXTINF:-1 group-title="Basketball",02:30 - Miami Heat vs Washington Wizards
-https://ondemand.st/embed/?id=nba%2F2026-12-03%2Fwsh-mia%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",02:30 - Miami Heat vs Washington Wizards
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Falfa%2Ftedesco%2Fnba.m3u8&name=HD%20Server
-
-#EXTINF:-1 group-title="Basketball",02:30 - Miami Heat vs Washington Wizards
-https://ondemand.st/embed/?id=nba%2F2026-12-03%2Fwsh-mia%2Faway
-
-#EXTINF:-1 group-title="Basketball",03:00 - Chicago Bulls vs Cleveland Cavaliers
-https://ondemand.st/embed/?id=m401910087
-
-#EXTINF:-1 group-title="Basketball",03:00 - Chicago Bulls vs Cleveland Cavaliers
-https://ondemand.st/embed/?id=nba%2F2026-12-03%2Fcle-chi_540p
-
-#EXTINF:-1 group-title="Basketball",03:00 - Chicago Bulls vs Cleveland Cavaliers
-https://ondemand.st/embed/?id=nba%2F2026-12-03%2Fcle-chi%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",03:00 - Chicago Bulls vs Cleveland Cavaliers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Falfa%2Fadmin2%2Fnba2.m3u8&name=HD%20Server
-
-#EXTINF:-1 group-title="Basketball",03:00 - Chicago Bulls vs Cleveland Cavaliers
-https://ondemand.st/embed/?id=nba%2F2026-12-03%2Fcle-chi%2Faway
-
-#EXTINF:-1 group-title="Basketball",04:00 - Vanderbilt Commodores vs Notre Dame Fighting Irish
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c1c199431.m3u8&name=ESPN%20USA
-
-#EXTINF:-1 group-title="Basketball",04:00 - Vanderbilt Commodores vs Notre Dame Fighting Irish
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd25f2e314a.m3u8&name=TSN2
+#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec5c423d04.m3u8&name=Fox%20Sports%203%20Argentina
 
 #EXTINF:-1 group-title="Basketball",05:00 - Portland Trail Blazers vs Utah Jazz
 https://ondemand.st/embed/?id=m401910089
@@ -476,10 +356,10 @@ https://ondemand.st/embed/?id=nba%2F2026-12-03%2Futah-por_540p
 https://ondemand.st/embed/?id=nba%2F2026-12-03%2Futah-por%2Faway_540p
 
 #EXTINF:-1 group-title="Basketball",05:00 - Portland Trail Blazers vs Utah Jazz
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff9e5b3bdd3.m3u8&name=NBA%20League%20Pass
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Falfa%2Fadmin2%2Fnba3.m3u8&name=HD%20Server
 
 #EXTINF:-1 group-title="Basketball",05:00 - Portland Trail Blazers vs Utah Jazz
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F999832f7c5.m3u8&name=Server%201
+https://ondemand.st/embed/?id=nba%2F2026-12-03%2Futah-por%2Faway
 
 #EXTINF:-1 group-title="Basketball",08:30 - New Zealand Breakers vs Melbourne United
 https://ondemand.st/embed/?id=m401875321
@@ -492,9 +372,6 @@ https://ondemand.st/embed/?id=m401875323
 
 #EXTINF:-1 group-title="Basketball",10:30 - Illawarra Hawks vs Sydney Kings
 https://ondemand.st/embed/?id=nbl%2F2026-12-04%2Fhwk-syd_540p
-
-#EXTINF:-1 group-title="Basketball",16:30 - Uralmash Ekaterinburg vs PBC CSKA Moscow
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb50d6e58d4.m3u8&name=Match%20Igra%20Russia
 
 #EXTINF:-1 group-title="Basketball",19:00 - Górnik Wałbrzych vs Twarde Pierniki Toruń
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ddfd3e1fb.m3u8&name=Polsat%20Sport%20Extra%204%20Poland
@@ -557,7 +434,7 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa2
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbbb38096a3.m3u8&name=Arena%20Sport%204%20Serbia
 
 #EXTINF:-1 group-title="Basketball",21:30 - Baskonia vs Maccabi Tel Aviv BC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcfffc48166.m3u8&name=Server%201
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8d81ac280f.m3u8&name=M%2B%20Baloncesto%202%20Spain
 
 #EXTINF:-1 group-title="Basketball",21:30 - Virtus Pallacanestro Bologna vs KK Partizan
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fffd1359af6.m3u8&name=Magenta%20Sport%20307
@@ -566,37 +443,28 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fff
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F07d63d0e65.m3u8&name=Nova%20Sports%205%20Greece
 
 #EXTINF:-1 group-title="Basketball",21:30 - Virtus Pallacanestro Bologna vs KK Partizan
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F409ba10b0f.m3u8&name=M%2B%20Baloncesto%203%20Spain
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7887ef47e3.m3u8&name=Server%201
 
-#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
-https://ondemand.st/embed/?id=m401873096
+#EXTINF:-1 group-title="Hockey",05:00 - Seattle Kraken vs Dallas Stars
+https://ondemand.st/embed/?id=m401892852
 
-#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
-https://ondemand.st/embed/?id=nfl%2F2026-12-03%2Fkc-lar_540p
+#EXTINF:-1 group-title="Hockey",05:00 - Seattle Kraken vs Dallas Stars
+https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fdal-sea_540p
 
-#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F472c235c30.m3u8&name=Sky%20Sports%20NFL%20UK
+#EXTINF:-1 group-title="Hockey",05:00 - Vegas Golden Knights vs Utah Mammoth
+https://ondemand.st/embed/?id=m401892853
 
-#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26e4646f90.m3u8&name=TSN1
+#EXTINF:-1 group-title="Hockey",05:00 - Vegas Golden Knights vs Utah Mammoth
+https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Futa-vgk_540p
 
-#EXTINF:-1 group-title="American-football",03:15 - Los Angeles Rams vs Kansas City Chiefs
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec5c423d04.m3u8&name=Fox%20Sports%203%20Argentina
+#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
+https://ondemand.st/embed/?id=m401892854
 
-#EXTINF:-1 group-title="Fight",04:00 - TNA Impact
-https://ondemand.st/embed/?id=mm-fight-ppv-33231
+#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
+https://ondemand.st/embed/?id=nhl%2F2026-12-03%2Fmin-la_540p
 
-#EXTINF:-1 group-title="Fight",04:00 - TNA Impact
-https://ondemand.st/embed/?id=tna%2F2026-12-03_540p
-
-#EXTINF:-1 group-title="Fight",15:30 - ONE Friday Fights 181 Petsangwan vs Jomhod
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd43268eb45.m3u8&name=beIN%20Sports%20USA
-
-#EXTINF:-1 group-title="Fight",15:30 - ONE Friday Fights 181 Petsangwan vs Jomhod
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Faf1507623a.m3u8&name=beIN%20Sports%203%20Malaysia
-
-#EXTINF:-1 group-title="Fight",15:30 - ONE Friday Fights 181 Petsangwan vs Jomhod
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28e67da889.m3u8&name=beIN%20Sport%20Espanol
+#EXTINF:-1 group-title="Hockey",05:00 - Los Angeles Kings vs Minnesota Wild
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2f0830880.m3u8&name=V%20Sport%20Vinter
 
 #EXTINF:-1 group-title="Motor-sports",11:30 - Abu Dhabi Grand Prix - Practice 1
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3534236bb.m3u8&name=Sky%20Sports%20F1%20UK
@@ -689,13 +557,10 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5e63747c64.m3u8&name=Canal%2B%20Live%206%20France
 
 #EXTINF:-1 group-title="Rugby",21:45 - Edinburgh vs Dragons
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
-
-#EXTINF:-1 group-title="Rugby",21:45 - Edinburgh vs Dragons
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2b88d466a1.m3u8&name=SuperSport%20Rugby
 
 #EXTINF:-1 group-title="Rugby",21:45 - Ospreys vs Leinster
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc4bf38ddb7.m3u8&name=S4C%20UK
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5ba39a95b5.m3u8&name=Viaplay%20Sports%201%20UK
 
 #EXTINF:-1 group-title="Rugby",21:45 - Ospreys vs Leinster
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F716de83302.m3u8&name=SuperSport%20Grandstand
@@ -721,41 +586,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffd
 #EXTINF:-1 group-title="Handball",21:00 - Limoges Handball vs Tremblay-en-France Handball
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3396e26f9.m3u8&name=beIN%20Sports%20Max%2010%20France
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",06:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",06:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",06:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",06:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",06:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",06:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",06:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",06:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",06:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",06:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",06:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",06:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",06:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

@@ -11,8 +11,6 @@ FILE_DA_MOSTRARE = [
     "Eventi della Settimana.html",
     "kira_asi.html",
     "kira_hat.html",
-    "kira_mam.html",
-    "kira_ppvvt.html",
     "kira_spo.html",
     "kira_tora.html",
     "kira_ultra.html",

@@ -332,7 +332,28 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/west-ham-utd-vs-sheffield-united",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/west-ham-utd-vs-sheffield-united/4254",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/west-ham-utd-vs-sheffield-united/4255",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Sporting CP Maritimo",
@@ -344,7 +365,18 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/sporting-cp-vs-maritimo",
-    "servers": []
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/sporting-cp-vs-maritimo/4253",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Goa Mumbai City",

@@ -108,7 +108,18 @@
     "time": "13:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/bengaluru-vs-delhi",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/bengaluru-vs-delhi/4223",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "East Bengal Punjab FC",
@@ -120,7 +131,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/eastt-bengal-vs-punjab",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/eastt-bengal-vs-punjab/4224",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Bayern München Paderborn",
@@ -157,6 +179,52 @@
     "status": "next",
     "event_url": "https://footystreams.pk/events/roma-vs-bologna",
     "servers": []
+  },
+  {
+    "title": "Leinster Ospreys",
+    "category": "Leinster",
+    "logo": "https://cdn.img4every1.org/team/leinster/logo.webp",
+    "start_iso": "2026-12-04T19:45:00.000Z",
+    "end_iso": "2026-12-04T22:00:00.000Z",
+    "date": "Friday, 04 December 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/leinster-vs-ospreys",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/leinster-vs-ospreys/4225",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Dragons Edinburgh",
+    "category": "Dragons",
+    "logo": "https://cdn.img4every1.org/team/dragons/logo.webp",
+    "start_iso": "2026-12-04T19:45:00.000Z",
+    "end_iso": "2026-12-04T22:00:00.000Z",
+    "date": "Friday, 04 December 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/dragons-vs-edinburgh",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/dragons-vs-edinburgh/4226",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "PSG Toulouse",

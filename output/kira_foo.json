@@ -63,7 +63,7 @@
     "end_iso": "2026-12-04T04:25:00.000Z",
     "date": "Friday, 04 December 2026",
     "time": "03:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/chiefs-vs-rams",
     "servers": [
       {
@@ -435,6 +435,18 @@
     "time": "20:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/chargers-vs-buccaneers",
+    "servers": []
+  },
+  {
+    "title": "Denver Broncos Miami Dolphins",
+    "category": "Denver Broncos",
+    "logo": "https://cdn.img4every1.org/team/denver-broncos/logo.webp",
+    "start_iso": "2026-12-06T21:05:00.000Z",
+    "end_iso": "2026-12-07T00:15:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "23:05",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/denver-broncos-vs-miami-dolphins",
     "servers": []
   }
 ]

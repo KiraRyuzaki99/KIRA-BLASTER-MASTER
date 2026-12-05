@@ -99,39 +99,6 @@
     ]
   },
   {
-    "title": "Adesanya Magomedov",
-    "category": "Adesanya",
-    "logo": "https://cdn.img4every1.org/league/ufc-streams-free/logo.webp",
-    "start_iso": "2026-12-05T18:00:00.000Z",
-    "end_iso": "2026-12-05T21:30:00.000Z",
-    "date": "Saturday, 05 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/adesanya-vs-magomedov",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/adesanya-vs-magomedov/4139",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/adesanya-vs-magomedov/4140",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Munster Zebre",
     "category": "Munster",
     "logo": "https://cdn.img4every1.org/team/munster/logo.webp",
@@ -914,6 +881,18 @@
     "time": "21:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/notts-county-vs-guiseley",
+    "servers": []
+  },
+  {
+    "title": "Cagliari Fiorentina",
+    "category": "Cagliari",
+    "logo": "https://cdn.img4every1.org/team/cagliari/logo.webp",
+    "start_iso": "2026-12-07T19:45:00.000Z",
+    "end_iso": "2026-12-07T21:55:00.000Z",
+    "date": "Monday, 07 December 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/cagliari-vs-fiorentina",
     "servers": []
   }
 ]

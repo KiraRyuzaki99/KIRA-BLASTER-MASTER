@@ -66,128 +66,6 @@
     ]
   },
   {
-    "title": "Juventus Udinese",
-    "category": "Juventus",
-    "logo": "https://cdn.img4every1.org/team/juventus/logo.webp",
-    "start_iso": "2026-12-06T17:00:00.000Z",
-    "end_iso": "2026-12-06T19:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/juventus-vs-udinese",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/juventus-vs-udinese/4345",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/juventus-vs-udinese/4346",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Plymouth Parkway Barnet",
-    "category": "Plymouth Parkway",
-    "logo": "https://cdn.img4every1.org/team/plymouth-parkway/logo.webp",
-    "start_iso": "2026-12-06T17:30:00.000Z",
-    "end_iso": "2026-12-06T19:40:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/plymouth-parkway-vs-barnet",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/plymouth-parkway-vs-barnet/4351",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Getafe Valencia",
-    "category": "Getafe",
-    "logo": "https://cdn.img4every1.org/team/getafe/logo.webp",
-    "start_iso": "2026-12-06T17:30:00.000Z",
-    "end_iso": "2026-12-06T19:40:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/getafe-vs-valencia",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/getafe-vs-valencia/4348",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/getafe-vs-valencia/4349",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playerdee.top/alpha/getafe-vs-valencia/4350",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Estoril Vitória Guimarães",
-    "category": "Estoril",
-    "logo": "https://cdn.img4every1.org/team/estoril/logo.webp",
-    "start_iso": "2026-12-06T18:00:00.000Z",
-    "end_iso": "2026-12-06T20:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/estoril-vs-vitoria-guimaraes",
-    "servers": [
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/estoril-vs-vitoria-guimaraes/4335",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
     "title": "Cincinnati Bengals Cleveland Browns",
     "category": "Cincinnati Bengals",
     "logo": "https://cdn.img4every1.org/team/cincinnati-bengals/logo.webp",
@@ -345,7 +223,7 @@
     "end_iso": "2026-12-06T21:55:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/nice-vs-marseille",
     "servers": [
       {
@@ -378,7 +256,7 @@
     "end_iso": "2026-12-06T21:55:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/ac-milan-vs-parma-live",
     "servers": [
       {
@@ -411,7 +289,7 @@
     "end_iso": "2026-12-06T22:10:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/atletico-madrid-vs-real-betis",
     "servers": [
       {
@@ -454,7 +332,7 @@
     "end_iso": "2026-12-06T22:40:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "22:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/famalicao-vs-academico-viseu",
     "servers": [
       {
@@ -605,6 +483,16 @@
       {
         "label": "English",
         "url": "https://playerdee.top/alpha/steelers-vs-texans/4372",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/steelers-vs-texans/4373",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",

@@ -99,95 +99,6 @@
     ]
   },
   {
-    "title": "Torino Genoa",
-    "category": "Torino",
-    "logo": "https://cdn.img4every1.org/team/torino/logo.webp",
-    "start_iso": "2026-12-06T11:30:00.000Z",
-    "end_iso": "2026-12-06T13:40:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "13:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/torino-vs-genoa",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/torino-vs-genoa/4320",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playerdee.top/alpha/torino-vs-genoa/4322",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Burnley FC Preston North End",
-    "category": "Burnley FC",
-    "logo": "https://cdn.img4every1.org/team/burnley-fc/logo.webp",
-    "start_iso": "2026-12-06T12:00:00.000Z",
-    "end_iso": "2026-12-06T14:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "14:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/burnley-vs-preston",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/burnley-vs-preston/4242",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/burnley-vs-preston/4243",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Blackpool Salisbury City",
-    "category": "Blackpool",
-    "logo": "https://cdn.img4every1.org/team/blackpool/logo.webp",
-    "start_iso": "2026-12-06T12:15:00.000Z",
-    "end_iso": "2026-12-06T14:25:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "14:15",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/blackpool-vs-salisbury-city",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/blackpool-vs-salisbury-city/4325",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Elche CF Osasuna",
     "category": "Elche CF",
     "logo": "https://cdn.img4every1.org/team/elche-cf/logo.webp",
@@ -238,7 +149,7 @@
     "end_iso": "2026-12-06T16:10:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "16:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/sunderland-vs-newcastle-united",
     "servers": [
       {
@@ -264,39 +175,6 @@
     ]
   },
   {
-    "title": "Fulham Everton",
-    "category": "Fulham",
-    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
-    "start_iso": "2026-12-06T14:00:00.000Z",
-    "end_iso": "2026-12-06T16:10:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/everton-vs-fulham",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/everton-vs-fulham/4312",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/everton-vs-fulham/4313",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Olympique Lyonnais Troyes",
     "category": "Olympique Lyonnais",
     "logo": "https://cdn.img4every1.org/team/olympique-lyonnais/logo.webp",
@@ -304,7 +182,7 @@
     "end_iso": "2026-12-06T16:10:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "16:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/olympique-lyonnais-vs-troyes",
     "servers": [
       {
@@ -337,12 +215,45 @@
     "end_iso": "2026-12-06T16:10:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "16:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/lazio-vs-atalanta",
     "servers": [
       {
         "label": "English",
         "url": "https://playerdee.top/alpha/lazio-vs-atalanta/4321",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Fulham Everton",
+    "category": "Fulham",
+    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
+    "start_iso": "2026-12-06T14:00:00.000Z",
+    "end_iso": "2026-12-06T16:10:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "16:00",
+    "status": "live",
+    "event_url": "https://footystreams.pk/events/everton-vs-fulham",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/everton-vs-fulham/4312",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/everton-vs-fulham/4313",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -360,7 +271,7 @@
     "end_iso": "2026-12-06T16:40:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "16:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/schalke-04-vs-borussia-dortmund",
     "servers": [
       {
@@ -393,35 +304,12 @@
     "end_iso": "2026-12-06T16:40:00.000Z",
     "date": "Sunday, 06 December 2026",
     "time": "16:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/luton-town-vs-fylde",
     "servers": [
       {
         "label": "English",
         "url": "https://playerdee.top/alpha/luton-town-vs-fylde/4337",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Crewe Alexandra Plymouth Argyle",
-    "category": "Crewe Alexandra",
-    "logo": "https://cdn.img4every1.org/team/crewe-alexandra/logo.webp",
-    "start_iso": "2026-12-06T15:15:00.000Z",
-    "end_iso": "2026-12-06T17:25:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "17:15",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/crewe-alexandra-vs-plymouth-argyle",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/crewe-alexandra-vs-plymouth-argyle/4343",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -495,6 +383,29 @@
     ]
   },
   {
+    "title": "Crewe Alexandra Plymouth Argyle",
+    "category": "Crewe Alexandra",
+    "logo": "https://cdn.img4every1.org/team/crewe-alexandra/logo.webp",
+    "start_iso": "2026-12-06T15:15:00.000Z",
+    "end_iso": "2026-12-06T17:25:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "17:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/crewe-alexandra-vs-plymouth-argyle",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/crewe-alexandra-vs-plymouth-argyle/4343",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
     "title": "Estrela Gil Vicente",
     "category": "Estrela",
     "logo": "https://cdn.img4every1.org/team/estrela/logo.webp",
@@ -559,6 +470,39 @@
           "quality": "720p",
           "ads": "2",
           "language": "Spanish"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Elversberg Stuttgart",
+    "category": "Elversberg",
+    "logo": "https://cdn.img4every1.org/team/elversberg/logo.webp",
+    "start_iso": "2026-12-06T16:30:00.000Z",
+    "end_iso": "2026-12-06T18:40:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "18:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/elversberg-vs-stuttgart",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/elversberg-vs-stuttgart/4333",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Deutsch",
+        "url": "https://playerdee.top/alpha/elversberg-vs-stuttgart/4334",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
         }
       }
     ]
@@ -637,39 +581,6 @@
     ]
   },
   {
-    "title": "Elversberg Stuttgart",
-    "category": "Elversberg",
-    "logo": "https://cdn.img4every1.org/team/elversberg/logo.webp",
-    "start_iso": "2026-12-06T16:30:00.000Z",
-    "end_iso": "2026-12-06T18:40:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "18:30",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/elversberg-vs-stuttgart",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playerdee.top/alpha/elversberg-vs-stuttgart/4333",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playerdee.top/alpha/elversberg-vs-stuttgart/4334",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
     "title": "Juventus Udinese",
     "category": "Juventus",
     "logo": "https://cdn.img4every1.org/team/juventus/logo.webp",
@@ -703,18 +614,6 @@
     ]
   },
   {
-    "title": "Plymouth Parkway Barnet",
-    "category": "Plymouth Parkway",
-    "logo": "https://cdn.img4every1.org/team/plymouth-parkway/logo.webp",
-    "start_iso": "2026-12-06T17:30:00.000Z",
-    "end_iso": "2026-12-06T19:40:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "19:30",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/plymouth-parkway-vs-barnet",
-    "servers": []
-  },
-  {
     "title": "Getafe Valencia",
     "category": "Getafe",
     "logo": "https://cdn.img4every1.org/team/getafe/logo.webp",
@@ -724,6 +623,18 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/getafe-vs-valencia",
+    "servers": []
+  },
+  {
+    "title": "Plymouth Parkway Barnet",
+    "category": "Plymouth Parkway",
+    "logo": "https://cdn.img4every1.org/team/plymouth-parkway/logo.webp",
+    "start_iso": "2026-12-06T17:30:00.000Z",
+    "end_iso": "2026-12-06T19:40:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/plymouth-parkway-vs-barnet",
     "servers": []
   },
   {
@@ -1022,6 +933,42 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/bayern-munchen-vs-slavia-praha",
+    "servers": []
+  },
+  {
+    "title": "AS Roma Sporting CP",
+    "category": "AS Roma",
+    "logo": "https://cdn.img4every1.org/team/as-roma/logo.webp",
+    "start_iso": "2026-12-08T20:00:00.000Z",
+    "end_iso": "2026-12-08T22:10:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/roma-vs-sporting-cp",
+    "servers": []
+  },
+  {
+    "title": "Napoli Club Brugge",
+    "category": "Napoli",
+    "logo": "https://cdn.img4every1.org/team/napoli/logo.webp",
+    "start_iso": "2026-12-08T20:00:00.000Z",
+    "end_iso": "2026-12-08T22:10:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/napoli-vs-club-brugge",
+    "servers": []
+  },
+  {
+    "title": "AEK Athens Galatasaray",
+    "category": "AEK Athens",
+    "logo": "https://cdn.img4every1.org/team/aek-athens/logo.webp",
+    "start_iso": "2026-12-08T20:00:00.000Z",
+    "end_iso": "2026-12-08T22:10:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/aek-athens-vs-galatasaray",
     "servers": []
   }
 ]

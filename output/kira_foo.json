@@ -108,7 +108,28 @@
     "time": "13:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/torino-vs-genoa",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/torino-vs-genoa/4320",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/torino-vs-genoa/4322",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Burnley FC Preston North End",
@@ -153,7 +174,18 @@
     "time": "14:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/blackpool-vs-salisbury-city",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/blackpool-vs-salisbury-city/4325",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Elche CF Osasuna",
@@ -165,7 +197,38 @@
     "time": "15:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/elche-vs-osasuna",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/elche-vs-osasuna/4326",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/elche-vs-osasuna/4327",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/elche-vs-osasuna/4328",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Lazio Atalanta",
@@ -177,7 +240,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/lazio-vs-atalanta",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/lazio-vs-atalanta/4321",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Sunderland Newcastle United",
@@ -255,7 +329,28 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/olympique-lyonnais-vs-troyes",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playerdee.top/alpha/olympique-lyonnais-vs-troyes/4329",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playerdee.top/alpha/olympique-lyonnais-vs-troyes/4330",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Luton Town Fylde",
@@ -306,18 +401,6 @@
     "servers": []
   },
   {
-    "title": "Estrela Gil Vicente",
-    "category": "Estrela",
-    "logo": "https://cdn.img4every1.org/team/estrela/logo.webp",
-    "start_iso": "2026-12-06T15:30:00.000Z",
-    "end_iso": "2026-12-06T17:40:00.000Z",
-    "date": "Sunday, 06 December 2026",
-    "time": "17:30",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/estrela-vs-gil-vicente",
-    "servers": []
-  },
-  {
     "title": "Rio Ave Casa Pia",
     "category": "Rio Ave",
     "logo": "https://cdn.img4every1.org/team/rio-ave/logo.webp",
@@ -327,7 +410,18 @@
     "time": "17:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/rio-ave-vs-casa-pia",
-    "servers": []
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/rio-ave-vs-casa-pia/4323",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Rennes Brest",
@@ -461,6 +555,29 @@
     "status": "next",
     "event_url": "https://footystreams.pk/events/getafe-vs-valencia",
     "servers": []
+  },
+  {
+    "title": "Estrela Gil Vicente",
+    "category": "Estrela",
+    "logo": "https://cdn.img4every1.org/team/estrela/logo.webp",
+    "start_iso": "2026-12-06T18:00:00.000Z",
+    "end_iso": "2026-12-06T20:10:00.000Z",
+    "date": "Sunday, 06 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/estrela-vs-gil-vicente",
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playerdee.top/alpha/estrela-vs-gil-vicente/4324",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Estoril Vitória Guimarães",

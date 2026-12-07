@@ -7,7 +7,7 @@
     "end_iso": "2026-12-07T19:40:00.000Z",
     "date": "Monday, 07 December 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/venezia-vs-sassuolo",
     "servers": [
       {
@@ -398,6 +398,18 @@
     "servers": []
   },
   {
+    "title": "Atlanta Hawks Boston Celtics",
+    "category": "Atlanta Hawks",
+    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
+    "start_iso": "2026-12-09T00:00:00.000Z",
+    "end_iso": "2026-12-09T02:35:00.000Z",
+    "date": "Wednesday, 09 December 2026",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/hawks-vs-celtics",
+    "servers": []
+  },
+  {
     "title": "Liverpool Leeds United",
     "category": "Liverpool",
     "logo": "https://cdn.img4every1.org/team/liverpool/logo.webp",
@@ -407,6 +419,18 @@
     "time": "17:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/liverpool-vs-leeds-united",
+    "servers": []
+  },
+  {
+    "title": "Chelsea Manchester City",
+    "category": "Chelsea",
+    "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
+    "start_iso": "2026-12-12T17:30:00.000Z",
+    "end_iso": "2026-12-12T19:35:00.000Z",
+    "date": "Saturday, 12 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/chelsea-vs-manchester-city",
     "servers": []
   }
 ]

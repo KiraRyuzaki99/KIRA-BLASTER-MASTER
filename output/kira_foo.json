@@ -396,5 +396,17 @@
     "status": "next",
     "event_url": "https://footystreams.pk/events/west-ham-united-vs-middlesbrough",
     "servers": []
+  },
+  {
+    "title": "Liverpool Leeds United",
+    "category": "Liverpool",
+    "logo": "https://cdn.img4every1.org/team/liverpool/logo.webp",
+    "start_iso": "2026-12-12T15:00:00.000Z",
+    "end_iso": "2026-12-12T17:05:00.000Z",
+    "date": "Saturday, 12 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/liverpool-vs-leeds-united",
+    "servers": []
   }
 ]

@@ -9,7 +9,28 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/venezia-vs-sassuolo",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/venezia-vs-sassuolo/4377",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/venezia-vs-sassuolo/4378",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Notts County Guiseley",
@@ -21,7 +42,18 @@
     "time": "21:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/notts-county-vs-guiseley",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/notts-county-vs-guiseley/4379",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Cagliari Fiorentina",
@@ -33,7 +65,28 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/cagliari-vs-fiorentina",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/cagliari-vs-fiorentina/4380",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/cagliari-vs-fiorentina/4381",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Sevilla Málaga",
@@ -45,7 +98,38 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/sevilla-vs-malaga",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/sevilla-vs-malaga/4382",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/sevilla-vs-malaga/4383",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playeraio.top/alpha/sevilla-vs-malaga/4384",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Alverca Moreirense",
@@ -57,7 +141,109 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/alverca-vs-moreirense",
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/alverca-vs-moreirense/4385",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Miami Heat Indiana Pacers",
+    "category": "Miami Heat",
+    "logo": "https://cdn.img4every1.org/team/miami-heat/logo.webp",
+    "start_iso": "2026-12-08T00:00:00.000Z",
+    "end_iso": "2026-12-08T02:35:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/miami-heat-vs-pacers",
     "servers": []
+  },
+  {
+    "title": "Toronto Raptors Charlotte Hornets",
+    "category": "Toronto Raptors",
+    "logo": "https://cdn.img4every1.org/team/toronto-raptors/logo.webp",
+    "start_iso": "2026-12-08T00:30:00.000Z",
+    "end_iso": "2026-12-08T03:05:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/raptors-vs-hornets",
+    "servers": []
+  },
+  {
+    "title": "Golden State Warriors New Orleans Pelicans",
+    "category": "Golden State Warriors",
+    "logo": "https://cdn.img4every1.org/team/golden-state-warriors/logo.webp",
+    "start_iso": "2026-12-08T01:00:00.000Z",
+    "end_iso": "2026-12-08T03:35:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/warriors-vs-pelicans",
+    "servers": []
+  },
+  {
+    "title": "Chicago Bulls Brooklyn Nets",
+    "category": "Chicago Bulls",
+    "logo": "https://cdn.img4every1.org/team/chicago-bulls/logo.webp",
+    "start_iso": "2026-12-08T01:00:00.000Z",
+    "end_iso": "2026-12-08T03:35:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/chicago-bulls-vs-brooklyn-nets",
+    "servers": []
+  },
+  {
+    "title": "Dallas Cowboys Seattle Seahawks",
+    "category": "Dallas Cowboys",
+    "logo": "https://cdn.img4every1.org/team/dallas-cowboys/logo.webp",
+    "start_iso": "2026-12-08T01:15:00.000Z",
+    "end_iso": "2026-12-08T04:25:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "03:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/cowboys-vs-seahawks",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/cowboys-vs-seahawks/4374",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/cowboys-vs-seahawks/4375",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/cowboys-vs-seahawks/4376",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Villarreal Sabah Baku",

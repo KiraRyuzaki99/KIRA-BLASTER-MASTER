@@ -1,38 +1,5 @@
 [
   {
-    "title": "Venezia Sassuolo",
-    "category": "Venezia",
-    "logo": "https://cdn.img4every1.org/team/venezia/logo.webp",
-    "start_iso": "2026-12-07T17:30:00.000Z",
-    "end_iso": "2026-12-07T19:40:00.000Z",
-    "date": "Monday, 07 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/venezia-vs-sassuolo",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/venezia-vs-sassuolo/4377",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/venezia-vs-sassuolo/4378",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
     "title": "Notts County Guiseley",
     "category": "Notts County",
     "logo": "https://cdn.img4every1.org/team/notts-county/logo.webp",
@@ -40,7 +7,7 @@
     "end_iso": "2026-12-07T21:40:00.000Z",
     "date": "Monday, 07 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/notts-county-vs-guiseley",
     "servers": [
       {
@@ -63,7 +30,7 @@
     "end_iso": "2026-12-07T21:55:00.000Z",
     "date": "Monday, 07 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/cagliari-vs-fiorentina",
     "servers": [
       {
@@ -96,7 +63,7 @@
     "end_iso": "2026-12-07T22:10:00.000Z",
     "date": "Monday, 07 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/sevilla-vs-malaga",
     "servers": [
       {
@@ -139,7 +106,7 @@
     "end_iso": "2026-12-07T22:25:00.000Z",
     "date": "Monday, 07 December 2026",
     "time": "22:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/alverca-vs-moreirense",
     "servers": [
       {

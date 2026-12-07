@@ -164,7 +164,18 @@
     "time": "02:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/miami-heat-vs-pacers",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/miami-heat-vs-pacers/4386",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Toronto Raptors Charlotte Hornets",
@@ -176,7 +187,18 @@
     "time": "02:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/raptors-vs-hornets",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/raptors-vs-hornets/4388",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Golden State Warriors New Orleans Pelicans",
@@ -188,7 +210,18 @@
     "time": "03:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/warriors-vs-pelicans",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/warriors-vs-pelicans/4387",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Chicago Bulls Brooklyn Nets",
@@ -200,7 +233,18 @@
     "time": "03:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/chicago-bulls-vs-brooklyn-nets",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/chicago-bulls-vs-brooklyn-nets/4389",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Dallas Cowboys Seattle Seahawks",

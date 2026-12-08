@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Football",16:00 - Potenza vs Savoia
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F863d033bf1.m3u8&name=Sky%20Sport%20251%20Italy
-
-#EXTINF:-1 group-title="Football",17:00 - Atlético Madrid vs Tenerife
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F57497055c3.m3u8&name=DAZN1%20Spain
-
 #EXTINF:-1 group-title="Football",17:00 - National Bank of Egypt vs El Gouna
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e9279ddc4.m3u8&name=ON%20Sport%20Plus
 
@@ -43,17 +37,17 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98
 #EXTINF:-1 group-title="Football",18:15 - Ascoli vs Juve Stabia
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a65ab9a28.m3u8&name=Server%201
 
-#EXTINF:-1 group-title="Football",19:00 - Nea Salamis Famagusta vs Karmiotissa
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb135eb1659.m3u8&name=Cytavision%20Sports%201%20Cyprus
-
-#EXTINF:-1 group-title="Football",19:00 - Nea Salamis Famagusta vs Karmiotissa
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2ea8fc41ec.m3u8&name=Server%201
-
 #EXTINF:-1 group-title="Football",19:00 - Barcelona vs Espanyol
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F044e1c9c49.m3u8&name=DAZN2%20Spain
 
 #EXTINF:-1 group-title="Football",19:00 - Barcelona vs Espanyol
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fddb1b11c0a.m3u8&name=Teledeporte%20Spain%20(TDP)
+
+#EXTINF:-1 group-title="Football",19:00 - Nea Salamis Famagusta vs Karmiotissa
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb135eb1659.m3u8&name=Cytavision%20Sports%201%20Cyprus
+
+#EXTINF:-1 group-title="Football",19:00 - Nea Salamis Famagusta vs Karmiotissa
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2ea8fc41ec.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",19:30 - Siwelele vs Durban City
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2a39136b28.m3u8&name=SuperSport%20PSL
@@ -185,10 +179,10 @@ https://ondemand.st/embed/?id=mm-own-69f9f32b2f
 https://ondemand.st/embed/?id=ucl%2F2026-12-08%2Froma-scp_540p
 
 #EXTINF:-1 group-title="Football",22:00 - AS Roma vs Sporting CP
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f3426fa49.m3u8&name=TNT%20Sports%205%20UK
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbaeebc67f1.m3u8&name=CBS%20Sports%20Network
 
 #EXTINF:-1 group-title="Football",22:00 - AS Roma vs Sporting CP
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbaeebc67f1.m3u8&name=CBS%20Sports%20Network
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f3426fa49.m3u8&name=TNT%20Sports%205%20UK
 
 #EXTINF:-1 group-title="Football",22:00 - AS Roma vs Sporting CP
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8cd946ac22.m3u8&name=Movistar%20Liga%20de%20Campeones%207
@@ -334,41 +328,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6e
 #EXTINF:-1 group-title="Basketball",20:00 - PAOK BC vs KK Bosna Royal
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=Arena%205%20Premium%20Serbia
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",19:39 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",19:39 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",19:39 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",19:39 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",19:39 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",19:39 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",19:39 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",19:39 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",19:39 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",19:39 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",19:39 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",19:39 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",19:39 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

@@ -105,7 +105,38 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/manchester-united-vs-rb-leipzig",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/manchester-united-vs-rb-leipzig/4400",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/manchester-united-vs-rb-leipzig/4401",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Deutsch",
+        "url": "https://playeraio.top/alpha/manchester-united-vs-rb-leipzig/4402",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
+        }
+      }
+    ]
   },
   {
     "title": "FC Barcelona Manchester City",
@@ -117,7 +148,48 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/barcelona-vs-manchester-city",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/barcelona-vs-manchester-city/4403",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/barcelona-vs-manchester-city/4404",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/barcelona-vs-manchester-city/4405",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/barcelona-vs-manchester-city/4406",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "Bayern München Slavia Praha",

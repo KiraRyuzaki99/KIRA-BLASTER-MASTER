@@ -7,7 +7,7 @@
     "end_iso": "2026-12-08T19:55:00.000Z",
     "date": "Tuesday, 08 December 2026",
     "time": "19:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/villarreal-vs-sabah",
     "servers": [
       {
@@ -60,7 +60,7 @@
     "end_iso": "2026-12-08T19:55:00.000Z",
     "date": "Tuesday, 08 December 2026",
     "time": "19:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/viking-vs-feyenoord",
     "servers": [
       {
@@ -201,7 +201,28 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/bayern-munchen-vs-slavia-praha",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/bayern-munchen-vs-slavia-praha/4407",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/bayern-munchen-vs-slavia-praha/4408",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "AS Roma Sporting CP",
@@ -213,7 +234,48 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/roma-vs-sporting-cp",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/roma-vs-sporting-cp/4409",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/roma-vs-sporting-cp/4410",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/roma-vs-sporting-cp/4411",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Italiano",
+        "url": "https://playeraio.top/alpha/roma-vs-sporting-cp/4412",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Italiano"
+        }
+      }
+    ]
   },
   {
     "title": "Napoli Club Brugge",
@@ -225,7 +287,38 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/napoli-vs-club-brugge",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/napoli-vs-club-brugge/4413",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/napoli-vs-club-brugge/4414",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Italiano",
+        "url": "https://playeraio.top/alpha/napoli-vs-club-brugge/4415",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Italiano"
+        }
+      }
+    ]
   },
   {
     "title": "AEK Athens Galatasaray",
@@ -237,7 +330,71 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/aek-athens-vs-galatasaray",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/aek-athens-vs-galatasaray/4416",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Turkic",
+        "url": "https://playeraio.top/alpha/aek-athens-vs-galatasaray/4417",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Turkic"
+        }
+      }
+    ]
+  },
+  {
+    "title": "PSG Aston Villa",
+    "category": "PSG",
+    "logo": "https://cdn.img4every1.org/team/psg/logo.webp",
+    "start_iso": "2026-12-08T20:00:00.000Z",
+    "end_iso": "2026-12-08T22:10:00.000Z",
+    "date": "Tuesday, 08 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/psg-vs-aston-villa",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/psg-vs-aston-villa/4397",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/psg-vs-aston-villa/4398",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Français",
+        "url": "https://playeraio.top/alpha/psg-vs-aston-villa/4399",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Français"
+        }
+      }
+    ]
   },
   {
     "title": "West Ham United Middlesbrough",
@@ -249,7 +406,28 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/west-ham-united-vs-middlesbrough",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/west-ham-united-vs-middlesbrough/4418",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/west-ham-united-vs-middlesbrough/4419",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Atlanta Hawks Boston Celtics",
@@ -261,6 +439,18 @@
     "time": "02:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/hawks-vs-celtics",
+    "servers": []
+  },
+  {
+    "title": "Slovan Bratislava Shakhtar Donetsk",
+    "category": "Slovan Bratislava",
+    "logo": "https://cdn.img4every1.org/team/slovan-bratislava/logo.webp",
+    "start_iso": "2026-12-09T17:45:00.000Z",
+    "end_iso": "2026-12-09T19:55:00.000Z",
+    "date": "Wednesday, 09 December 2026",
+    "time": "19:45",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/slovan-bratislava-vs-shakhtar-donetsk",
     "servers": []
   },
   {

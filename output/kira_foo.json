@@ -141,7 +141,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/psv-vs-atletico-madrid",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/psv-vs-atletico-madrid/4454",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Inter Milan Borussia Dortmund",

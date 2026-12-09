@@ -7,7 +7,7 @@
     "end_iso": "2026-12-09T19:55:00.000Z",
     "date": "Wednesday, 09 December 2026",
     "time": "19:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/slovan-bratislava-vs-shakhtar-donetsk",
     "servers": [
       {
@@ -40,7 +40,7 @@
     "end_iso": "2026-12-09T19:55:00.000Z",
     "date": "Wednesday, 09 December 2026",
     "time": "19:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/real-betis-vs-como",
     "servers": [
       {
@@ -96,6 +96,39 @@
     ]
   },
   {
+    "title": "Southampton Burnley FC",
+    "category": "Southampton",
+    "logo": "https://cdn.img4every1.org/team/southampton/logo.webp",
+    "start_iso": "2026-12-09T20:00:00.000Z",
+    "end_iso": "2026-12-09T22:10:00.000Z",
+    "date": "Wednesday, 09 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/southampton-vs-burnley",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/southampton-vs-burnley/4471",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/southampton-vs-burnley/4472",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
     "title": "Stuttgart Lille",
     "category": "Stuttgart",
     "logo": "https://cdn.img4every1.org/team/stuttgart/logo.webp",
@@ -105,7 +138,38 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/stuttgart-vs-lille",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/stuttgart-vs-lille/4458",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Français",
+        "url": "https://playeraio.top/alpha/stuttgart-vs-lille/4459",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Français"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/stuttgart-vs-lille/4469",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "LASK Fenerbahçe",
@@ -117,7 +181,28 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/lask-vs-fenerbahce",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/lask-vs-fenerbahce/4464",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/lask-vs-fenerbahce/4470",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Lens FK Bodo Glimt",
@@ -129,7 +214,38 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/lens-vs-bodo-glimt",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/lens-vs-bodo-glimt/4465",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/lens-vs-bodo-glimt/4466",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Français",
+        "url": "https://playeraio.top/alpha/lens-vs-bodo-glimt/4467",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Français"
+        }
+      }
+    ]
   },
   {
     "title": "PSV Atlético Madrid",
@@ -151,6 +267,36 @@
           "ads": "2",
           "language": "English"
         }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/psv-vs-atletico-madrid/4455",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/psv-vs-atletico-madrid/4456",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/psv-vs-atletico-madrid/4457",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
       }
     ]
   },
@@ -164,7 +310,48 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/inter-milan-vs-borussia-dortmund",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-borussia-dortmund/4460",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-borussia-dortmund/4461",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-borussia-dortmund/4462",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Deutsch",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-borussia-dortmund/4463",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
+        }
+      }
+    ]
   },
   {
     "title": "Liverpool Porto",
@@ -210,6 +397,69 @@
       {
         "label": "Portuguese",
         "url": "https://playeraio.top/alpha/liverpool-vs-porto/4431",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Arsenal Real Madrid",
+    "category": "Arsenal",
+    "logo": "https://cdn.img4every1.org/team/arsenal/logo.webp",
+    "start_iso": "2026-12-09T20:00:00.000Z",
+    "end_iso": "2026-12-09T22:05:00.000Z",
+    "date": "Wednesday, 09 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/arsenal-vs-real-madrid",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/arsenal-vs-real-madrid/4432",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/arsenal-vs-real-madrid/4433",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/arsenal-vs-real-madrid/4434",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/arsenal-vs-real-madrid/4435",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/arsenal-vs-real-madrid/4436",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",

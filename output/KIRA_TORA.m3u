@@ -2,43 +2,19 @@
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
 #EXTINF:-1 group-title="Snooker",02:00 - World Snooker TAOM Shoot Out Round 1, Day 2
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3c06b44b0.m3u8&name=TNT%20Sports%203%20UK
-
-#EXTINF:-1 group-title="Snooker",02:00 - World Snooker TAOM Shoot Out Round 1, Day 2
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
 
 #EXTINF:-1 group-title="Snooker",02:00 - World Snooker TAOM Shoot Out Round 1, Day 2
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5b7b1c905f.m3u8&name=EuroSport%201%20Poland
 
-#EXTINF:-1 group-title="Golf",02:00 - PGA TOUR Q School presented by Korn Ferry
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F69e817d35c.m3u8&name=Golf%20Channel%20USA
+#EXTINF:-1 group-title="Snooker",02:00 - World Snooker TAOM Shoot Out Round 1, Day 2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F88bb3045e1.m3u8&name=EuroSport%201%20Spain
 
 #EXTINF:-1 group-title="Golf",02:00 - European Tour AfrAsia Bank Mauritius Open Round 1
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6e876215e8.m3u8&name=Ziggo%20Sport%206%20NL
 
 #EXTINF:-1 group-title="Golf",02:00 - European Tour AfrAsia Bank Mauritius Open Round 1
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F76c7f61a20.m3u8&name=Sport%20KLUB%20Golf%20Croatia
-
-#EXTINF:-1 group-title="Cricket",04:15 - Australia vs New Zealand
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",04:15 - Australia vs New Zealand
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F11f7be7b85.m3u8&name=Sky%20Sport%201%20NZ
-
-#EXTINF:-1 group-title="Cricket",16:30 - Dubai Capitals vs Gulf Giants
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F91a93f700c.m3u8&name=Willow%202%20Cricket
-
-#EXTINF:-1 group-title="Cricket",16:30 - Dubai Capitals vs Gulf Giants
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
-
-#EXTINF:-1 group-title="Cricket",18:00 - South Africa vs Bangladesh
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",18:00 - South Africa vs Bangladesh
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
-
-#EXTINF:-1 group-title="Cricket",00:30 - West Indies Women vs Pakistan Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
 
 #EXTINF:-1 group-title="Basketball",10:30 - Illawarra Hawks vs Tasmania JackJumpers
 https://ondemand.st/embed/?id=m401875339
@@ -691,47 +667,62 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4d
 #EXTINF:-1 group-title="Football",23:00 - Xelajú vs Antigua
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe5d6157638.m3u8&name=Fox%20Deportes
 
+#EXTINF:-1 group-title="Cricket",16:30 - Dubai Capitals vs Gulf Giants
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F91a93f700c.m3u8&name=Willow%202%20Cricket
+
+#EXTINF:-1 group-title="Cricket",16:30 - Dubai Capitals vs Gulf Giants
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
+
+#EXTINF:-1 group-title="Cricket",18:00 - South Africa vs Bangladesh
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
+
+#EXTINF:-1 group-title="Cricket",18:00 - South Africa vs Bangladesh
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
+
+#EXTINF:-1 group-title="Cricket",00:30 - West Indies Women vs Pakistan Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
+
 #EXTINF:-1 group-title="Volleyball",21:00 - Nice Volley-Ball vs Saint-Nazaire VBA
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F43856b219e.m3u8&name=beIN%20Sports%20MAX%204%20France
 
 #EXTINF:-1 group-title="Rugby",22:00 - Provence vs CA Brive
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5caa22b446.m3u8&name=Canal%2B%20Sport%20France
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",10:26 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",10:26 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",10:26 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Willow
+#EXTINF:-1 group-title="24/7-streams",10:26 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",10:26 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",10:26 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Fox League
+#EXTINF:-1 group-title="24/7-streams",10:26 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - South Park
+#EXTINF:-1 group-title="24/7-streams",10:26 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",10:26 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",10:26 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",10:26 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",10:26 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",09:19 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",10:26 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

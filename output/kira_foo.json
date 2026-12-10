@@ -76,128 +76,6 @@
     ]
   },
   {
-    "title": "Juventus Hapoel Be'er Sheva",
-    "category": "Juventus",
-    "logo": "https://cdn.img4every1.org/team/juventus/logo.webp",
-    "start_iso": "2026-12-10T17:45:00.000Z",
-    "end_iso": "2026-12-10T19:55:00.000Z",
-    "date": "Thursday, 10 December 2026",
-    "time": "19:45",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/juventus-vs-hapoel-beer-sheva",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/juventus-vs-hapoel-beer-sheva/4437",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/juventus-vs-hapoel-beer-sheva/4482",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/juventus-vs-hapoel-beer-sheva/4485",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Crystal Palace Jagiellonia Bialystok",
-    "category": "Crystal Palace",
-    "logo": "https://cdn.img4every1.org/team/crystal-palace/logo.webp",
-    "start_iso": "2026-12-10T17:45:00.000Z",
-    "end_iso": "2026-12-10T19:55:00.000Z",
-    "date": "Thursday, 10 December 2026",
-    "time": "19:45",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/crystal-palace-vs-jagiellonia-bialystok",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/crystal-palace-vs-jagiellonia-bialystok/4438",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/crystal-palace-vs-jagiellonia-bialystok/4484",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Celtic Omonia Nicosia",
-    "category": "Celtic",
-    "logo": "https://cdn.img4every1.org/team/celtic/logo.webp",
-    "start_iso": "2026-12-10T17:45:00.000Z",
-    "end_iso": "2026-12-10T19:55:00.000Z",
-    "date": "Thursday, 10 December 2026",
-    "time": "19:45",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/celtic-vs-omonia-nicosia",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/celtic-vs-omonia-nicosia/4439",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Anderlecht Hoffenheim",
-    "category": "Anderlecht",
-    "logo": "https://cdn.img4every1.org/team/anderlecht/logo.webp",
-    "start_iso": "2026-12-10T17:45:00.000Z",
-    "end_iso": "2026-12-10T19:55:00.000Z",
-    "date": "Thursday, 10 December 2026",
-    "time": "19:45",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/anderlecht-vs-hoffenheim",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/anderlecht-vs-hoffenheim/4481",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Brighton & Hove Albion AS Monaco",
     "category": "Brighton & Hove Albion",
     "logo": "https://cdn.img4every1.org/team/brighton-hove-albion/logo.webp",
@@ -205,7 +83,7 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/brighton-vs-monaco",
     "servers": [
       {
@@ -217,23 +95,10 @@
           "ads": "2",
           "language": "English"
         }
-      }
-    ]
-  },
-  {
-    "title": "Hearts Borac Banja Luka",
-    "category": "Hearts",
-    "logo": "https://cdn.img4every1.org/team/hearts/logo.webp",
-    "start_iso": "2026-12-10T20:00:00.000Z",
-    "end_iso": "2026-12-10T22:10:00.000Z",
-    "date": "Thursday, 10 December 2026",
-    "time": "22:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/hearts-vs-borac-banja-luka",
-    "servers": [
+      },
       {
         "label": "English",
-        "url": "https://playeraio.top/alpha/hearts-vs-borac-banja-luka/4447",
+        "url": "https://playeraio.top/alpha/brighton-vs-monaco/4487",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -251,7 +116,7 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/milan-vs-sunderland",
     "servers": [
       {
@@ -284,7 +149,7 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/bayer-leverkusen-vs-besiktas",
     "servers": [
       {
@@ -317,12 +182,22 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/benfica-vs-ofi",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/benfica-vs-ofi/4443",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/benfica-vs-ofi/4489",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -340,12 +215,22 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/real-sociedad-vs-torreense",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/real-sociedad-vs-torreense/4444",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/real-sociedad-vs-torreense/4488",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -363,7 +248,7 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/ol-lyonnais-vs-union-sg",
     "servers": [
       {
@@ -386,12 +271,35 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/bournemouth-vs-viktoria-plzen",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/bournemouth-vs-viktoria-plzen/4446",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Hearts Borac Banja Luka",
+    "category": "Hearts",
+    "logo": "https://cdn.img4every1.org/team/hearts/logo.webp",
+    "start_iso": "2026-12-10T20:00:00.000Z",
+    "end_iso": "2026-12-10T22:10:00.000Z",
+    "date": "Thursday, 10 December 2026",
+    "time": "22:00",
+    "status": "live",
+    "event_url": "https://footystreams.pk/events/hearts-vs-borac-banja-luka",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/hearts-vs-borac-banja-luka/4447",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -409,7 +317,7 @@
     "end_iso": "2026-12-10T22:10:00.000Z",
     "date": "Thursday, 10 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/leicester-city-vs-sheffield-wednesday",
     "servers": [
       {

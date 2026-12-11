@@ -62,10 +62,23 @@
           "ads": "2",
           "language": "English"
         }
-      },
+      }
+    ]
+  },
+  {
+    "title": "Next Generation ATP Finals ATP Tour",
+    "category": "Next Generation ATP Finals",
+    "logo": "https://cdn.img4every1.org/league/atp-tour-live-stream-free/logo.webp",
+    "start_iso": "2026-12-11T13:00:00.000Z",
+    "end_iso": "2026-12-13T21:00:00.000Z",
+    "date": "Friday, 11 December 2026",
+    "time": "15:00",
+    "status": "live",
+    "event_url": "https://footystreams.pk/events/next-generation-atp-finals",
+    "servers": [
       {
         "label": "English",
-        "url": "https://playeraio.top/alpha/snooker-shoot-out-live-stream/4477",
+        "url": "https://playeraio.top/alpha/next-generation-atp-finals/4493",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -74,6 +87,18 @@
         }
       }
     ]
+  },
+  {
+    "title": "Fury Joshua",
+    "category": "Fury",
+    "logo": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
+    "start_iso": "2026-12-11T18:00:00.000Z",
+    "end_iso": "2026-12-11T23:30:00.000Z",
+    "date": "Friday, 11 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/fury-vs-joshua",
+    "servers": []
   },
   {
     "title": "Everton Arsenal",
@@ -204,6 +229,52 @@
     ]
   },
   {
+    "title": "Glasgow Warriors Pau",
+    "category": "Glasgow Warriors",
+    "logo": "https://cdn.img4every1.org/team/glasgow-warriors/logo.webp",
+    "start_iso": "2026-12-11T20:00:00.000Z",
+    "end_iso": "2026-12-11T22:15:00.000Z",
+    "date": "Friday, 11 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/glasgow-warriors-vs-pau",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/glasgow-warriors-vs-pau/4491",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Northampton Saints Stade Français Paris",
+    "category": "Northampton Saints",
+    "logo": "https://cdn.img4every1.org/team/northampton-saints/logo.webp",
+    "start_iso": "2026-12-11T20:00:00.000Z",
+    "end_iso": "2026-12-11T22:15:00.000Z",
+    "date": "Friday, 11 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/northampton-vs-stade-francais",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/northampton-vs-stade-francais/4492",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
     "title": "Sevilla Elche CF",
     "category": "Sevilla",
     "logo": "https://cdn.img4every1.org/team/sevilla/logo.webp",
@@ -225,6 +296,18 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/academico-viseu-vs-arouca",
+    "servers": []
+  },
+  {
+    "title": "England France",
+    "category": "England",
+    "logo": "https://cdn.img4every1.org/team/england/logo.webp",
+    "start_iso": "2026-12-11T22:00:00.000Z",
+    "end_iso": "2026-12-12T01:00:00.000Z",
+    "date": "Saturday, 12 December 2026",
+    "time": "00:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/england-vs-france",
     "servers": []
   },
   {

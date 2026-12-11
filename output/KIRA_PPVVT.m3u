@@ -1,6 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA PPVTV - Playlist
 
+#EXTINF:-1 group-title="Darts – Darts",Oggi 18:30 - World Darts Championship: D1 [HD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=cy10qkp&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Oggi 18:30 - World Darts Championship: D1 [SD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=cy10qkp&server=1
+
 #EXTINF:-1 group-title="Football – Bundesliga",Oggi 19:30 - Hamburg SV vs. Schalke 04 [HD | USA]
 https://august.ppvtv.icu/embed.html?match=f15sclvv&server=0
 
@@ -285,6 +291,18 @@ https://august.ppvtv.icu/embed.html?match=f158ctgq&server=0
 
 #EXTINF:-1 group-title="Football – Serie A",Domani 11:30 - Lazio vs. AS Roma [SD | Paramount+]
 https://august.ppvtv.icu/embed.html?match=f158ctgq&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - World Darts Championship: D2 Aft [HD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=c1j3ao6p&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - World Darts Championship: D2 Aft [SD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=c1j3ao6p&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - World Darts Championship: D3 Aft [HD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=clzxblq&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - World Darts Championship: D3 Aft [SD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=clzxblq&server=1
 
 #EXTINF:-1 group-title="Football – LaLiga",Domani 13:00 - Levante vs. Alavés [HD | ESPN+]
 https://august.ppvtv.icu/embed.html?match=f1yfjenm&server=0
@@ -585,6 +603,18 @@ https://august.ppvtv.icu/embed.html?match=comw3ol&server=0
 
 #EXTINF:-1 group-title="Basketball – College Basketball",Domani 19:00 - UL Monroe Warhawks at Ole Miss Rebels [SD | SECN+]
 https://august.ppvtv.icu/embed.html?match=comw3ol&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - World Darts Championship: D2 Eve [HD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=c169eu3y&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - World Darts Championship: D2 Eve [SD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=c169eu3y&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - World Darts Championship: D3 Eve [HD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=c1d6geuh&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - World Darts Championship: D3 Eve [SD | PDC.TV]
+https://august.ppvtv.icu/embed.html?match=c1d6geuh&server=1
 
 #EXTINF:-1 group-title="Football – Premier League",Domani 19:00 - Crystal Palace vs. Manchester United [HD | Premier League]
 https://august.ppvtv.icu/embed.html?match=f1egqs2n&server=0

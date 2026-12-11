@@ -165,7 +165,7 @@
     "end_iso": "2026-12-11T21:40:00.000Z",
     "date": "Friday, 11 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/hamburger-sv-vs-schalke-04",
     "servers": [
       {
@@ -208,7 +208,7 @@
     "end_iso": "2026-12-11T21:55:00.000Z",
     "date": "Friday, 11 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/udinese-vs-frosinone",
     "servers": [
       {
@@ -241,7 +241,7 @@
     "end_iso": "2026-12-11T21:55:00.000Z",
     "date": "Friday, 11 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/auxerre-vs-toulouse",
     "servers": [
       {
@@ -284,7 +284,7 @@
     "end_iso": "2026-12-11T22:10:00.000Z",
     "date": "Friday, 11 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/bolton-wanderers-vs-wrexham",
     "servers": [
       {
@@ -307,35 +307,12 @@
     "end_iso": "2026-12-11T22:15:00.000Z",
     "date": "Friday, 11 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/glasgow-warriors-vs-pau",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/glasgow-warriors-vs-pau/4491",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Northampton Saints Stade Français Paris",
-    "category": "Northampton Saints",
-    "logo": "https://cdn.img4every1.org/team/northampton-saints/logo.webp",
-    "start_iso": "2026-12-11T20:00:00.000Z",
-    "end_iso": "2026-12-11T22:15:00.000Z",
-    "date": "Friday, 11 December 2026",
-    "time": "22:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/northampton-vs-stade-francais",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/northampton-vs-stade-francais/4492",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -353,7 +330,7 @@
     "end_iso": "2026-12-11T22:10:00.000Z",
     "date": "Friday, 11 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/sevilla-vs-elche",
     "servers": [
       {
@@ -379,6 +356,29 @@
     ]
   },
   {
+    "title": "Northampton Saints Stade Français Paris",
+    "category": "Northampton Saints",
+    "logo": "https://cdn.img4every1.org/team/northampton-saints/logo.webp",
+    "start_iso": "2026-12-11T20:00:00.000Z",
+    "end_iso": "2026-12-11T22:15:00.000Z",
+    "date": "Friday, 11 December 2026",
+    "time": "22:00",
+    "status": "live",
+    "event_url": "https://footystreams.pk/events/northampton-vs-stade-francais",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/northampton-vs-stade-francais/4492",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
     "title": "Academico Viseu Arouca",
     "category": "Academico Viseu",
     "logo": "https://cdn.img4every1.org/team/academico-viseu/logo.webp",
@@ -386,7 +386,7 @@
     "end_iso": "2026-12-11T22:25:00.000Z",
     "date": "Friday, 11 December 2026",
     "time": "22:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/academico-viseu-vs-arouca",
     "servers": [
       {
@@ -582,18 +582,6 @@
     "servers": []
   },
   {
-    "title": "Eintracht Frankfurt Borussia M'gladbach",
-    "category": "Eintracht Frankfurt",
-    "logo": "https://cdn.img4every1.org/team/eintracht-frankfurt/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:40:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-borussia-mgladbach",
-    "servers": []
-  },
-  {
     "title": "FC Barcelona Málaga",
     "category": "FC Barcelona",
     "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
@@ -603,6 +591,18 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/barcelona-vs-malaga",
+    "servers": []
+  },
+  {
+    "title": "Eintracht Frankfurt Borussia M'gladbach",
+    "category": "Eintracht Frankfurt",
+    "logo": "https://cdn.img4every1.org/team/eintracht-frankfurt/logo.webp",
+    "start_iso": "2026-12-12T17:30:00.000Z",
+    "end_iso": "2026-12-12T19:40:00.000Z",
+    "date": "Saturday, 12 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-borussia-mgladbach",
     "servers": []
   },
   {
@@ -747,6 +747,18 @@
     "servers": []
   },
   {
+    "title": "Lincoln City Norwich City",
+    "category": "Lincoln City",
+    "logo": "https://cdn.img4every1.org/team/lincoln-city/logo.webp",
+    "start_iso": "2026-12-13T14:00:00.000Z",
+    "end_iso": "2026-12-13T16:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/lincoln-city-vs-norwich-city",
+    "servers": []
+  },
+  {
     "title": "Liverpool Birmingham City",
     "category": "Liverpool",
     "logo": "https://cdn.img4every1.org/team/liverpool/logo.webp",
@@ -783,30 +795,6 @@
     "servers": []
   },
   {
-    "title": "Lorient Lille",
-    "category": "Lorient",
-    "logo": "https://cdn.img4every1.org/team/lorient/logo.webp",
-    "start_iso": "2026-12-13T14:00:00.000Z",
-    "end_iso": "2026-12-13T16:10:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/lorient-vs-lille",
-    "servers": []
-  },
-  {
-    "title": "Lincoln City Norwich City",
-    "category": "Lincoln City",
-    "logo": "https://cdn.img4every1.org/team/lincoln-city/logo.webp",
-    "start_iso": "2026-12-13T14:00:00.000Z",
-    "end_iso": "2026-12-13T16:10:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/lincoln-city-vs-norwich-city",
-    "servers": []
-  },
-  {
     "title": "Arsenal AFC Bournemouth",
     "category": "Arsenal",
     "logo": "https://cdn.img4every1.org/team/arsenal/logo.webp",
@@ -840,6 +828,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/nottm-forest-vs-sunderland",
+    "servers": []
+  },
+  {
+    "title": "Lorient Lille",
+    "category": "Lorient",
+    "logo": "https://cdn.img4every1.org/team/lorient/logo.webp",
+    "start_iso": "2026-12-13T14:00:00.000Z",
+    "end_iso": "2026-12-13T16:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/lorient-vs-lille",
     "servers": []
   },
   {

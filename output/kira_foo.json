@@ -121,7 +121,28 @@
     "time": "14:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/stoke-city-vs-west-bromwich-albion",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/stoke-city-vs-west-bromwich-albion/4509",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/stoke-city-vs-west-bromwich-albion/4510",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Chelsea London City Lionesses",
@@ -133,7 +154,18 @@
     "time": "14:45",
     "status": "next",
     "event_url": "https://footystreams.pk/events/chelsea-vs-london-city-lionesses",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/chelsea-vs-london-city-lionesses/4511",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Deportivo Alavés Levante",
@@ -145,7 +177,38 @@
     "time": "15:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/alaves-vs-levante",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/alaves-vs-levante/4512",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/alaves-vs-levante/4513",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playeraio.top/alpha/alaves-vs-levante/4514",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Venezia Cagliari",
@@ -157,7 +220,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/venezia-vs-cagliari",
-    "servers": []
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/venezia-vs-cagliari/4515",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Borussia Dortmund Augsburg",
@@ -169,7 +243,28 @@
     "time": "16:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/borussia-dortmund-vs-augsburg",
-    "servers": []
+    "servers": [
+      {
+        "label": "Deutsch",
+        "url": "https://playeraio.top/alpha/borussia-dortmund-vs-augsburg/4516",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/borussia-dortmund-vs-augsburg/4517",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Fulham Brentford",
@@ -181,7 +276,18 @@
     "time": "17:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/fulham-vs-brentford",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/fulham-vs-brentford/4520",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Liverpool Leeds United",
@@ -193,7 +299,18 @@
     "time": "17:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/liverpool-vs-leeds-united",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/liverpool-vs-leeds-united/4519",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Ipswich Town Newcastle United",
@@ -205,7 +322,18 @@
     "time": "17:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/ipswich-vs-newcastle-united",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/ipswich-vs-newcastle-united/4518",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Villarreal Rayo Vallecano",

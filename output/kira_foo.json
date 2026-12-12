@@ -112,302 +112,6 @@
     ]
   },
   {
-    "title": "Palmeiras Mamelodi Sundowns",
-    "category": "Palmeiras",
-    "logo": "https://cdn.img4every1.org/team/palmeiras/logo.webp",
-    "start_iso": "2026-12-12T17:00:00.000Z",
-    "end_iso": "2026-12-12T19:10:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/palmeiras-vs-mamelodi-sundowns",
-    "servers": [
-      {
-        "label": "Brazilian PT",
-        "url": "https://playeraio.top/alpha/palmeiras-vs-mamelodi-sundowns/4543",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Brazilian PT"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Lecce Sassuolo",
-    "category": "Lecce",
-    "logo": "https://cdn.img4every1.org/team/lecce/logo.webp",
-    "start_iso": "2026-12-12T17:00:00.000Z",
-    "end_iso": "2026-12-12T19:10:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/lecce-vs-sassuolo",
-    "servers": []
-  },
-  {
-    "title": "FC Barcelona Málaga",
-    "category": "FC Barcelona",
-    "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:40:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/barcelona-vs-malaga",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/barcelona-vs-malaga/4552",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/barcelona-vs-malaga/4553",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playeraio.top/alpha/barcelona-vs-malaga/4554",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/barcelona-vs-malaga/4557",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Chelsea Manchester City",
-    "category": "Chelsea",
-    "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:35:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/chelsea-vs-manchester-city",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4544",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4545",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4546",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4547",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4548",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4549",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Al-Nassr Al Shabab",
-    "category": "Al-Nassr",
-    "logo": "https://cdn.img4every1.org/team/al-nassr/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:40:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/al-nassr-vs-al-shabab",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/al-nassr-vs-al-shabab/4505",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Spanish",
-        "url": "https://playeraio.top/alpha/al-nassr-vs-al-shabab/4506",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Spanish"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Saracens La Rochelle",
-    "category": "Saracens",
-    "logo": "https://cdn.img4every1.org/team/saracens/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:45:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/saracens-vs-la-rochelle",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/saracens-vs-la-rochelle/4527",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Sale Sharks Leinster",
-    "category": "Sale Sharks",
-    "logo": "https://cdn.img4every1.org/team/sale-sharks/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:45:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/sale-sharks-vs-leinster",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/sale-sharks-vs-leinster/4526",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Eintracht Frankfurt Borussia M'gladbach",
-    "category": "Eintracht Frankfurt",
-    "logo": "https://cdn.img4every1.org/team/eintracht-frankfurt/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:40:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-borussia-mgladbach",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/eintracht-frankfurt-vs-borussia-mgladbach/4550",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playeraio.top/alpha/eintracht-frankfurt-vs-borussia-mgladbach/4551",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Maritimo Rio Ave",
-    "category": "Maritimo",
-    "logo": "https://cdn.img4every1.org/team/maritimo/logo.webp",
-    "start_iso": "2026-12-12T18:00:00.000Z",
-    "end_iso": "2026-12-12T20:10:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/maritimo-vs-rio-ave",
-    "servers": [
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/maritimo-vs-rio-ave/4556",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
     "title": "Bologna Como",
     "category": "Bologna",
     "logo": "https://cdn.img4every1.org/team/bologna/logo.webp",
@@ -415,7 +119,7 @@
     "end_iso": "2026-12-12T21:55:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/bologna-vs-como",
     "servers": [
       {
@@ -448,7 +152,7 @@
     "end_iso": "2026-12-12T22:10:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/real-betis-vs-racing-santander",
     "servers": [
       {
@@ -481,7 +185,7 @@
     "end_iso": "2026-12-12T22:15:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/bristol-bears-vs-munster",
     "servers": [
       {
@@ -504,7 +208,7 @@
     "end_iso": "2026-12-12T22:15:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/cardiff-rugby-vs-bath-rugby",
     "servers": [
       {
@@ -527,12 +231,55 @@
     "end_iso": "2026-12-12T22:40:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "22:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/sporting-cp-vs-gil-vicente",
     "servers": [
       {
         "label": "Portuguese",
         "url": "https://playeraio.top/alpha/sporting-cp-vs-gil-vicente/4562",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
+  },
+  {
+    "title": "River Plate Rosario Central",
+    "category": "River Plate",
+    "logo": "https://cdn.img4every1.org/team/river-plate/logo.webp",
+    "start_iso": "2026-12-12T22:00:00.000Z",
+    "end_iso": "2026-12-13T01:00:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "00:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/river-plate-vs-rosario-central",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/river-plate-vs-rosario-central/4563",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/river-plate-vs-rosario-central/4564",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/river-plate-vs-rosario-central/4565",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",

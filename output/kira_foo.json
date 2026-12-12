@@ -112,18 +112,6 @@
     ]
   },
   {
-    "title": "England France",
-    "category": "England",
-    "logo": "https://cdn.img4every1.org/team/england/logo.webp",
-    "start_iso": "2026-12-11T22:00:00.000Z",
-    "end_iso": "2026-12-12T01:00:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "00:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/england-vs-france",
-    "servers": []
-  },
-  {
     "title": "Fury Joshua",
     "category": "Fury",
     "logo": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
@@ -133,7 +121,18 @@
     "time": "01:00",
     "status": "live",
     "event_url": "https://footystreams.pk/events/fury-vs-joshua",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/fury-vs-joshua/4507",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Stoke City West Bromwich Albion",
@@ -407,6 +406,29 @@
     "status": "next",
     "event_url": "https://footystreams.pk/events/sporting-cp-vs-gil-vicente",
     "servers": []
+  },
+  {
+    "title": "Oliveira Lopes",
+    "category": "Oliveira",
+    "logo": "https://cdn.img4every1.org/league/ufc-streams-free/logo.webp",
+    "start_iso": "2026-12-13T00:00:00.000Z",
+    "end_iso": "2026-12-13T06:15:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/oliveira-vs-lopes",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/oliveira-vs-lopes/4508",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "AS Roma Lazio",

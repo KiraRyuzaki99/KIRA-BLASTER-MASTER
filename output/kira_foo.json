@@ -102,62 +102,6 @@
     ]
   },
   {
-    "title": "Stoke City West Bromwich Albion",
-    "category": "Stoke City",
-    "logo": "https://cdn.img4every1.org/team/stoke-city/logo.webp",
-    "start_iso": "2026-12-12T12:30:00.000Z",
-    "end_iso": "2026-12-12T14:40:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "14:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/stoke-city-vs-west-bromwich-albion",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/stoke-city-vs-west-bromwich-albion/4509",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/stoke-city-vs-west-bromwich-albion/4510",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Chelsea London City Lionesses",
-    "category": "Chelsea",
-    "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
-    "start_iso": "2026-12-12T12:45:00.000Z",
-    "end_iso": "2026-12-12T14:55:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "14:45",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/chelsea-vs-london-city-lionesses",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/chelsea-vs-london-city-lionesses/4511",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Deportivo Alavés Levante",
     "category": "Deportivo Alavés",
     "logo": "https://cdn.img4every1.org/team/deportivo-alaves/logo.webp",
@@ -277,7 +221,7 @@
     "end_iso": "2026-12-12T16:10:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "16:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/venezia-vs-cagliari",
     "servers": [
       {
@@ -300,7 +244,7 @@
     "end_iso": "2026-12-12T16:40:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "16:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/borussia-dortmund-vs-augsburg",
     "servers": [
       {
@@ -333,7 +277,7 @@
     "end_iso": "2026-12-12T17:05:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "17:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/liverpool-vs-leeds-united",
     "servers": [
       {
@@ -406,7 +350,7 @@
     "end_iso": "2026-12-12T17:10:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "17:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/fulham-vs-brentford",
     "servers": [
       {
@@ -439,7 +383,7 @@
     "end_iso": "2026-12-12T17:10:00.000Z",
     "date": "Saturday, 12 December 2026",
     "time": "17:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/ipswich-vs-newcastle-united",
     "servers": [
       {
@@ -610,18 +554,6 @@
     ]
   },
   {
-    "title": "Lecce Sassuolo",
-    "category": "Lecce",
-    "logo": "https://cdn.img4every1.org/team/lecce/logo.webp",
-    "start_iso": "2026-12-12T17:00:00.000Z",
-    "end_iso": "2026-12-12T19:10:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/lecce-vs-sassuolo",
-    "servers": []
-  },
-  {
     "title": "Palmeiras Mamelodi Sundowns",
     "category": "Palmeiras",
     "logo": "https://cdn.img4every1.org/team/palmeiras/logo.webp",
@@ -631,30 +563,29 @@
     "time": "19:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/palmeiras-vs-mamelodi-sundowns",
-    "servers": []
+    "servers": [
+      {
+        "label": "Brazilian PT",
+        "url": "https://playeraio.top/alpha/palmeiras-vs-mamelodi-sundowns/4543",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Brazilian PT"
+        }
+      }
+    ]
   },
   {
-    "title": "Eintracht Frankfurt Borussia M'gladbach",
-    "category": "Eintracht Frankfurt",
-    "logo": "https://cdn.img4every1.org/team/eintracht-frankfurt/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:40:00.000Z",
+    "title": "Lecce Sassuolo",
+    "category": "Lecce",
+    "logo": "https://cdn.img4every1.org/team/lecce/logo.webp",
+    "start_iso": "2026-12-12T17:00:00.000Z",
+    "end_iso": "2026-12-12T19:10:00.000Z",
     "date": "Saturday, 12 December 2026",
-    "time": "19:30",
+    "time": "19:00",
     "status": "next",
-    "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-borussia-mgladbach",
-    "servers": []
-  },
-  {
-    "title": "Chelsea Manchester City",
-    "category": "Chelsea",
-    "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
-    "start_iso": "2026-12-12T17:30:00.000Z",
-    "end_iso": "2026-12-12T19:35:00.000Z",
-    "date": "Saturday, 12 December 2026",
-    "time": "19:30",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/chelsea-vs-manchester-city",
+    "event_url": "https://footystreams.pk/events/lecce-vs-sassuolo",
     "servers": []
   },
   {
@@ -713,7 +644,38 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/barcelona-vs-malaga",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/barcelona-vs-malaga/4552",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/barcelona-vs-malaga/4553",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      },
+      {
+        "label": "Spanish",
+        "url": "https://playeraio.top/alpha/barcelona-vs-malaga/4554",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Spanish"
+        }
+      }
+    ]
   },
   {
     "title": "Al-Nassr Al Shabab",
@@ -744,6 +706,112 @@
           "quality": "720p",
           "ads": "2",
           "language": "Spanish"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Chelsea Manchester City",
+    "category": "Chelsea",
+    "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
+    "start_iso": "2026-12-12T17:30:00.000Z",
+    "end_iso": "2026-12-12T19:35:00.000Z",
+    "date": "Saturday, 12 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/chelsea-vs-manchester-city",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4544",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4545",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4546",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4547",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4548",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/chelsea-vs-manchester-city/4549",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Eintracht Frankfurt Borussia M'gladbach",
+    "category": "Eintracht Frankfurt",
+    "logo": "https://cdn.img4every1.org/team/eintracht-frankfurt/logo.webp",
+    "start_iso": "2026-12-12T17:30:00.000Z",
+    "end_iso": "2026-12-12T19:40:00.000Z",
+    "date": "Saturday, 12 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/eintracht-frankfurt-vs-borussia-mgladbach",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/eintracht-frankfurt-vs-borussia-mgladbach/4550",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Deutsch",
+        "url": "https://playeraio.top/alpha/eintracht-frankfurt-vs-borussia-mgladbach/4551",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
         }
       }
     ]
@@ -974,18 +1042,6 @@
     "servers": []
   },
   {
-    "title": "Lorient Lille",
-    "category": "Lorient",
-    "logo": "https://cdn.img4every1.org/team/lorient/logo.webp",
-    "start_iso": "2026-12-13T14:00:00.000Z",
-    "end_iso": "2026-12-13T16:10:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/lorient-vs-lille",
-    "servers": []
-  },
-  {
     "title": "Liverpool Birmingham City",
     "category": "Liverpool",
     "logo": "https://cdn.img4every1.org/team/liverpool/logo.webp",
@@ -1022,6 +1078,18 @@
     "servers": []
   },
   {
+    "title": "Lorient Lille",
+    "category": "Lorient",
+    "logo": "https://cdn.img4every1.org/team/lorient/logo.webp",
+    "start_iso": "2026-12-13T14:00:00.000Z",
+    "end_iso": "2026-12-13T16:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/lorient-vs-lille",
+    "servers": []
+  },
+  {
     "title": "Mainz 05 Freiburg",
     "category": "Mainz 05",
     "logo": "https://cdn.img4every1.org/team/mainz-05/logo.webp",
@@ -1043,6 +1111,30 @@
     "time": "17:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/deportivo-la-coruna-vs-athletic-club",
+    "servers": []
+  },
+  {
+    "title": "Casa Pia Nacional de Madeira",
+    "category": "Casa Pia",
+    "logo": "https://cdn.img4every1.org/team/casa-pia/logo.webp",
+    "start_iso": "2026-12-13T15:30:00.000Z",
+    "end_iso": "2026-12-13T17:40:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "17:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/casa-pia-vs-nacional",
+    "servers": []
+  },
+  {
+    "title": "AS Monaco Rennes",
+    "category": "AS Monaco",
+    "logo": "https://cdn.img4every1.org/team/as-monaco/logo.webp",
+    "start_iso": "2026-12-13T16:15:00.000Z",
+    "end_iso": "2026-12-13T18:25:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "18:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/as-monaco-vs-rennes",
     "servers": []
   }
 ]

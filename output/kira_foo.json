@@ -23,29 +23,6 @@
     ]
   },
   {
-    "title": "Next Generation ATP Finals ATP Tour",
-    "category": "Next Generation ATP Finals",
-    "logo": "https://cdn.img4every1.org/league/atp-tour-live-stream-free/logo.webp",
-    "start_iso": "2026-12-11T13:00:00.000Z",
-    "end_iso": "2026-12-13T21:00:00.000Z",
-    "date": "Friday, 11 December 2026",
-    "time": "15:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/next-generation-atp-finals",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/next-generation-atp-finals/4493",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "World Darts Championship Darts",
     "category": "World Darts Championship",
     "logo": "https://cdn.img4every1.org/league/darts-live-stream-free/logo.webp",
@@ -74,118 +51,6 @@
           "quality": "720p",
           "ads": "2",
           "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Parma Fiorentina",
-    "category": "Parma",
-    "logo": "https://cdn.img4every1.org/team/parma/logo.webp",
-    "start_iso": "2026-12-13T17:00:00.000Z",
-    "end_iso": "2026-12-13T19:10:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/parma-vs-fiorentina",
-    "servers": [
-      {
-        "label": "Italiano",
-        "url": "https://playeraio.top/alpha/parma-vs-fiorentina/4607",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Italiano"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Racing Métro 92 Gloucester Rugby",
-    "category": "Racing Métro 92",
-    "logo": "https://cdn.img4every1.org/team/racing-metro-92/logo.webp",
-    "start_iso": "2026-12-13T17:30:00.000Z",
-    "end_iso": "2026-12-13T19:45:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/racing-92-vs-gloucester",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/racing-92-vs-gloucester/4596",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Real Sociedad Getafe",
-    "category": "Real Sociedad",
-    "logo": "https://cdn.img4every1.org/team/real-sociedad/logo.webp",
-    "start_iso": "2026-12-13T17:30:00.000Z",
-    "end_iso": "2026-12-13T19:40:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/real-sociedad-vs-getafe",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/real-sociedad-vs-getafe/4608",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/real-sociedad-vs-getafe/4609",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/real-sociedad-vs-getafe/4610",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Vitória Guimarães Alverca",
-    "category": "Vitória Guimarães",
-    "logo": "https://cdn.img4every1.org/team/vitoria-guimaraes/logo.webp",
-    "start_iso": "2026-12-13T18:00:00.000Z",
-    "end_iso": "2026-12-13T20:10:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/vitoria-guimaraes-vs-alverca",
-    "servers": [
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/vitoria-guimaraes-vs-alverca/4611",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
         }
       }
     ]
@@ -272,7 +137,18 @@
     "time": "20:00",
     "status": "live",
     "event_url": "https://footystreams.pk/events/cincinnati-bengals-vs-kansas-city-chiefs",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/cincinnati-bengals-vs-kansas-city-chiefs/4635",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "New York Jets Denver Broncos",
@@ -297,29 +173,6 @@
     "status": "live",
     "event_url": "https://footystreams.pk/events/carolina-panthers-vs-new-orleans-saints",
     "servers": []
-  },
-  {
-    "title": "Bayer Leverkusen Werder Bremen",
-    "category": "Bayer Leverkusen",
-    "logo": "https://cdn.img4every1.org/team/bayer-leverkusen/logo.webp",
-    "start_iso": "2026-12-13T18:30:00.000Z",
-    "end_iso": "2026-12-13T20:40:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "20:30",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/bayer-leverkusen-vs-werder-bremen",
-    "servers": [
-      {
-        "label": "Deutsch",
-        "url": "https://playeraio.top/alpha/bayer-leverkusen-vs-werder-bremen/4612",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
-        }
-      }
-    ]
   },
   {
     "title": "Manchester United Crystal Palace",
@@ -385,29 +238,6 @@
     ]
   },
   {
-    "title": "Olympique Lyonnais Olympique Marseille",
-    "category": "Olympique Lyonnais",
-    "logo": "https://cdn.img4every1.org/team/olympique-lyonnais/logo.webp",
-    "start_iso": "2026-12-13T19:45:00.000Z",
-    "end_iso": "2026-12-13T21:55:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "21:45",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/lyon-vs-marseille",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/lyon-vs-marseille/4624",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "AC Milan Napoli",
     "category": "AC Milan",
     "logo": "https://cdn.img4every1.org/team/ac-milan/logo.webp",
@@ -415,7 +245,7 @@
     "end_iso": "2026-12-13T21:55:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/ac-milan-vs-napoli",
     "servers": [
       {
@@ -437,6 +267,39 @@
           "ads": "2",
           "language": "Portuguese"
         }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/ac-milan-vs-napoli/4627",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "SD",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Olympique Lyonnais Olympique Marseille",
+    "category": "Olympique Lyonnais",
+    "logo": "https://cdn.img4every1.org/team/olympique-lyonnais/logo.webp",
+    "start_iso": "2026-12-13T19:45:00.000Z",
+    "end_iso": "2026-12-13T21:55:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "21:45",
+    "status": "live",
+    "event_url": "https://footystreams.pk/events/lyon-vs-marseille",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/lyon-vs-marseille/4624",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
       }
     ]
   },
@@ -448,7 +311,7 @@
     "end_iso": "2026-12-13T22:10:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/real-madrid-vs-osasuna",
     "servers": [
       {
@@ -490,6 +353,16 @@
           "ads": "2",
           "language": "Portuguese"
         }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/real-madrid-vs-osasuna/4625",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
       }
     ]
   },
@@ -501,9 +374,20 @@
     "end_iso": "2026-12-13T22:40:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "22:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/porto-vs-estrela",
-    "servers": []
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/porto-vs-estrela/4626",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Los Angeles Chargers Las Vegas Raiders",
@@ -515,7 +399,18 @@
     "time": "23:05",
     "status": "next",
     "event_url": "https://footystreams.pk/events/los-angeles-chargers-vs-las-vegas-raiders",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/los-angeles-chargers-vs-las-vegas-raiders/4631",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Seattle Seahawks New York Giants",
@@ -527,7 +422,18 @@
     "time": "23:25",
     "status": "next",
     "event_url": "https://footystreams.pk/events/seattle-seahawks-vs-new-york-giants",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/seattle-seahawks-vs-new-york-giants/4632",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Los Angeles Rams San Francisco 49ers",
@@ -539,7 +445,71 @@
     "time": "23:25",
     "status": "next",
     "event_url": "https://footystreams.pk/events/los-angeles-rams-vs-san-francisco-49ers",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/los-angeles-rams-vs-san-francisco-49ers/4633",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/los-angeles-rams-vs-san-francisco-49ers/4634",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Buffalo Bills Green Bay Packers",
+    "category": "Buffalo Bills",
+    "logo": "https://cdn.img4every1.org/team/buffalo-bills/logo.webp",
+    "start_iso": "2026-12-14T01:20:00.000Z",
+    "end_iso": "2026-12-14T04:30:00.000Z",
+    "date": "Monday, 14 December 2026",
+    "time": "03:20",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/buffalo-bills-vs-green-bay-packers",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/buffalo-bills-vs-green-bay-packers/4628",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/buffalo-bills-vs-green-bay-packers/4629",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/buffalo-bills-vs-green-bay-packers/4630",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Atalanta Genoa",
@@ -599,6 +569,18 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/benfica-vs-sporting-braga",
+    "servers": []
+  },
+  {
+    "title": "Jacksonville Jaguars Pittsburgh Steelers",
+    "category": "Jacksonville Jaguars",
+    "logo": "https://cdn.img4every1.org/team/jacksonville-jaguars/logo.webp",
+    "start_iso": "2026-12-15T01:15:00.000Z",
+    "end_iso": "2026-12-15T04:25:00.000Z",
+    "date": "Tuesday, 15 December 2026",
+    "time": "03:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/jacksonville-jaguars-vs-pittsburgh-steelers",
     "servers": []
   },
   {
@@ -683,6 +665,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/bologna-vs-palermo",
+    "servers": []
+  },
+  {
+    "title": "Los Angeles Chargers San Francisco 49ers",
+    "category": "Los Angeles Chargers",
+    "logo": "https://cdn.img4every1.org/team/los-angeles-chargers/logo.webp",
+    "start_iso": "2026-12-18T01:15:00.000Z",
+    "end_iso": "2026-12-18T04:25:00.000Z",
+    "date": "Friday, 18 December 2026",
+    "time": "03:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/los-angeles-chargers-vs-san-francisco-49ers",
     "servers": []
   }
 ]

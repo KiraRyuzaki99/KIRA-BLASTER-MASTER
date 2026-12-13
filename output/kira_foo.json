@@ -86,7 +86,7 @@
     "end_iso": "2026-12-13T13:40:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "13:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/roma-vs-lazio",
     "servers": [
       {
@@ -108,6 +108,16 @@
           "ads": "2",
           "language": "Portuguese"
         }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/roma-vs-lazio/4589",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
       }
     ]
   },
@@ -119,7 +129,7 @@
     "end_iso": "2026-12-13T14:10:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "14:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/manchester-city-vs-crystal-palace",
     "servers": [
       {
@@ -152,7 +162,7 @@
     "end_iso": "2026-12-13T14:10:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "14:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/manchester-united-vs-brighton",
     "servers": [
       {
@@ -175,7 +185,7 @@
     "end_iso": "2026-12-13T15:10:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "15:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/atletico-madrid-vs-valencia",
     "servers": [
       {
@@ -208,7 +218,7 @@
     "end_iso": "2026-12-13T15:15:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "15:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/exeter-chiefs-vs-connacht",
     "servers": [
       {
@@ -224,16 +234,27 @@
     ]
   },
   {
-    "title": "Inter Milan Torino",
-    "category": "Inter Milan",
-    "logo": "https://cdn.img4every1.org/team/inter-milan/logo.webp",
-    "start_iso": "2026-12-13T14:00:00.000Z",
-    "end_iso": "2026-12-13T16:10:00.000Z",
+    "title": "Southampton Ipswich Town",
+    "category": "Southampton",
+    "logo": "https://cdn.img4every1.org/team/southampton/logo.webp",
+    "start_iso": "2026-12-13T13:30:00.000Z",
+    "end_iso": "2026-12-13T15:40:00.000Z",
     "date": "Sunday, 13 December 2026",
-    "time": "16:00",
+    "time": "15:30",
     "status": "next",
-    "event_url": "https://footystreams.pk/events/inter-milan-vs-torino",
-    "servers": []
+    "event_url": "https://footystreams.pk/events/southampton-vs-ipswich-town",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/southampton-vs-ipswich-town/4576",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Liverpool Birmingham City",
@@ -268,19 +289,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/aston-villa-vs-west-ham",
-    "servers": []
-  },
-  {
-    "title": "Lincoln City Norwich City",
-    "category": "Lincoln City",
-    "logo": "https://cdn.img4every1.org/team/lincoln-city/logo.webp",
-    "start_iso": "2026-12-13T14:00:00.000Z",
-    "end_iso": "2026-12-13T16:10:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/lincoln-city-vs-norwich-city",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/aston-villa-vs-west-ham/4577",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Arsenal AFC Bournemouth",
@@ -292,7 +312,48 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/arsenal-vs-bournemouth",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/arsenal-vs-bournemouth/4581",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/arsenal-vs-bournemouth/4582",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/arsenal-vs-bournemouth/4583",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/arsenal-vs-bournemouth/4584",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Everton Brighton & Hove Albion",
@@ -304,7 +365,38 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/everton-vs-brighton",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/everton-vs-brighton/4578",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/everton-vs-brighton/4579",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/everton-vs-brighton/4580",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Nottingham Forest Sunderland",
@@ -316,7 +408,61 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/nottm-forest-vs-sunderland",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/nottm-forest-vs-sunderland/4585",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/nottm-forest-vs-sunderland/4586",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Inter Milan Torino",
+    "category": "Inter Milan",
+    "logo": "https://cdn.img4every1.org/team/inter-milan/logo.webp",
+    "start_iso": "2026-12-13T14:00:00.000Z",
+    "end_iso": "2026-12-13T16:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/inter-milan-vs-torino",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-torino/4587",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-torino/4588",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Lorient Lille",
@@ -328,7 +474,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/lorient-vs-lille",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/lorient-vs-lille/4591",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Mainz 05 Freiburg",
@@ -340,7 +497,18 @@
     "time": "16:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/mainz-05-vs-freiburg",
-    "servers": []
+    "servers": [
+      {
+        "label": "Deutsch",
+        "url": "https://playeraio.top/alpha/mainz-05-vs-freiburg/4593",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
+        }
+      }
+    ]
   },
   {
     "title": "Deportivo La Coruña Athletic Club",
@@ -352,7 +520,51 @@
     "time": "17:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/deportivo-la-coruna-vs-athletic-club",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/deportivo-la-coruna-vs-athletic-club/4594",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/deportivo-la-coruna-vs-athletic-club/4595",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Stormers Bordeaux Begles",
+    "category": "Stormers",
+    "logo": "https://cdn.img4every1.org/team/stormers/logo.webp",
+    "start_iso": "2026-12-13T15:15:00.000Z",
+    "end_iso": "2026-12-13T17:30:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "17:15",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/stormers-vs-bordeaux-begles",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/stormers-vs-bordeaux-begles/4592",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Casa Pia Nacional de Madeira",
@@ -364,7 +576,18 @@
     "time": "17:30",
     "status": "next",
     "event_url": "https://footystreams.pk/events/casa-pia-vs-nacional",
-    "servers": []
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/casa-pia-vs-nacional/4597",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "AS Monaco Rennes",
@@ -376,7 +599,28 @@
     "time": "18:15",
     "status": "next",
     "event_url": "https://footystreams.pk/events/as-monaco-vs-rennes",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/as-monaco-vs-rennes/4598",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/as-monaco-vs-rennes/4599",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Aston Villa Coventry City",
@@ -427,6 +671,29 @@
     "servers": []
   },
   {
+    "title": "Racing Métro 92 Gloucester Rugby",
+    "category": "Racing Métro 92",
+    "logo": "https://cdn.img4every1.org/team/racing-metro-92/logo.webp",
+    "start_iso": "2026-12-13T17:30:00.000Z",
+    "end_iso": "2026-12-13T19:45:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/racing-92-vs-gloucester",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/racing-92-vs-gloucester/4596",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
     "title": "Vitória Guimarães Alverca",
     "category": "Vitória Guimarães",
     "logo": "https://cdn.img4every1.org/team/vitoria-guimaraes/logo.webp",
@@ -436,6 +703,102 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://footystreams.pk/events/vitoria-guimaraes-vs-alverca",
+    "servers": []
+  },
+  {
+    "title": "Detroit Lions New England Patriots",
+    "category": "Detroit Lions",
+    "logo": "https://cdn.img4every1.org/team/detroit-lions/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/detroit-lions-vs-tennessee-titans",
+    "servers": []
+  },
+  {
+    "title": "Philadelphia Eagles Indianapolis Colts",
+    "category": "Philadelphia Eagles",
+    "logo": "https://cdn.img4every1.org/team/philadelphia-eagles/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/philadelphia-eagles-vs-indianapolis-colts",
+    "servers": []
+  },
+  {
+    "title": "Washington Commanders Houston Texans",
+    "category": "Washington Commanders",
+    "logo": "https://cdn.img4every1.org/team/washington-commanders/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/washington-commanders-vs-houston-texans",
+    "servers": []
+  },
+  {
+    "title": "Cleveland Browns Atlanta Falcons",
+    "category": "Cleveland Browns",
+    "logo": "https://cdn.img4every1.org/team/cleveland-browns/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/cleveland-browns-vs-atlanta-falcons",
+    "servers": []
+  },
+  {
+    "title": "Baltimore Ravens Tampa Bay Buccaneers",
+    "category": "Baltimore Ravens",
+    "logo": "https://cdn.img4every1.org/team/baltimore-ravens/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/baltimore-ravens-vs-tampa-bay-buccaneers",
+    "servers": []
+  },
+  {
+    "title": "Chicago Bears Miami Dolphins",
+    "category": "Chicago Bears",
+    "logo": "https://cdn.img4every1.org/team/chicago-bears/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/chicago-bears-vs-miami-dolphins",
+    "servers": []
+  },
+  {
+    "title": "Cincinnati Bengals Kansas City Chiefs",
+    "category": "Cincinnati Bengals",
+    "logo": "https://cdn.img4every1.org/team/cincinnati-bengals/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/cincinnati-bengals-vs-kansas-city-chiefs",
+    "servers": []
+  },
+  {
+    "title": "New York Jets Denver Broncos",
+    "category": "New York Jets",
+    "logo": "https://cdn.img4every1.org/team/new-york-jets/logo.webp",
+    "start_iso": "2026-12-13T18:00:00.000Z",
+    "end_iso": "2026-12-13T21:10:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/new-york-jets-vs-denver-broncos",
     "servers": []
   },
   {

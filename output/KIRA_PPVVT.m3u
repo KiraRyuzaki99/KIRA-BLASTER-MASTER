@@ -1,30 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA PPVTV - Playlist
 
-#EXTINF:-1 group-title="Football – Bundesliga",Oggi 14:30 - Mainz vs. SC Freiburg [HD | Fandango]
-https://august.ppvtv.icu/embed.html?match=f9el7y0&server=0
-
-#EXTINF:-1 group-title="Football – Bundesliga",Oggi 14:30 - Mainz vs. SC Freiburg [SD | Fandango]
-https://august.ppvtv.icu/embed.html?match=f9el7y0&server=1
-
-#EXTINF:-1 group-title="Football – LaLiga",Oggi 15:15 - Deportivo vs. Athletic Club [HD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=f147jjc1&server=0
-
-#EXTINF:-1 group-title="Football – LaLiga",Oggi 15:15 - Deportivo vs. Athletic Club [SD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=f147jjc1&server=1
-
-#EXTINF:-1 group-title="Football – Eredivisie",Oggi 15:45 - AZ Alkmaar vs. NEC Nijmegen [HD | ESPN]
-https://august.ppvtv.icu/embed.html?match=fxy9rb1&server=0
-
-#EXTINF:-1 group-title="Football – Eredivisie",Oggi 15:45 - AZ Alkmaar vs. NEC Nijmegen [SD | ESPN]
-https://august.ppvtv.icu/embed.html?match=fxy9rb1&server=1
-
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 16:15 - Stade Rennais vs. AS Monaco [HD | Ligue 1+]
-https://august.ppvtv.icu/embed.html?match=f1lrf28c&server=0
-
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 16:15 - Stade Rennais vs. AS Monaco [SD | Ligue 1+]
-https://august.ppvtv.icu/embed.html?match=f1lrf28c&server=1
-
 #EXTINF:-1 group-title="Football – Bundesliga",Oggi 16:30 - TSG Hoffenheim vs. Bayern Munich [HD | Fandango]
 https://august.ppvtv.icu/embed.html?match=f1if8xh3&server=0
 
@@ -108,6 +84,12 @@ https://august.ppvtv.icu/embed.html?match=cu9z2jb&server=0
 
 #EXTINF:-1 group-title="American Football – NFL",Oggi 18:00 - Tampa Bay Buccaneers at Baltimore Ravens [SD | Fox]
 https://august.ppvtv.icu/embed.html?match=cu9z2jb&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Oggi 18:00 - NFL RedZone [HD | NFL RedZone]
+https://august.ppvtv.icu/embed.html?match=c1pwxmex&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Oggi 18:00 - NFL RedZone [SD | NFL RedZone]
+https://august.ppvtv.icu/embed.html?match=c1pwxmex&server=1
 
 #EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 18:00 - Boston Bruins vs. Carolina Hurricanes [HD | CARNHL]
 https://august.ppvtv.icu/embed.html?match=f8fw9ik&server=0

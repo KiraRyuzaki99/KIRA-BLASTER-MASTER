@@ -79,62 +79,6 @@
     ]
   },
   {
-    "title": "Atlético Madrid Valencia",
-    "category": "Atlético Madrid",
-    "logo": "https://cdn.img4every1.org/team/atletico-madrid/logo.webp",
-    "start_iso": "2026-12-13T13:00:00.000Z",
-    "end_iso": "2026-12-13T15:10:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "15:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/atletico-madrid-vs-valencia",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/atletico-madrid-vs-valencia/4574",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/atletico-madrid-vs-valencia/4575",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Exeter Chiefs Connacht",
-    "category": "Exeter Chiefs",
-    "logo": "https://cdn.img4every1.org/team/exeter-chiefs/logo.webp",
-    "start_iso": "2026-12-13T13:00:00.000Z",
-    "end_iso": "2026-12-13T15:15:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "15:00",
-    "status": "live",
-    "event_url": "https://footystreams.pk/events/exeter-chiefs-vs-connacht",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/exeter-chiefs-vs-connacht/4567",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Southampton Ipswich Town",
     "category": "Southampton",
     "logo": "https://cdn.img4every1.org/team/southampton/logo.webp",
@@ -419,7 +363,7 @@
     "end_iso": "2026-12-13T17:25:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "17:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/deportivo-la-coruna-vs-athletic-club",
     "servers": [
       {
@@ -452,7 +396,7 @@
     "end_iso": "2026-12-13T17:30:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "17:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/stormers-vs-bordeaux-begles",
     "servers": [
       {
@@ -475,7 +419,7 @@
     "end_iso": "2026-12-13T17:40:00.000Z",
     "date": "Sunday, 13 December 2026",
     "time": "17:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.pk/events/casa-pia-vs-nacional",
     "servers": [
       {
@@ -643,6 +587,29 @@
     ]
   },
   {
+    "title": "Racing Métro 92 Gloucester Rugby",
+    "category": "Racing Métro 92",
+    "logo": "https://cdn.img4every1.org/team/racing-metro-92/logo.webp",
+    "start_iso": "2026-12-13T17:30:00.000Z",
+    "end_iso": "2026-12-13T19:45:00.000Z",
+    "date": "Sunday, 13 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.pk/events/racing-92-vs-gloucester",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/racing-92-vs-gloucester/4596",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
     "title": "Real Sociedad Getafe",
     "category": "Real Sociedad",
     "logo": "https://cdn.img4every1.org/team/real-sociedad/logo.webp",
@@ -676,29 +643,6 @@
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/real-sociedad-vs-getafe/4610",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Racing Métro 92 Gloucester Rugby",
-    "category": "Racing Métro 92",
-    "logo": "https://cdn.img4every1.org/team/racing-metro-92/logo.webp",
-    "start_iso": "2026-12-13T17:30:00.000Z",
-    "end_iso": "2026-12-13T19:45:00.000Z",
-    "date": "Sunday, 13 December 2026",
-    "time": "19:30",
-    "status": "next",
-    "event_url": "https://footystreams.pk/events/racing-92-vs-gloucester",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/racing-92-vs-gloucester/4596",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",

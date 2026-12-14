@@ -73,7 +73,7 @@
     "end_iso": "2026-12-14T19:40:00.000Z",
     "date": "Monday, 14 December 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/atalanta-vs-genoa",
     "servers": [
       {
@@ -319,13 +319,13 @@
         }
       },
       {
-        "label": "Spanish",
+        "label": "Portuguese",
         "url": "https://playeraio.top/alpha/benfica-vs-sporting-braga/4657",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
           "ads": "2",
-          "language": "Spanish"
+          "language": "Portuguese"
         }
       }
     ]

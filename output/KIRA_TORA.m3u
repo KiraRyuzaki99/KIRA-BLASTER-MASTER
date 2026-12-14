@@ -1,6 +1,36 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
+#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Day 4
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3534236bb.m3u8&name=Sky%20Sports%20F1%20UK
+
+#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Day 4
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4a2c801ab2.m3u8&name=Sky%20Sports%20Main%20Event
+
+#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Day 4
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
+
+#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 1
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
+
+#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 1
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd4a4fa01bf.m3u8&name=TNT%20Sports%204%20UK
+
+#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 1
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F08ba71acd4.m3u8&name=Sky%20Sport%204%20NZ
+
+#EXTINF:-1 group-title="Motor-sports",12:45 - Fia European Proathlete Rally
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F05cc9d540f.m3u8&name=MagentaSport%204%20Greece
+
+#EXTINF:-1 group-title="Fight",14:00 - WWE RAW #1751
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F59b807e4a5.m3u8&name=RAW%20Netflix%20PPV
+
+#EXTINF:-1 group-title="Fight",14:00 - WWE RAW #1751
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F321d4d6ef6.m3u8&name=SuperSport%20Variety%204
+
+#EXTINF:-1 group-title="Fight",14:00 - WWE RAW #1751
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F716de83302.m3u8&name=SuperSport%20Grandstand
+
 #EXTINF:-1 group-title="Football",15:00 - Turan Tovuz vs Araz-Naxçıvan
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2429f0b2ba.m3u8&name=CBC%20Sport%20Azerbaijan
 
@@ -26,7 +56,7 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F86
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa689f79d90.m3u8&name=Sportklub%202%20Croatia
 
 #EXTINF:-1 group-title="Football",18:35 - Al-Sahel vs Al-Jahra
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc4cba76d60.m3u8&name=KTV%20Sport
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe3c05f3d87.m3u8&name=KTV%20Sport
 
 #EXTINF:-1 group-title="Football",19:00 - Lokomotiva Zagreb vs Dinamo Zagreb
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5f319702b7.m3u8&name=MAX%20Sport%201%20Croatia
@@ -184,53 +214,11 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F12
 #EXTINF:-1 group-title="Football",22:15 - Benfica vs Braga
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28e67da889.m3u8&name=beIN%20SPORTS%20en%20Espa%C3%B1ol
 
-#EXTINF:-1 group-title="Cricket",02:00 - South Australia Women vs Western Australia Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdc53c01717.m3u8&name=Sky%20Sport%203%20NZ
-
 #EXTINF:-1 group-title="Cricket",16:30 - Abu Dhabi Knight Riders vs Dubai Capitals
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
 
 #EXTINF:-1 group-title="Cricket",16:30 - Abu Dhabi Knight Riders vs Dubai Capitals
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
-
-#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Day 4
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3534236bb.m3u8&name=Sky%20Sports%20F1%20UK
-
-#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Day 4
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4a2c801ab2.m3u8&name=Sky%20Sports%20Main%20Event
-
-#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Day 4
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Champions PNC Championship
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F055a9dce8e.m3u8&name=NBCNY%20USA
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Champions PNC Championship
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ef33de5d3.m3u8&name=NBC%20USA
-
-#EXTINF:-1 group-title="Golf",02:00 - PGA Tour Champions PNC Championship
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1227e3e2ae.m3u8&name=RDS%20Info%20CA
-
-#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 1
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 1
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd4a4fa01bf.m3u8&name=TNT%20Sports%204%20UK
-
-#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 1
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F08ba71acd4.m3u8&name=Sky%20Sport%204%20NZ
-
-#EXTINF:-1 group-title="Motor-sports",12:45 - Fia European Proathlete Rally
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F05cc9d540f.m3u8&name=MagentaSport%204%20Greece
-
-#EXTINF:-1 group-title="Fight",14:00 - WWE RAW #1751
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F59b807e4a5.m3u8&name=RAW%20Netflix%20PPV
-
-#EXTINF:-1 group-title="Fight",14:00 - WWE RAW #1751
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F321d4d6ef6.m3u8&name=SuperSport%20Variety%204
-
-#EXTINF:-1 group-title="Fight",14:00 - WWE RAW #1751
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F716de83302.m3u8&name=SuperSport%20Grandstand
 
 #EXTINF:-1 group-title="Hockey",21:00 - Ottawa Senators vs Buffalo Sabres
 https://ondemand.st/embed/?id=m401892926
@@ -244,41 +232,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6c
 #EXTINF:-1 group-title="Hockey",21:00 - Ottawa Senators vs Buffalo Sabres
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd750eeeaec.m3u8&name=TSN5
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",11:00 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",11:00 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",11:00 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",11:00 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",11:00 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",11:00 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",11:00 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",11:00 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",11:00 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",11:00 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",11:00 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",11:00 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",08:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",11:00 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

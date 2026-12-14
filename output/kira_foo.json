@@ -1,28 +1,5 @@
 [
   {
-    "title": "PGA / LPGA Golf PGA Tour",
-    "category": "PGA / LPGA Golf",
-    "logo": "https://cdn.img4every1.org/league/pga-tour/logo.webp",
-    "start_iso": "2026-12-10T00:00:00.000Z",
-    "end_iso": "2026-12-14T02:30:00.000Z",
-    "date": "Thursday, 10 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/pga-lpga-golf",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/pga-lpga-golf/4473",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "World Darts Championship Darts",
     "category": "World Darts Championship",
     "logo": "https://cdn.img4every1.org/league/darts-live-stream-free/logo.webp",
@@ -63,7 +40,7 @@
     "end_iso": "2026-12-14T04:30:00.000Z",
     "date": "Monday, 14 December 2026",
     "time": "03:20",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/buffalo-bills-vs-green-bay-packers",
     "servers": [
       {

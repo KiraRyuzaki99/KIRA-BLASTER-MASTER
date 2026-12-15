@@ -1,20 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Cricket",10:15 - Brisbane Heat vs Sydney Sixers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",10:15 - Brisbane Heat vs Sydney Sixers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
-
-#EXTINF:-1 group-title="Cricket",20:00 - West Indies Women vs Pakistan Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
-
-#EXTINF:-1 group-title="Football",10:30 - Adelaide United FC vs Brisbane Roar FC
+#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 2
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
 
-#EXTINF:-1 group-title="Football",10:30 - Adelaide United FC vs Brisbane Roar FC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F87cad238ba.m3u8&name=Sky%20Sport%202%20NZ
+#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd4a4fa01bf.m3u8&name=TNT%20Sports%204%20UK
+
+#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdc53c01717.m3u8&name=Sky%20Sport%203%20NZ
 
 #EXTINF:-1 group-title="Football",16:50 - Al Hazem vs Al Qadsiah
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f3426fa49.m3u8&name=SSC%20Sport%201
@@ -163,15 +157,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F10
 #EXTINF:-1 group-title="Football",22:00 - Bologna vs Palermo
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F57497055c3.m3u8&name=DAZN1%20Spain
 
-#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 2
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 2
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd4a4fa01bf.m3u8&name=TNT%20Sports%204%20UK
-
-#EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 2
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdc53c01717.m3u8&name=Sky%20Sport%203%20NZ
-
 #EXTINF:-1 group-title="Volleyball",18:00 - Gorky Nizhny Novgorod vs Lokomotiv Novosibirsk
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3a3e331568.m3u8&name=Arena%20Sport%203%20Serbia
 
@@ -310,6 +295,9 @@ https://ondemand.st/player/hls/?v=540&url=%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%
 #EXTINF:-1 group-title="Basketball",21:45 - Paris vs Olympiacos
 https://ondemand.st/player/hls/?v=540&url=%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
 
+#EXTINF:-1 group-title="Cricket",20:00 - West Indies Women vs Pakistan Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
+
 #EXTINF:-1 group-title="American-football",00:30 - Tulsa Golden Hurricane vs Kennesaw State Owls
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c1c199431.m3u8&name=ESPN%20USA
 
@@ -319,41 +307,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26
 #EXTINF:-1 group-title="American-football",00:30 - Tulsa Golden Hurricane vs Kennesaw State Owls
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb8e5c6f84d.m3u8&name=ESPN%20Deportes
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",14:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",14:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",14:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",14:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",14:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",14:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",14:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",14:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",14:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",14:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",14:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",14:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",14:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

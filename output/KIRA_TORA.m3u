@@ -10,12 +10,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd4
 #EXTINF:-1 group-title="Snooker",12:00 - World Snooker BetVictor Scottish Open, Round 1, Day 2
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdc53c01717.m3u8&name=Sky%20Sport%203%20NZ
 
-#EXTINF:-1 group-title="Football",16:50 - Al Hazem vs Al Qadsiah
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f3426fa49.m3u8&name=SSC%20Sport%201
-
-#EXTINF:-1 group-title="Football",16:50 - Al Hazem vs Al Qadsiah
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F092849d0fa.m3u8&name=SSC%20Sport%202
-
 #EXTINF:-1 group-title="Football",18:00 - Levski Sofia vs Ludogorets Razgrad
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8683fa2a7c.m3u8&name=Diema%20Sport%20Bulgaria
 
@@ -28,8 +22,14 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffc
 #EXTINF:-1 group-title="Football",19:00 - Concordia Chiajna vs CSA Steaua Bucureşti
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fab8d608b66.m3u8&name=Prima%20Sport%201%20Romania
 
+#EXTINF:-1 group-title="Football",19:00 - Concordia Chiajna vs CSA Steaua Bucureşti
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F788a666eba.m3u8&name=Server%201
+
 #EXTINF:-1 group-title="Football",19:00 - Omonia Aradippou vs Omonia Nicosia
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb135eb1659.m3u8&name=Cytavision%20Sports%201%20Cyprus
+
+#EXTINF:-1 group-title="Football",19:00 - Omonia Aradippou vs Omonia Nicosia
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5311bcad74.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",19:00 - Al Ahli vs Al Ettifaq
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9312c6fb66.m3u8&name=Fox%20Sports%202%20USA
@@ -83,10 +83,7 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff9
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8cd946ac22.m3u8&name=Sky%20Sports%2B
 
 #EXTINF:-1 group-title="Football",21:45 - Doncaster Rovers vs Oxford United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20Plus
-
-#EXTINF:-1 group-title="Football",21:45 - Doncaster Rovers vs Oxford United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3490f75e3e.m3u8&name=Sky%20Sports%20Football%20UK
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe2f8626c8b.m3u8&name=Sky%20Sports%2B
 
 #EXTINF:-1 group-title="Football",21:45 - Peterborough United vs Notts County
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5f7cfad2c8.m3u8&name=Sky%20Sports%2B
@@ -307,41 +304,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26
 #EXTINF:-1 group-title="American-football",00:30 - Tulsa Golden Hurricane vs Kennesaw State Owls
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb8e5c6f84d.m3u8&name=ESPN%20Deportes
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Willow
+#EXTINF:-1 group-title="24/7-streams",18:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Fox League
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - South Park
+#EXTINF:-1 group-title="24/7-streams",18:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",18:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",18:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",18:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",18:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",17:00 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",18:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

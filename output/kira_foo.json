@@ -76,72 +76,6 @@
     ]
   },
   {
-    "title": "Málaga Europa",
-    "category": "Málaga",
-    "logo": "https://cdn.img4every1.org/team/malaga/logo.webp",
-    "start_iso": "2026-12-15T18:00:00.000Z",
-    "end_iso": "2026-12-15T20:10:00.000Z",
-    "date": "Tuesday, 15 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/malaga-vs-europa",
-    "servers": [
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/malaga-vs-europa/4660",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/malaga-vs-europa/4672",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Real Betis Zamora",
-    "category": "Real Betis",
-    "logo": "https://cdn.img4every1.org/team/real-betis/logo.webp",
-    "start_iso": "2026-12-15T18:00:00.000Z",
-    "end_iso": "2026-12-15T20:10:00.000Z",
-    "date": "Tuesday, 15 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/real-betis-vs-zamora",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/real-betis-vs-zamora/4662",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/real-betis-vs-zamora/4663",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
     "title": "Doncaster Rovers Oxford United",
     "category": "Doncaster Rovers",
     "logo": "https://cdn.img4every1.org/team/doncaster-rovers/logo.webp",
@@ -149,7 +83,7 @@
     "end_iso": "2026-12-15T21:55:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/doncaster-rovers-vs-oxford-united",
     "servers": [
       {
@@ -172,7 +106,7 @@
     "end_iso": "2026-12-15T22:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/manchester-city-vs-bradford-city",
     "servers": [
       {
@@ -225,7 +159,7 @@
     "end_iso": "2026-12-15T22:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/bologna-vs-palermo",
     "servers": [
       {
@@ -268,7 +202,7 @@
     "end_iso": "2026-12-15T22:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/barcelona-vs-real-zaragoza",
     "servers": [
       {
@@ -290,6 +224,16 @@
           "ads": "2",
           "language": "Español"
         }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/barcelona-vs-real-zaragoza/4678",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
       }
     ]
   },
@@ -301,7 +245,7 @@
     "end_iso": "2026-12-15T22:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/sevilla-vs-cartagena",
     "servers": [
       {
@@ -324,7 +268,7 @@
     "end_iso": "2026-12-15T22:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/villarreal-vs-antequera",
     "servers": [
       {
@@ -388,18 +332,6 @@
     "servers": []
   },
   {
-    "title": "Napoli Fiorentina",
-    "category": "Napoli",
-    "logo": "https://cdn.img4every1.org/team/napoli/logo.webp",
-    "start_iso": "2026-12-16T20:00:00.000Z",
-    "end_iso": "2026-12-16T22:10:00.000Z",
-    "date": "Wednesday, 16 December 2026",
-    "time": "22:00",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/napoli-vs-fiorentina",
-    "servers": []
-  },
-  {
     "title": "Atlético Madrid Arosa",
     "category": "Atlético Madrid",
     "logo": "https://cdn.img4every1.org/team/atletico-madrid/logo.webp",
@@ -409,6 +341,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/atletico-madrid-vs-arosa",
+    "servers": []
+  },
+  {
+    "title": "Napoli Fiorentina",
+    "category": "Napoli",
+    "logo": "https://cdn.img4every1.org/team/napoli/logo.webp",
+    "start_iso": "2026-12-16T20:00:00.000Z",
+    "end_iso": "2026-12-16T22:10:00.000Z",
+    "date": "Wednesday, 16 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/napoli-vs-fiorentina",
     "servers": []
   },
   {

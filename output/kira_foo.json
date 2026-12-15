@@ -75,7 +75,18 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/malaga-vs-europa",
-    "servers": []
+    "servers": [
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/malaga-vs-europa/4660",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "Real Betis Zamora",
@@ -87,7 +98,28 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/real-betis-vs-zamora",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/real-betis-vs-zamora/4662",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/real-betis-vs-zamora/4663",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "FC Barcelona Real Zaragoza",
@@ -99,7 +131,28 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/barcelona-vs-real-zaragoza",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/barcelona-vs-real-zaragoza/4664",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/barcelona-vs-real-zaragoza/4665",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "Sevilla Cartagena",
@@ -111,7 +164,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/sevilla-vs-cartagena",
-    "servers": []
+    "servers": [
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/sevilla-vs-cartagena/4666",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "Villarreal Antequera",
@@ -123,7 +187,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/villarreal-vs-antequera",
-    "servers": []
+    "servers": [
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/villarreal-vs-antequera/4667",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "Manchester City Bradford City",
@@ -135,7 +210,48 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/manchester-city-vs-bradford-city",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4668",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4669",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4670",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4671",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Bologna Palermo",

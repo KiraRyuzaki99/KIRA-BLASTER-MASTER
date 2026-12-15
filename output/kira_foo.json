@@ -76,87 +76,11 @@
     ]
   },
   {
-    "title": "Doncaster Rovers Oxford United",
-    "category": "Doncaster Rovers",
-    "logo": "https://cdn.img4every1.org/team/doncaster-rovers/logo.webp",
-    "start_iso": "2026-12-15T19:45:00.000Z",
-    "end_iso": "2026-12-15T21:55:00.000Z",
-    "date": "Tuesday, 15 December 2026",
-    "time": "21:45",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/doncaster-rovers-vs-oxford-united",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/doncaster-rovers-vs-oxford-united/4676",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Manchester City Bradford City",
-    "category": "Manchester City",
-    "logo": "https://cdn.img4every1.org/team/manchester-city/logo.webp",
-    "start_iso": "2026-12-15T20:00:00.000Z",
-    "end_iso": "2026-12-15T22:10:00.000Z",
-    "date": "Tuesday, 15 December 2026",
-    "time": "22:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/manchester-city-vs-bradford-city",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4668",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4669",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4670",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/manchester-city-vs-bradford-city/4671",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
     "title": "Bologna Palermo",
     "category": "Bologna",
     "logo": "https://cdn.img4every1.org/team/bologna/logo.webp",
     "start_iso": "2026-12-15T20:00:00.000Z",
-    "end_iso": "2026-12-15T22:10:00.000Z",
+    "end_iso": "2026-12-15T23:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
     "status": "live",
@@ -195,54 +119,11 @@
     ]
   },
   {
-    "title": "FC Barcelona Real Zaragoza",
-    "category": "FC Barcelona",
-    "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
-    "start_iso": "2026-12-15T20:00:00.000Z",
-    "end_iso": "2026-12-15T22:10:00.000Z",
-    "date": "Tuesday, 15 December 2026",
-    "time": "22:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/barcelona-vs-real-zaragoza",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/barcelona-vs-real-zaragoza/4664",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/barcelona-vs-real-zaragoza/4665",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/barcelona-vs-real-zaragoza/4678",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Sevilla Cartagena",
     "category": "Sevilla",
     "logo": "https://cdn.img4every1.org/team/sevilla/logo.webp",
     "start_iso": "2026-12-15T20:00:00.000Z",
-    "end_iso": "2026-12-15T22:10:00.000Z",
+    "end_iso": "2026-12-15T23:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
     "status": "live",
@@ -265,7 +146,7 @@
     "category": "Villarreal",
     "logo": "https://cdn.img4every1.org/team/villarreal/logo.webp",
     "start_iso": "2026-12-15T20:00:00.000Z",
-    "end_iso": "2026-12-15T22:10:00.000Z",
+    "end_iso": "2026-12-15T23:10:00.000Z",
     "date": "Tuesday, 15 December 2026",
     "time": "22:00",
     "status": "live",
@@ -354,6 +235,99 @@
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/napoli-vs-fiorentina",
     "servers": []
+  },
+  {
+    "title": "Everton Fleetwood Town",
+    "category": "Everton",
+    "logo": "https://cdn.img4every1.org/team/everton/logo.webp",
+    "start_iso": "2026-12-17T20:00:00.000Z",
+    "end_iso": "2026-12-17T22:10:00.000Z",
+    "date": "Thursday, 17 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/everton-vs-fleetwood-town",
+    "servers": []
+  },
+  {
+    "title": "Real Madrid Real Ávila",
+    "category": "Real Madrid",
+    "logo": "https://cdn.img4every1.org/team/real-madrid/logo.webp",
+    "start_iso": "2026-12-17T20:00:00.000Z",
+    "end_iso": "2026-12-17T22:10:00.000Z",
+    "date": "Thursday, 17 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/real-madrid-vs-real-avila",
+    "servers": []
+  },
+  {
+    "title": "Hearts Paphos",
+    "category": "Hearts",
+    "logo": "https://cdn.img4every1.org/team/hearts/logo.webp",
+    "start_iso": "2026-12-17T20:00:00.000Z",
+    "end_iso": "2026-12-17T22:10:00.000Z",
+    "date": "Thursday, 17 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/hearts-vs-paphos",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/hearts-vs-paphos/4679",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Ajax Getafe",
+    "category": "Ajax",
+    "logo": "https://cdn.img4every1.org/team/ajax/logo.webp",
+    "start_iso": "2026-12-17T20:00:00.000Z",
+    "end_iso": "2026-12-17T22:10:00.000Z",
+    "date": "Thursday, 17 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/ajax-vs-getafe",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/ajax-vs-getafe/4680",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Brighton & Hove Albion Panathinaikos",
+    "category": "Brighton & Hove Albion",
+    "logo": "https://cdn.img4every1.org/team/brighton-hove-albion/logo.webp",
+    "start_iso": "2026-12-17T20:00:00.000Z",
+    "end_iso": "2026-12-17T22:10:00.000Z",
+    "date": "Thursday, 17 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/brighton-vs-panathinaikos",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/brighton-vs-panathinaikos/4681",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Los Angeles Chargers San Francisco 49ers",

@@ -85,7 +85,38 @@
     "time": "18:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/al-nassr-vs-al-fayha",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/al-nassr-vs-al-fayha/4682",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/al-nassr-vs-al-fayha/4683",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/al-nassr-vs-al-fayha/4684",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "PSG Mamelodi Sundowns",
@@ -97,7 +128,38 @@
     "time": "18:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/psg-vs-mamelodi-sundowns",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/psg-vs-mamelodi-sundowns/4685",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/psg-vs-mamelodi-sundowns/4686",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Français",
+        "url": "https://playeraio.top/alpha/psg-vs-mamelodi-sundowns/4687",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Français"
+        }
+      }
+    ]
   },
   {
     "title": "Crystal Palace Sunderland",
@@ -146,6 +208,39 @@
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/napoli-vs-fiorentina",
     "servers": []
+  },
+  {
+    "title": "Sporting CP Atlético CP",
+    "category": "Sporting CP",
+    "logo": "https://cdn.img4every1.org/team/sporting-cp/logo.webp",
+    "start_iso": "2026-12-16T20:45:00.000Z",
+    "end_iso": "2026-12-16T22:55:00.000Z",
+    "date": "Wednesday, 16 December 2026",
+    "time": "22:45",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/sporting-cp-vs-atletico-cp",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/sporting-cp-vs-atletico-cp/4688",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/sporting-cp-vs-atletico-cp/4689",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Everton Fleetwood Town",

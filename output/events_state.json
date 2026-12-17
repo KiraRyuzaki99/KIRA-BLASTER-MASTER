@@ -1,18 +1,9 @@
 {
-  "https://sportshaze.link/watch-1195-nfl-san-francisco-49ers-los-angeles-chargers-1/": {
-    "home": "Los Angeles Chargers",
-    "away": "San Francisco 49ers",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1161-uefa-conference-league-getafe-ajax-amsterdam-1/": {
     "home": "Ajax Amsterdam",
     "away": "Getafe",
-    "league": "UEFA Conference League",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -20,8 +11,8 @@
   "https://sportshaze.link/watch-1162-uefa-conference-league-lincoln-red-imps-as-monaco-1/": {
     "home": "AS Monaco",
     "away": "Lincoln Red Imps",
-    "league": "UEFA Conference League",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -29,8 +20,8 @@
   "https://sportshaze.link/watch-1163-uefa-conference-league-mj-llby-aif-atalanta-1/": {
     "home": "Atalanta",
     "away": "Mjällby AIF",
-    "league": "UEFA Conference League",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -38,8 +29,8 @@
   "https://sportshaze.link/watch-1164-uefa-conference-league-riga-fc-borac-banja-luka-1/": {
     "home": "Borac Banja Luka",
     "away": "Riga FC",
-    "league": "UEFA Conference League",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -48,7 +39,7 @@
     "home": "Braga",
     "away": "Egnatia",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -57,7 +48,7 @@
     "home": "CSKA Sofia",
     "away": "FC Thun",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -66,7 +57,7 @@
     "home": "FC Lugano",
     "away": "Sint-Truidense",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -75,7 +66,7 @@
     "home": "FC Midtjylland",
     "away": "Hajduk Split",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -84,7 +75,7 @@
     "home": "FC Nordsjælland",
     "away": "KuPS Kuopio",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -93,7 +84,7 @@
     "home": "FC Twente",
     "away": "Kairat Almaty",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -102,7 +93,7 @@
     "home": "Inter D'Escaldes",
     "away": "AGF",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -111,7 +102,7 @@
     "home": "Jablonec",
     "away": "Iberia 1999",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -120,7 +111,7 @@
     "home": "KAA Gent",
     "away": "SK Brann",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -129,7 +120,7 @@
     "home": "Kauno Zalgiris",
     "away": "SC Freiburg",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -138,7 +129,7 @@
     "home": "Pafos",
     "away": "Heart of Midlothian",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -147,21 +138,21 @@
     "home": "Panathinaikos",
     "away": "Brighton & Hove Albion",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [
       {
         "server": "link",
         "url": "https://topsporter.live/live1/panathinaikos-vs-brighton.php"
       }
     ],
-    "resolved_at": "2026-12-17T19:03:46.194337+00:00",
+    "resolved_at": "2026-12-17T21:03:27.724791+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1177-uefa-conference-league-trabzonspor-red-star-belgrade-1/": {
     "home": "Red Star Belgrade",
     "away": "Trabzonspor",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -170,7 +161,7 @@
     "home": "Universitatea Craiova",
     "away": "F.C. København",
     "league": "UEFA Conference League",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -297,6 +288,15 @@
     "away": "Grambling Tigers",
     "league": "NCAAB",
     "time": "02:00",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1195-nfl-san-francisco-49ers-los-angeles-chargers-1/": {
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "league": "NFL",
+    "time": "02:15",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

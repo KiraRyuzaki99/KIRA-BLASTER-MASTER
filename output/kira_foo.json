@@ -83,7 +83,7 @@
     "end_iso": "2026-12-17T22:10:00.000Z",
     "date": "Thursday, 17 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/everton-vs-fleetwood-town",
     "servers": [
       {
@@ -136,7 +136,7 @@
     "end_iso": "2026-12-17T22:10:00.000Z",
     "date": "Thursday, 17 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/hearts-vs-paphos",
     "servers": [
       {
@@ -159,7 +159,7 @@
     "end_iso": "2026-12-17T22:10:00.000Z",
     "date": "Thursday, 17 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/ajax-vs-getafe",
     "servers": [
       {
@@ -182,7 +182,7 @@
     "end_iso": "2026-12-17T22:10:00.000Z",
     "date": "Thursday, 17 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/brighton-vs-panathinaikos",
     "servers": [
       {
@@ -205,9 +205,86 @@
     "end_iso": "2026-12-17T22:10:00.000Z",
     "date": "Thursday, 17 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/real-madrid-vs-real-avila",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/real-madrid-vs-real-avila/4705",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/real-madrid-vs-real-avila/4706",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/real-madrid-vs-real-avila/4711",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Crewe Alexandra Salford City",
+    "category": "Crewe Alexandra",
+    "logo": "https://cdn.img4every1.org/team/crewe-alexandra/logo.webp",
+    "start_iso": "2026-12-17T20:00:00.000Z",
+    "end_iso": "2026-12-17T22:10:00.000Z",
+    "date": "Thursday, 17 December 2026",
+    "time": "22:00",
+    "status": "live",
+    "event_url": "https://www.footystreams.pk/events/crewe-alexandra-vs-salford-city",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/crewe-alexandra-vs-salford-city/4707",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Benfica Tondela",
+    "category": "Benfica",
+    "logo": "https://cdn.img4every1.org/team/benfica/logo.webp",
+    "start_iso": "2026-12-17T20:45:00.000Z",
+    "end_iso": "2026-12-17T22:55:00.000Z",
+    "date": "Thursday, 17 December 2026",
+    "time": "22:45",
+    "status": "live",
+    "event_url": "https://www.footystreams.pk/events/benfica-vs-tondela",
+    "servers": [
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/benfica-vs-tondela/4704",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Los Angeles Chargers San Francisco 49ers",
@@ -219,6 +296,252 @@
     "time": "03:15",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/los-angeles-chargers-vs-san-francisco-49ers",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/los-angeles-chargers-vs-san-francisco-49ers/4708",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/los-angeles-chargers-vs-san-francisco-49ers/4709",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/los-angeles-chargers-vs-san-francisco-49ers/4710",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Perth Glory Sydney FC",
+    "category": "Perth Glory",
+    "logo": "https://cdn.img4every1.org/team/perth-glory/logo.webp",
+    "start_iso": "2026-12-18T08:40:00.000Z",
+    "end_iso": "2026-12-18T10:50:00.000Z",
+    "date": "Friday, 18 December 2026",
+    "time": "10:40",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/perth-glory-vs-sydney-fc",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/perth-glory-vs-sydney-fc/4712",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Lazio Frosinone Calcio",
+    "category": "Lazio",
+    "logo": "https://cdn.img4every1.org/team/lazio/logo.webp",
+    "start_iso": "2026-12-18T17:30:00.000Z",
+    "end_iso": "2026-12-18T19:40:00.000Z",
+    "date": "Friday, 18 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/lazio-vs-frosinone",
+    "servers": []
+  },
+  {
+    "title": "Bayern München Werder Bremen",
+    "category": "Bayern München",
+    "logo": "https://cdn.img4every1.org/team/bayern-munchen/logo.webp",
+    "start_iso": "2026-12-18T19:30:00.000Z",
+    "end_iso": "2026-12-18T21:40:00.000Z",
+    "date": "Friday, 18 December 2026",
+    "time": "21:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/bayern-munchen-vs-werder-bremen",
+    "servers": []
+  },
+  {
+    "title": "Inter Milan Lecce",
+    "category": "Inter Milan",
+    "logo": "https://cdn.img4every1.org/team/inter-milan/logo.webp",
+    "start_iso": "2026-12-18T19:45:00.000Z",
+    "end_iso": "2026-12-18T21:55:00.000Z",
+    "date": "Friday, 18 December 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/inter-milan-vs-lecce",
+    "servers": []
+  },
+  {
+    "title": "West Bromwich Albion Sheffield United",
+    "category": "West Bromwich Albion",
+    "logo": "https://cdn.img4every1.org/team/west-bromwich-albion/logo.webp",
+    "start_iso": "2026-12-18T20:00:00.000Z",
+    "end_iso": "2026-12-18T22:10:00.000Z",
+    "date": "Friday, 18 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/west-brom-vs-sheffield-united",
+    "servers": []
+  },
+  {
+    "title": "Brentford Newcastle United",
+    "category": "Brentford",
+    "logo": "https://cdn.img4every1.org/team/brentford/logo.webp",
+    "start_iso": "2026-12-19T12:30:00.000Z",
+    "end_iso": "2026-12-19T14:40:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "14:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/brentford-vs-newcastle-united",
+    "servers": []
+  },
+  {
+    "title": "Sevilla Racing Santander",
+    "category": "Sevilla",
+    "logo": "https://cdn.img4every1.org/team/sevilla/logo.webp",
+    "start_iso": "2026-12-19T13:00:00.000Z",
+    "end_iso": "2026-12-19T15:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "15:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/sevilla-vs-racing-santander",
+    "servers": []
+  },
+  {
+    "title": "Parma Sassuolo",
+    "category": "Parma",
+    "logo": "https://cdn.img4every1.org/team/parma/logo.webp",
+    "start_iso": "2026-12-19T14:00:00.000Z",
+    "end_iso": "2026-12-19T16:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/parma-vs-sassuolo",
+    "servers": []
+  },
+  {
+    "title": "Manchester United Hull City",
+    "category": "Manchester United",
+    "logo": "https://cdn.img4every1.org/team/manchester-united/logo.webp",
+    "start_iso": "2026-12-19T15:00:00.000Z",
+    "end_iso": "2026-12-19T17:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/manchester-united-vs-hull-city",
+    "servers": []
+  },
+  {
+    "title": "AFC Bournemouth Coventry City",
+    "category": "AFC Bournemouth",
+    "logo": "https://cdn.img4every1.org/team/afc-bournemouth/logo.webp",
+    "start_iso": "2026-12-19T15:00:00.000Z",
+    "end_iso": "2026-12-19T17:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/bournemouth-vs-coventry-city",
+    "servers": []
+  },
+  {
+    "title": "Fulham Leeds United",
+    "category": "Fulham",
+    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
+    "start_iso": "2026-12-19T15:00:00.000Z",
+    "end_iso": "2026-12-19T17:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/fulham-vs-leeds-united",
+    "servers": []
+  },
+  {
+    "title": "Espanyol Valencia",
+    "category": "Espanyol",
+    "logo": "https://cdn.img4every1.org/team/espanyol/logo.webp",
+    "start_iso": "2026-12-19T15:15:00.000Z",
+    "end_iso": "2026-12-19T17:25:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "17:15",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/espanyol-vs-valencia",
+    "servers": []
+  },
+  {
+    "title": "AC Milan Como",
+    "category": "AC Milan",
+    "logo": "https://cdn.img4every1.org/team/ac-milan/logo.webp",
+    "start_iso": "2026-12-19T17:00:00.000Z",
+    "end_iso": "2026-12-19T19:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "19:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/ac-milan-vs-como",
+    "servers": []
+  },
+  {
+    "title": "Liverpool Tottenham Hotspur",
+    "category": "Liverpool",
+    "logo": "https://cdn.img4every1.org/team/liverpool/logo.webp",
+    "start_iso": "2026-12-19T17:30:00.000Z",
+    "end_iso": "2026-12-19T19:40:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/liverpool-vs-tottenham-hotspur",
+    "servers": []
+  },
+  {
+    "title": "Villarreal Osasuna",
+    "category": "Villarreal",
+    "logo": "https://cdn.img4every1.org/team/villarreal/logo.webp",
+    "start_iso": "2026-12-19T17:30:00.000Z",
+    "end_iso": "2026-12-19T19:40:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/villarreal-vs-osasuna",
+    "servers": []
+  },
+  {
+    "title": "AS Roma Juventus",
+    "category": "AS Roma",
+    "logo": "https://cdn.img4every1.org/team/as-roma/logo.webp",
+    "start_iso": "2026-12-19T19:45:00.000Z",
+    "end_iso": "2026-12-19T21:55:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "21:45",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/roma-vs-juventus",
+    "servers": []
+  },
+  {
+    "title": "FC Barcelona Real Sociedad",
+    "category": "FC Barcelona",
+    "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
+    "start_iso": "2026-12-19T20:00:00.000Z",
+    "end_iso": "2026-12-19T22:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/barcelona-vs-real-sociedad",
     "servers": []
   },
   {

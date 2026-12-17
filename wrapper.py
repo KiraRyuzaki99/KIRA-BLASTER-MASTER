@@ -31,6 +31,8 @@ TUOI_SCRIPTS = [
     "scripts/personali/kira_asi.py",
     "scripts/personali/kira_asi_sett.py",
     "scripts/personali/kira_asi_palin.py",
+    "scripts/personali/kira_roxie.py",
+    "scripts/personali/kira_shaze.py",
     "scripts/personali/genera_index.py",
 ]
 

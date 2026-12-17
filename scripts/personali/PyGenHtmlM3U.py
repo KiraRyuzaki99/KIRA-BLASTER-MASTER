@@ -23,6 +23,7 @@ CONFIG = {
     # Domini noti che funzionano
     "known_domains": [
         "streamxhd.sbs",
+        "stream85x.sbs",
         "streamxhd.click",
         "streamxhd.st",
         "streamx723.sbs",

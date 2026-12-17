@@ -14,6 +14,8 @@ FILE_DA_MOSTRARE = [
     "kira_spo.html",
     "kira_tora.html",
     "kira_ultra.html",
+    "kira_roxie.html",
+    "kira_shaze.html",
 ]
 
 OUTPUT_DIR = "output"

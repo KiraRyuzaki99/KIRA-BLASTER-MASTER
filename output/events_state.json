@@ -1,26 +1,8 @@
 {
-  "https://sportshaze.link/watch-1180-saudi-pro-league-abha-al-hilal-1/": {
-    "home": "Al Hilal",
-    "away": "Abha",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1195-nfl-san-francisco-49ers-los-angeles-chargers-1/": {
     "home": "Los Angeles Chargers",
     "away": "San Francisco 49ers",
     "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1179-saudi-pro-league-al-ittihad-al-riyadh-1/": {
-    "home": "Al Riyadh",
-    "away": "Al Ittihad",
-    "league": "Saudi Pro League",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -172,7 +154,7 @@
         "url": "https://topsporter.live/live1/panathinaikos-vs-brighton.php"
       }
     ],
-    "resolved_at": "2026-12-17T17:03:03.609211+00:00",
+    "resolved_at": "2026-12-17T18:51:36.976402+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1177-uefa-conference-league-trabzonspor-red-star-belgrade-1/": {
@@ -315,6 +297,24 @@
     "away": "Grambling Tigers",
     "league": "NCAAB",
     "time": "02:00",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1179-saudi-pro-league-al-ittihad-al-riyadh-1/": {
+    "home": "Al Riyadh",
+    "away": "Al Ittihad",
+    "league": "Saudi Pro League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1180-saudi-pro-league-abha-al-hilal-1/": {
+    "home": "Al Hilal",
+    "away": "Abha",
+    "league": "Saudi Pro League",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

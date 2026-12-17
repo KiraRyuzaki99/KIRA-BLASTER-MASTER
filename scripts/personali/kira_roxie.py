@@ -71,7 +71,7 @@ def scrape_category(category_name, path):
 
 # ================= GENERAZIONE HTML =================
 
-def generate_html(events, output_file="kira_ultra_scraped.html"):
+def generate_html(events, output_file="kira_roxie.html"):
     """Genera un HTML con una sezione distinta per ogni categoria."""
     print(f"[*] Generazione HTML: {output_file}")
 

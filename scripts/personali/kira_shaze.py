@@ -41,8 +41,8 @@ CATEGORIES = [
     "MMA", "BOXING", "F1", "BASEBALL", "WNBA",
 ]
 
-OUTPUT_HTML = "kira_ultra.html"
-OUTPUT_M3U = "playlist.m3u"
+OUTPUT_HTML = "kira_shaze.html"
+OUTPUT_M3U = "kira_shaze.m3u"
 OUTPUT_JSON = "events.json"
 STATE_FILE = "events_state.json"
 

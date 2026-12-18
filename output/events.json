@@ -1,48 +1,8 @@
 {
-  "generated_at": "2026-12-18T21:39:10.056832+00:00",
+  "generated_at": "2026-12-18T23:03:28.989598+00:00",
   "count": 37,
-  "with_servers": 28,
+  "with_servers": 26,
   "events": [
-    {
-      "home": "Lecce",
-      "away": "Internazionale",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1197-serie-a-internazionale-lecce-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch3.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1199-efl-championship-sheffield-united-west-bromwich-albion-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch5.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
     {
       "home": "Alabama Crimson Tide",
       "away": "Cincinnati Bearcats",
@@ -64,34 +24,64 @@
       "ready_hint": true
     },
     {
-      "home": "Newcastle Falcons",
-      "away": "Bath Rugby",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25906.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
+      "home": "Vanderbilt Commodores",
+      "away": "Southern Indiana Screaming Eagles",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
       "time": "",
       "next_day": false,
       "status": "LIVE",
       "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1230-rugby-newcastle-falcons-bath-rugby-1/",
+      "page_url": "https://sportshaze.link/watch-1226-ncaab-southern-indiana-screaming-eagles-vanderbilt-commodores-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch29.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
-      "home": "Frosinone",
-      "away": "Lazio",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+      "home": "Indiana Hoosiers",
+      "away": "Missouri Tigers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
       "time": "",
       "next_day": false,
-      "status": "DONE",
-      "league": "Serie A",
-      "page_url": "https://sportshaze.link/watch-1196-serie-a-lazio-frosinone-1/",
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1227-ncaab-missouri-tigers-indiana-hoosiers-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch30.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
+    },
+    {
+      "home": "Florida Gators",
+      "away": "Grand Canyon Lopes",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1228-ncaab-grand-canyon-lopes-florida-gators-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch31.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
     },
     {
       "home": "BYU Cougars",
@@ -129,34 +119,24 @@
       "ready_hint": false
     },
     {
-      "home": "Ulster",
-      "away": "Ospreys",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25926.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25968.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Rugby",
-      "page_url": "https://sportshaze.link/watch-1231-rugby-ulster-ospreys-1/",
+      "home": "LSU Tigers",
+      "away": "High Point Panthers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
+      "time": "02:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "NCAAB",
+      "page_url": "https://sportshaze.link/watch-1229-ncaab-high-point-panthers-lsu-tigers-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch32.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Munster",
-      "away": "Scarlets",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25966.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Rugby",
-      "page_url": "https://sportshaze.link/watch-1232-rugby-munster-scarlets-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Vancouver Whitecaps",
@@ -574,84 +554,34 @@
       "ready_hint": false
     },
     {
-      "home": "Vanderbilt Commodores",
-      "away": "Southern Indiana Screaming Eagles",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
-      "time": "23:00",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1226-ncaab-southern-indiana-screaming-eagles-vanderbilt-commodores-1/",
+      "status": "DONE",
+      "league": "Serie A",
+      "page_url": "https://sportshaze.link/watch-1196-serie-a-lazio-frosinone-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch29.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
-      "home": "Indiana Hoosiers",
-      "away": "Missouri Tigers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-      "time": "23:30",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1227-ncaab-missouri-tigers-indiana-hoosiers-1/",
+      "status": "DONE",
+      "league": "Serie A",
+      "page_url": "https://sportshaze.link/watch-1197-serie-a-internazionale-lecce-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch30.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Florida Gators",
-      "away": "Grand Canyon Lopes",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png",
-      "time": "00:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1228-ncaab-grand-canyon-lopes-florida-gators-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch31.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "LSU Tigers",
-      "away": "High Point Panthers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
-      "time": "02:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1229-ncaab-high-point-panthers-lsu-tigers-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch32.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
       "home": "Bayern Munich",
@@ -663,6 +593,21 @@
       "status": "DONE",
       "league": "Bundesliga",
       "page_url": "https://sportshaze.link/watch-1198-bundesliga-werder-bremen-bayern-munich-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "West Bromwich Albion",
+      "away": "Sheffield United",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1199-efl-championship-sheffield-united-west-bromwich-albion-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
@@ -693,6 +638,51 @@
       "status": "DONE",
       "league": "Saudi Pro League",
       "page_url": "https://sportshaze.link/watch-1202-saudi-pro-league-al-faisaly-al-taawoun-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Newcastle Falcons",
+      "away": "Bath Rugby",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25906.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25898.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Rugby",
+      "page_url": "https://sportshaze.link/watch-1230-rugby-newcastle-falcons-bath-rugby-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Ulster",
+      "away": "Ospreys",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25926.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25968.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Rugby",
+      "page_url": "https://sportshaze.link/watch-1231-rugby-ulster-ospreys-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Munster",
+      "away": "Scarlets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25925.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25966.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Rugby",
+      "page_url": "https://sportshaze.link/watch-1232-rugby-munster-scarlets-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

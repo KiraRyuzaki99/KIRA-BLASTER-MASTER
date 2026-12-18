@@ -1,8 +1,44 @@
 {
+  "https://sportshaze.link/watch-1183-basketball-atlanta-hawks-denver-nuggets-1/": {
+    "home": "Denver Nuggets",
+    "away": "Atlanta Hawks",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1189-hockey-toronto-maple-leafs-new-jersey-devils-1/": {
+    "home": "New Jersey Devils",
+    "away": "Toronto Maple Leafs",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1190-hockey-dallas-stars-edmonton-oilers-1/": {
+    "home": "Edmonton Oilers",
+    "away": "Dallas Stars",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1191-hockey-carolina-hurricanes-utah-mammoth-1/": {
+    "home": "Utah Mammoth",
+    "away": "Carolina Hurricanes",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1181-basketball-portland-trail-blazers-indiana-pacers-1/": {
     "home": "Indiana Pacers",
     "away": "Portland Trail Blazers",
-    "league": "Unknown",
+    "league": "Basketball",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -11,7 +47,7 @@
   "https://sportshaze.link/watch-1182-basketball-dallas-mavericks-philadelphia-76ers-1/": {
     "home": "Philadelphia 76ers",
     "away": "Dallas Mavericks",
-    "league": "Unknown",
+    "league": "Basketball",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -20,7 +56,7 @@
   "https://sportshaze.link/watch-1184-hockey-st-louis-blues-boston-bruins-1/": {
     "home": "Boston Bruins",
     "away": "St. Louis Blues",
-    "league": "Unknown",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -29,17 +65,8 @@
   "https://sportshaze.link/watch-1185-hockey-calgary-flames-tampa-bay-lightning-1/": {
     "home": "Tampa Bay Lightning",
     "away": "Calgary Flames",
-    "league": "Unknown",
+    "league": "Hockey",
     "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1183-basketball-atlanta-hawks-denver-nuggets-1/": {
-    "home": "Denver Nuggets",
-    "away": "Atlanta Hawks",
-    "league": "Basketball",
-    "time": "03:00",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -71,29 +98,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1189-hockey-toronto-maple-leafs-new-jersey-devils-1/": {
-    "home": "New Jersey Devils",
-    "away": "Toronto Maple Leafs",
-    "league": "Hockey",
+  "https://sportshaze.link/watch-1194-ncaab-grambling-tigers-duke-blue-devils-1/": {
+    "home": "Duke Blue Devils",
+    "away": "Grambling Tigers",
+    "league": "NCAAB",
     "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1190-hockey-dallas-stars-edmonton-oilers-1/": {
-    "home": "Edmonton Oilers",
-    "away": "Dallas Stars",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1191-hockey-carolina-hurricanes-utah-mammoth-1/": {
-    "home": "Utah Mammoth",
-    "away": "Carolina Hurricanes",
-    "league": "Hockey",
-    "time": "03:00",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -116,20 +125,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1194-ncaab-grambling-tigers-duke-blue-devils-1/": {
-    "home": "Duke Blue Devils",
-    "away": "Grambling Tigers",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1195-nfl-san-francisco-49ers-los-angeles-chargers-1/": {
     "home": "Los Angeles Chargers",
     "away": "San Francisco 49ers",
     "league": "NFL",
-    "time": "02:15",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

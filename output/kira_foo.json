@@ -76,39 +76,6 @@
     ]
   },
   {
-    "title": "Lazio Frosinone Calcio",
-    "category": "Lazio",
-    "logo": "https://cdn.img4every1.org/team/lazio/logo.webp",
-    "start_iso": "2026-12-18T17:30:00.000Z",
-    "end_iso": "2026-12-18T19:40:00.000Z",
-    "date": "Friday, 18 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/lazio-vs-frosinone",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/lazio-vs-frosinone/4713",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/lazio-vs-frosinone/4714",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
     "title": "Bayern München Werder Bremen",
     "category": "Bayern München",
     "logo": "https://cdn.img4every1.org/team/bayern-munchen/logo.webp",
@@ -116,7 +83,7 @@
     "end_iso": "2026-12-18T21:40:00.000Z",
     "date": "Friday, 18 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/bayern-munchen-vs-werder-bremen",
     "servers": [
       {
@@ -149,35 +116,12 @@
     "end_iso": "2026-12-18T22:00:00.000Z",
     "date": "Friday, 18 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/ospreys-vs-ulster",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/ospreys-vs-ulster/4722",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Munster Scarlets",
-    "category": "Munster",
-    "logo": "https://cdn.img4every1.org/team/munster/logo.webp",
-    "start_iso": "2026-12-18T19:45:00.000Z",
-    "end_iso": "2026-12-18T22:00:00.000Z",
-    "date": "Friday, 18 December 2026",
-    "time": "21:45",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/munster-vs-scarlets",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/munster-vs-scarlets/4723",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -195,12 +139,35 @@
     "end_iso": "2026-12-18T22:00:00.000Z",
     "date": "Friday, 18 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/newcastle-vs-bath-rugby",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/newcastle-vs-bath-rugby/4724",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Munster Scarlets",
+    "category": "Munster",
+    "logo": "https://cdn.img4every1.org/team/munster/logo.webp",
+    "start_iso": "2026-12-18T19:45:00.000Z",
+    "end_iso": "2026-12-18T22:00:00.000Z",
+    "date": "Friday, 18 December 2026",
+    "time": "21:45",
+    "status": "live",
+    "event_url": "https://www.footystreams.pk/events/munster-vs-scarlets",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/munster-vs-scarlets/4723",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -218,7 +185,7 @@
     "end_iso": "2026-12-18T21:55:00.000Z",
     "date": "Friday, 18 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/inter-milan-vs-lecce",
     "servers": [
       {
@@ -261,7 +228,7 @@
     "end_iso": "2026-12-18T22:10:00.000Z",
     "date": "Friday, 18 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/west-brom-vs-sheffield-united",
     "servers": [
       {
@@ -334,18 +301,6 @@
     ]
   },
   {
-    "title": "Parma Sassuolo",
-    "category": "Parma",
-    "logo": "https://cdn.img4every1.org/team/parma/logo.webp",
-    "start_iso": "2026-12-19T14:00:00.000Z",
-    "end_iso": "2026-12-19T16:10:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/parma-vs-sassuolo",
-    "servers": []
-  },
-  {
     "title": "Stormers Lions",
     "category": "Stormers",
     "logo": "https://cdn.img4every1.org/team/stormers/logo.webp",
@@ -369,27 +324,16 @@
     ]
   },
   {
-    "title": "Gloucester Rugby Saracens",
-    "category": "Gloucester Rugby",
-    "logo": "https://cdn.img4every1.org/team/gloucester-rugby/logo.webp",
-    "start_iso": "2026-12-19T15:00:00.000Z",
-    "end_iso": "2026-12-19T17:15:00.000Z",
+    "title": "Parma Sassuolo",
+    "category": "Parma",
+    "logo": "https://cdn.img4every1.org/team/parma/logo.webp",
+    "start_iso": "2026-12-19T14:00:00.000Z",
+    "end_iso": "2026-12-19T16:10:00.000Z",
     "date": "Saturday, 19 December 2026",
-    "time": "17:00",
+    "time": "16:00",
     "status": "next",
-    "event_url": "https://www.footystreams.pk/events/gloucester-vs-saracens",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/gloucester-vs-saracens/4730",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
+    "event_url": "https://www.footystreams.pk/events/parma-vs-sassuolo",
+    "servers": []
   },
   {
     "title": "Manchester United Hull City",
@@ -441,6 +385,29 @@
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/dragons-vs-cardiff-rugby/4726",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Gloucester Rugby Saracens",
+    "category": "Gloucester Rugby",
+    "logo": "https://cdn.img4every1.org/team/gloucester-rugby/logo.webp",
+    "start_iso": "2026-12-19T15:00:00.000Z",
+    "end_iso": "2026-12-19T17:15:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "17:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/gloucester-vs-saracens",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/gloucester-vs-saracens/4730",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",

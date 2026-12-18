@@ -1,18 +1,27 @@
 {
-  "https://sportshaze.link/watch-1202-saudi-pro-league-al-faisaly-al-taawoun-1/": {
-    "home": "Al Taawoun",
-    "away": "Al Faisaly",
+  "https://sportshaze.link/watch-1215-ncaab-uconn-huskies-florida-atlantic-owls-1/": {
+    "home": "Florida Atlantic Owls",
+    "away": "UConn Huskies",
     "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1201-saudi-pro-league-al-diriyah-al-khaleej-1/": {
-    "home": "Al Khaleej",
-    "away": "Al Diriyah",
-    "league": "Saudi Pro League",
-    "time": "",
+  "https://sportshaze.link/watch-1216-ncaab-cincinnati-bearcats-alabama-crimson-tide-1/": {
+    "home": "Alabama Crimson Tide",
+    "away": "Cincinnati Bearcats",
+    "league": "CFB",
+    "time": "20:30",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1217-ncaab-indiana-hoosiers-byu-cougars-1/": {
+    "home": "BYU Cougars",
+    "away": "Indiana Hoosiers",
+    "league": "CFB",
+    "time": "02:00",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -22,9 +31,14 @@
     "away": "Lazio",
     "league": "Serie A",
     "time": "18:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://topsporter.live/live/frosinone-vs-lazio.php"
+      }
+    ],
+    "resolved_at": "2026-12-18T17:03:30.550398+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1197-serie-a-internazionale-lecce-1/": {
     "home": "Lecce",
@@ -170,33 +184,6 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1215-ncaab-uconn-huskies-florida-atlantic-owls-1/": {
-    "home": "Florida Atlantic Owls",
-    "away": "UConn Huskies",
-    "league": "CFB",
-    "time": "17:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1216-ncaab-cincinnati-bearcats-alabama-crimson-tide-1/": {
-    "home": "Alabama Crimson Tide",
-    "away": "Cincinnati Bearcats",
-    "league": "CFB",
-    "time": "20:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1217-ncaab-indiana-hoosiers-byu-cougars-1/": {
-    "home": "BYU Cougars",
-    "away": "Indiana Hoosiers",
-    "league": "CFB",
-    "time": "02:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1218-hockey-chicago-blackhawks-ottawa-senators-1/": {
     "home": "Ottawa Senators",
     "away": "Chicago Blackhawks",
@@ -328,6 +315,24 @@
     "away": "Scarlets",
     "league": "Rugby",
     "time": "20:45",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1201-saudi-pro-league-al-diriyah-al-khaleej-1/": {
+    "home": "Al Khaleej",
+    "away": "Al Diriyah",
+    "league": "Saudi Pro League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1202-saudi-pro-league-al-faisaly-al-taawoun-1/": {
+    "home": "Al Taawoun",
+    "away": "Al Faisaly",
+    "league": "Saudi Pro League",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

@@ -85,7 +85,28 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/lazio-vs-frosinone",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/lazio-vs-frosinone/4713",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/lazio-vs-frosinone/4714",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Bayern München Werder Bremen",
@@ -97,7 +118,28 @@
     "time": "21:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/bayern-munchen-vs-werder-bremen",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/bayern-munchen-vs-werder-bremen/4715",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Deutsch",
+        "url": "https://playeraio.top/alpha/bayern-munchen-vs-werder-bremen/4716",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Deutsch"
+        }
+      }
+    ]
   },
   {
     "title": "Inter Milan Lecce",
@@ -109,7 +151,38 @@
     "time": "21:45",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/inter-milan-vs-lecce",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-lecce/4717",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-lecce/4718",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "SD",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/inter-milan-vs-lecce/4719",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "West Bromwich Albion Sheffield United",
@@ -121,7 +194,28 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/west-brom-vs-sheffield-united",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/west-brom-vs-sheffield-united/4720",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/west-brom-vs-sheffield-united/4721",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Brentford Newcastle United",

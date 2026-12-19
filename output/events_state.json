@@ -1,117 +1,64 @@
 {
-  "https://sportshaze.link/watch-1422-premier-league-tottenham-hotspur-liverpool-1/": {
-    "home": "Liverpool",
-    "away": "Tottenham Hotspur",
+  "https://sportshaze.link/watch-1399-serie-a-juventus-as-roma-1/": {
+    "home": "AS Roma",
+    "away": "Juventus",
     "league": "Unknown",
     "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1431-bundesliga-borussia-dortmund-rb-leipzig-1/": {
-    "home": "RB Leipzig",
-    "away": "Borussia Dortmund",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1473-la-liga-villarreal-osasuna-1/": {
-    "home": "Osasuna",
-    "away": "Villarreal",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1479-ncaab-iowa-hawkeyes-tennessee-volunteers-1/": {
-    "home": "Tennessee Volunteers",
-    "away": "Iowa Hawkeyes",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1418-premier-league-newcastle-united-brentford-1/": {
-    "home": "Brentford",
-    "away": "Newcastle United",
-    "league": "Premier League",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1419-premier-league-coventry-city-afc-bournemouth-1/": {
-    "home": "AFC Bournemouth",
-    "away": "Coventry City",
-    "league": "Premier League",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1420-premier-league-fulham-leeds-united-1/": {
-    "home": "Leeds United",
-    "away": "Fulham",
-    "league": "Premier League",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1421-premier-league-hull-city-manchester-city-1/": {
-    "home": "Manchester City",
-    "away": "Hull City",
-    "league": "Premier League",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1427-bundesliga-eintracht-frankfurt-bayer-leverkusen-1/": {
-    "home": "Bayer Leverkusen",
-    "away": "Eintracht Frankfurt",
-    "league": "Bundesliga",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1428-bundesliga-sc-paderborn-07-fc-augsburg-1/": {
-    "home": "FC Augsburg",
-    "away": "SC Paderborn 07",
-    "league": "Bundesliga",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1429-bundesliga-fc-cologne-mainz-1/": {
-    "home": "Mainz",
-    "away": "FC Cologne",
-    "league": "Bundesliga",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1430-bundesliga-hamburg-sv-sv-elversberg-1/": {
-    "home": "SV Elversberg",
-    "away": "Hamburg SV",
-    "league": "Bundesliga",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713296+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1474-la-liga-real-sociedad-barcelona-1/": {
     "home": "Barcelona",
     "away": "Real Sociedad",
-    "league": "La Liga",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch2.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713326+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1480-ncaab-boise-state-broncos-texas-longhorns-1/": {
+    "home": "Texas Longhorns",
+    "away": "Boise State Broncos",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1486-hockey-utah-mammoth-edmonton-oilers-1/": {
+    "home": "Edmonton Oilers",
+    "away": "Utah Mammoth",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1397-serie-a-parma-sassuolo-1/": {
+    "home": "Sassuolo",
+    "away": "Parma",
+    "league": "Serie A",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1398-serie-a-como-ac-milan-1/": {
+    "home": "AC Milan",
+    "away": "Como",
+    "league": "Serie A",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -134,11 +81,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1480-ncaab-boise-state-broncos-texas-longhorns-1/": {
-    "home": "Texas Longhorns",
-    "away": "Boise State Broncos",
-    "league": "CFB",
-    "time": "21:30",
+  "https://sportshaze.link/watch-1473-la-liga-villarreal-osasuna-1/": {
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "league": "La Liga",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -147,7 +94,7 @@
     "home": "South Dakota State Jackrabbits",
     "away": "South Dakota Coyotes",
     "league": "CFB",
-    "time": "22:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -170,29 +117,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1484-hockey-boston-bruins-new-jersey-devils-1/": {
-    "home": "New Jersey Devils",
-    "away": "Boston Bruins",
-    "league": "Hockey",
+  "https://sportshaze.link/watch-1479-ncaab-iowa-hawkeyes-tennessee-volunteers-1/": {
+    "home": "Tennessee Volunteers",
+    "away": "Iowa Hawkeyes",
+    "league": "CFB",
     "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1485-hockey-calgary-flames-florida-panthers-1/": {
-    "home": "Florida Panthers",
-    "away": "Calgary Flames",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1486-hockey-utah-mammoth-edmonton-oilers-1/": {
-    "home": "Edmonton Oilers",
-    "away": "Utah Mammoth",
-    "league": "Hockey",
-    "time": "21:30",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -251,10 +180,19 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1493-ncaab-kansas-jayhawks-ohio-state-buckeyes-1/": {
-    "home": "Ohio State Buckeyes",
-    "away": "Kansas Jayhawks",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1484-hockey-boston-bruins-new-jersey-devils-1/": {
+    "home": "New Jersey Devils",
+    "away": "Boston Bruins",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1485-hockey-calgary-flames-florida-panthers-1/": {
+    "home": "Florida Panthers",
+    "away": "Calgary Flames",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -264,7 +202,7 @@
     "home": "Wake Forest Demon Deacons",
     "away": "West Virginia Mountaineers",
     "league": "NCAAB",
-    "time": "21:45",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -341,10 +279,10 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1507-rugby-northampton-saints-exeter-chiefs-1/": {
-    "home": "Northampton Saints",
-    "away": "Exeter Chiefs",
-    "league": "Rugby",
+  "https://sportshaze.link/watch-1493-ncaab-kansas-jayhawks-ohio-state-buckeyes-1/": {
+    "home": "Ohio State Buckeyes",
+    "away": "Kansas Jayhawks",
+    "league": "NCAAB",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -359,20 +297,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1517-rugby-leinster-glasgow-warriors-1/": {
-    "home": "Leinster",
-    "away": "Glasgow Warriors",
-    "league": "Rugby",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1518-rugby-connacht-edinburgh-1/": {
     "home": "Connacht",
     "away": "Edinburgh",
     "league": "Rugby",
-    "time": "20:45",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -381,7 +310,7 @@
     "home": "Stade Francais Paris",
     "away": "Stade Toulousain",
     "league": "Rugby",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -398,6 +327,15 @@
   "https://sportshaze.link/watch-1506-rugby-leicester-tigers-sale-sharks-1/": {
     "home": "Leicester Tigers",
     "away": "Sale Sharks",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1507-rugby-northampton-saints-exeter-chiefs-1/": {
+    "home": "Northampton Saints",
+    "away": "Exeter Chiefs",
     "league": "Rugby",
     "time": "",
     "servers": [],
@@ -476,95 +414,112 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1517-rugby-leinster-glasgow-warriors-1/": {
+    "home": "Leinster",
+    "away": "Glasgow Warriors",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1520-boxing-anthony-cacace-nick-ball-1/": {
     "home": "Nick Ball",
     "away": "Anthony Cacace",
     "league": "Boxing",
     "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1399-serie-a-juventus-as-roma-1/": {
-    "home": "AS Roma",
-    "away": "Juventus",
-    "league": "Serie A",
-    "time": "20:45",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1397-serie-a-parma-sassuolo-1/": {
-    "home": "Sassuolo",
-    "away": "Parma",
-    "league": "Serie A",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1398-serie-a-como-ac-milan-1/": {
-    "home": "AC Milan",
-    "away": "Como",
-    "league": "Serie A",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch5.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713368+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1475-basketball-portland-trail-blazers-charlotte-hornets-1/": {
     "home": "Charlotte Hornets",
     "away": "Portland Trail Blazers",
     "league": "Basketball",
     "time": "00:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch6.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713370+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1476-basketball-orlando-magic-atlanta-hawks-1/": {
     "home": "Atlanta Hawks",
     "away": "Orlando Magic",
     "league": "Basketball",
     "time": "01:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch7.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713373+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1477-basketball-chicago-bulls-dallas-mavericks-1/": {
     "home": "Dallas Mavericks",
     "away": "Chicago Bulls",
     "league": "Basketball",
     "time": "02:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch8.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713375+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1478-basketball-los-angeles-lakers-denver-nuggets-1/": {
     "home": "Denver Nuggets",
     "away": "Los Angeles Lakers",
     "league": "Basketball",
     "time": "03:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch8.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713377+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1503-nfl-seattle-seahawks-philadelphia-eagles-1/": {
     "home": "Philadelphia Eagles",
     "away": "Seattle Seahawks",
     "league": "NFL",
     "time": "23:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch9.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713379+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1504-nfl-chicago-bears-buffalo-bills-1/": {
     "home": "Buffalo Bills",
     "away": "Chicago Bears",
     "league": "NFL",
     "time": "02:20",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch10.html"
+      }
+    ],
+    "resolved_at": "2026-12-19T21:04:21.713381+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1400-efl-championship-west-ham-united-birmingham-city-1/": {
     "home": "Birmingham City",
@@ -660,6 +615,96 @@
     "home": "Wrexham",
     "away": "Queens Park Rangers",
     "league": "EFL Championship",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1418-premier-league-newcastle-united-brentford-1/": {
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "league": "Premier League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1419-premier-league-coventry-city-afc-bournemouth-1/": {
+    "home": "AFC Bournemouth",
+    "away": "Coventry City",
+    "league": "Premier League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1420-premier-league-fulham-leeds-united-1/": {
+    "home": "Leeds United",
+    "away": "Fulham",
+    "league": "Premier League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1421-premier-league-hull-city-manchester-city-1/": {
+    "home": "Manchester City",
+    "away": "Hull City",
+    "league": "Premier League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1422-premier-league-tottenham-hotspur-liverpool-1/": {
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "league": "Premier League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1427-bundesliga-eintracht-frankfurt-bayer-leverkusen-1/": {
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "league": "Bundesliga",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1428-bundesliga-sc-paderborn-07-fc-augsburg-1/": {
+    "home": "FC Augsburg",
+    "away": "SC Paderborn 07",
+    "league": "Bundesliga",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1429-bundesliga-fc-cologne-mainz-1/": {
+    "home": "Mainz",
+    "away": "FC Cologne",
+    "league": "Bundesliga",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1430-bundesliga-hamburg-sv-sv-elversberg-1/": {
+    "home": "SV Elversberg",
+    "away": "Hamburg SV",
+    "league": "Bundesliga",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1431-bundesliga-borussia-dortmund-rb-leipzig-1/": {
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "league": "Bundesliga",
     "time": "",
     "servers": [],
     "resolved_at": null,

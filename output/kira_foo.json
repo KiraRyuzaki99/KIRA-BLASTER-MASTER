@@ -159,7 +159,7 @@
     "end_iso": "2026-12-19T15:45:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "15:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/zebre-vs-benetton-treviso",
     "servers": [
       {
@@ -487,7 +487,28 @@
     "time": "19:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/ac-milan-vs-como",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/ac-milan-vs-como/4753",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "SD",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Portuguese",
+        "url": "https://playeraio.top/alpha/ac-milan-vs-como/4754",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Portuguese"
+        }
+      }
+    ]
   },
   {
     "title": "Exeter Chiefs Northampton Saints",
@@ -578,7 +599,38 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/liverpool-vs-tottenham-hotspur",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/liverpool-vs-tottenham-hotspur/4757",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/liverpool-vs-tottenham-hotspur/4758",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/liverpool-vs-tottenham-hotspur/4759",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Villarreal Osasuna",
@@ -590,7 +642,28 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/villarreal-vs-osasuna",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/villarreal-vs-osasuna/4755",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/villarreal-vs-osasuna/4756",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
   },
   {
     "title": "AS Roma Juventus",

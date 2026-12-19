@@ -53,7 +53,7 @@ def now_rome():
 # ============================================================
 
 API_URL = "https://sportsguru.st/api/schedule"
-OUTPUT_HTML = "kira_sportsguru.html"
+OUTPUT_HTML = "kira_guru.html"
 OUTPUT_M3U = "SportsGuru_playlist.m3u"
 
 HEADERS = {

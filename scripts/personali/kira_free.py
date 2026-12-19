@@ -11,8 +11,8 @@ API  = f"{BASE}/api/proxy.php"
 UA = ("Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36")
 
-OUT_HTML = Path("kira_ultra.html")
-OUT_M3U  = Path("playlist.m3u")
+OUT_HTML = Path("kira_free.html")
+OUT_M3U  = Path("kira_free.m3u")
 RAW_JSON = Path("freematchs_raw.json")
 
 # ─────────────────────────────────────────────────────────────────────────────

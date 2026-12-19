@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-19T22:49:28.590903+00:00",
+  "generated_at": "2026-12-19T23:04:17.446760+00:00",
   "count": 74,
   "with_servers": 7,
   "events": [
+    {
+      "home": "Charlotte Hornets",
+      "away": "Portland Trail Blazers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1475-basketball-portland-trail-blazers-charlotte-hornets-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch6.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
     {
       "home": "Texas Longhorns",
       "away": "Boise State Broncos",
@@ -49,19 +69,64 @@
       "ready_hint": false
     },
     {
-      "home": "Wake Forest Demon Deacons",
-      "away": "West Virginia Mountaineers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1494-ncaab-west-virginia-mountaineers-wake-forest-demon-deacons-1/",
+      "home": "Atlanta Hawks",
+      "away": "Orlando Magic",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "time": "01:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1476-basketball-orlando-magic-atlanta-hawks-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch7.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
+    },
+    {
+      "home": "Dallas Mavericks",
+      "away": "Chicago Bulls",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "time": "02:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1477-basketball-chicago-bulls-dallas-mavericks-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch8.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Denver Nuggets",
+      "away": "Los Angeles Lakers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "time": "03:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1478-basketball-los-angeles-lakers-denver-nuggets-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch8.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
     },
     {
       "home": "Miami Hurricanes",
@@ -364,6 +429,21 @@
       "ready_hint": false
     },
     {
+      "home": "Wake Forest Demon Deacons",
+      "away": "West Virginia Mountaineers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "NCAAB",
+      "page_url": "https://sportshaze.link/watch-1494-ncaab-west-virginia-mountaineers-wake-forest-demon-deacons-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Philadelphia Eagles",
       "away": "Seattle Seahawks",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
@@ -418,86 +498,6 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch5.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Charlotte Hornets",
-      "away": "Portland Trail Blazers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "time": "00:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1475-basketball-portland-trail-blazers-charlotte-hornets-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch6.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Atlanta Hawks",
-      "away": "Orlando Magic",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "time": "01:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1476-basketball-orlando-magic-atlanta-hawks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch7.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Dallas Mavericks",
-      "away": "Chicago Bulls",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "time": "02:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1477-basketball-chicago-bulls-dallas-mavericks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch8.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Denver Nuggets",
-      "away": "Los Angeles Lakers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "time": "03:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1478-basketball-los-angeles-lakers-denver-nuggets-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch8.html"
         }
       ],
       "resolved_at": null,

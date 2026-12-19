@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:03:56.556034+00:00",
+  "generated_at": "2026-12-19T13:03:51.805718+00:00",
   "count": 74,
   "with_servers": 28,
   "events": [
@@ -10,7 +10,7 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1233-premier-league-newcastle-united-brentford-1/",
       "source_category": "ALL",
@@ -28,14 +28,74 @@
       "ready_hint": true
     },
     {
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1238-la-liga-racing-santander-sevilla-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Birmingham City",
+      "away": "West Ham United",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1250-efl-championship-west-ham-united-birmingham-city-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch18.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Bristol City",
+      "away": "Cardiff City",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1251-efl-championship-cardiff-city-bristol-city-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch19.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
       "home": "AFC Bournemouth",
       "away": "Coventry City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "time": "",
+      "time": "16:00",
       "next_day": false,
       "status": "NEXT",
-      "league": "Unknown",
+      "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1234-premier-league-coventry-city-afc-bournemouth-1/",
       "source_category": "ALL",
       "servers": [
@@ -52,10 +112,10 @@
       "away": "Fulham",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "time": "",
+      "time": "16:00",
       "next_day": false,
       "status": "NEXT",
-      "league": "Unknown",
+      "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1235-premier-league-fulham-leeds-united-1/",
       "source_category": "ALL",
       "servers": [
@@ -72,10 +132,10 @@
       "away": "Hull City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "time": "",
+      "time": "16:00",
       "next_day": false,
       "status": "NEXT",
-      "league": "Unknown",
+      "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1236-premier-league-hull-city-manchester-city-1/",
       "source_category": "ALL",
       "servers": [
@@ -102,26 +162,6 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch6.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Sevilla",
-      "away": "Racing Santander",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-      "time": "14:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "La Liga",
-      "page_url": "https://sportshaze.link/watch-1238-la-liga-racing-santander-sevilla-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
         }
       ],
       "resolved_at": null,
@@ -182,6 +222,186 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch9.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1252-efl-championship-charlton-athletic-millwall-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch20.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Swansea City",
+      "away": "Preston North End",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1253-efl-championship-preston-north-end-swansea-city-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch21.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Watford",
+      "away": "Bolton Wanderers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1254-efl-championship-bolton-wanderers-watford-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch22.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Burnley",
+      "away": "Stoke City",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+      "time": "16:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1255-efl-championship-stoke-city-burnley-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch23.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Derby County",
+      "away": "Lincoln City",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+      "time": "16:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1256-efl-championship-lincoln-city-derby-county-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch24.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+      "time": "16:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1257-efl-championship-portsmouth-middlesbrough-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch25.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Norwich City",
+      "away": "Wolverhampton Wanderers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+      "time": "16:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1258-efl-championship-wolverhampton-wanderers-norwich-city-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch26.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Southampton",
+      "away": "Blackburn Rovers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+      "time": "16:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1259-efl-championship-blackburn-rovers-southampton-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch27.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Wrexham",
+      "away": "Queens Park Rangers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+      "time": "16:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1260-efl-championship-queens-park-rangers-wrexham-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch28.html"
         }
       ],
       "resolved_at": null,
@@ -342,226 +562,6 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch17.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Birmingham City",
-      "away": "West Ham United",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-      "time": "13:30",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1250-efl-championship-west-ham-united-birmingham-city-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch18.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Bristol City",
-      "away": "Cardiff City",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-      "time": "13:30",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1251-efl-championship-cardiff-city-bristol-city-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch19.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Millwall",
-      "away": "Charlton Athletic",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-      "time": "13:30",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1252-efl-championship-charlton-athletic-millwall-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch20.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Swansea City",
-      "away": "Preston North End",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-      "time": "13:30",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1253-efl-championship-preston-north-end-swansea-city-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch21.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Watford",
-      "away": "Bolton Wanderers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-      "time": "13:30",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1254-efl-championship-bolton-wanderers-watford-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch22.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Burnley",
-      "away": "Stoke City",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-      "time": "16:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1255-efl-championship-stoke-city-burnley-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch23.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Derby County",
-      "away": "Lincoln City",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-      "time": "16:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1256-efl-championship-lincoln-city-derby-county-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch24.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Middlesbrough",
-      "away": "Portsmouth",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-      "time": "16:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1257-efl-championship-portsmouth-middlesbrough-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch25.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Norwich City",
-      "away": "Wolverhampton Wanderers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-      "time": "16:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1258-efl-championship-wolverhampton-wanderers-norwich-city-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch26.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Southampton",
-      "away": "Blackburn Rovers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-      "time": "16:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1259-efl-championship-blackburn-rovers-southampton-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch27.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Wrexham",
-      "away": "Queens Park Rangers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-      "time": "16:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
-      "page_url": "https://sportshaze.link/watch-1260-efl-championship-queens-park-rangers-wrexham-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch28.html"
         }
       ],
       "resolved_at": null,

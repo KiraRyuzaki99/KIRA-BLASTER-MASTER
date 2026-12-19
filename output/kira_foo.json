@@ -76,49 +76,6 @@
     ]
   },
   {
-    "title": "Brentford Newcastle United",
-    "category": "Brentford",
-    "logo": "https://cdn.img4every1.org/team/brentford/logo.webp",
-    "start_iso": "2026-12-19T12:30:00.000Z",
-    "end_iso": "2026-12-19T14:40:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "14:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/brentford-vs-newcastle-united",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/brentford-vs-newcastle-united/4734",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/brentford-vs-newcastle-united/4735",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/brentford-vs-newcastle-united/4736",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Sevilla Racing Santander",
     "category": "Sevilla",
     "logo": "https://cdn.img4every1.org/team/sevilla/logo.webp",
@@ -182,7 +139,7 @@
     "end_iso": "2026-12-19T16:15:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "16:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/stormers-vs-lions",
     "servers": [
       {
@@ -205,7 +162,7 @@
     "end_iso": "2026-12-19T16:10:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "16:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/parma-vs-sassuolo",
     "servers": [
       {
@@ -238,7 +195,7 @@
     "end_iso": "2026-12-19T16:40:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "16:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/bayer-leverkusen-vs-eintracht-frankfurt",
     "servers": [
       {
@@ -271,7 +228,7 @@
     "end_iso": "2026-12-19T17:15:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "17:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/dragons-vs-cardiff-rugby",
     "servers": [
       {
@@ -294,7 +251,7 @@
     "end_iso": "2026-12-19T17:10:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "17:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/manchester-united-vs-hull-city",
     "servers": [
       {
@@ -327,45 +284,12 @@
     "end_iso": "2026-12-19T17:10:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "17:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/bournemouth-vs-coventry-city",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/bournemouth-vs-coventry-city/4750",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Fulham Leeds United",
-    "category": "Fulham",
-    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
-    "start_iso": "2026-12-19T15:00:00.000Z",
-    "end_iso": "2026-12-19T17:10:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "17:00",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/fulham-vs-leeds-united",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/fulham-vs-leeds-united/4746",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/fulham-vs-leeds-united/4747",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -383,12 +307,45 @@
     "end_iso": "2026-12-19T17:15:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "17:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/gloucester-vs-saracens",
     "servers": [
       {
         "label": "English",
         "url": "https://playeraio.top/alpha/gloucester-vs-saracens/4730",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Fulham Leeds United",
+    "category": "Fulham",
+    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
+    "start_iso": "2026-12-19T15:00:00.000Z",
+    "end_iso": "2026-12-19T17:10:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "17:00",
+    "status": "live",
+    "event_url": "https://www.footystreams.pk/events/fulham-vs-leeds-united",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/fulham-vs-leeds-united/4746",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/fulham-vs-leeds-united/4747",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -534,6 +491,39 @@
     ]
   },
   {
+    "title": "Villarreal Osasuna",
+    "category": "Villarreal",
+    "logo": "https://cdn.img4every1.org/team/villarreal/logo.webp",
+    "start_iso": "2026-12-19T17:30:00.000Z",
+    "end_iso": "2026-12-19T19:40:00.000Z",
+    "date": "Saturday, 19 December 2026",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/villarreal-vs-osasuna",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/villarreal-vs-osasuna/4755",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "Español",
+        "url": "https://playeraio.top/alpha/villarreal-vs-osasuna/4756",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "Español"
+        }
+      }
+    ]
+  },
+  {
     "title": "Glasgow Warriors Leinster",
     "category": "Glasgow Warriors",
     "logo": "https://cdn.img4every1.org/team/glasgow-warriors/logo.webp",
@@ -552,39 +542,6 @@
           "quality": "720p",
           "ads": "2",
           "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "RB Leipzig Borussia Dortmund",
-    "category": "RB Leipzig",
-    "logo": "https://cdn.img4every1.org/team/rb-leipzig/logo.webp",
-    "start_iso": "2026-12-19T17:30:00.000Z",
-    "end_iso": "2026-12-19T19:40:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "19:30",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/rb-leipzig-vs-borussia-dortmund",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/rb-leipzig-vs-borussia-dortmund/4744",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Deutsch",
-        "url": "https://playeraio.top/alpha/rb-leipzig-vs-borussia-dortmund/4745",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Deutsch"
         }
       }
     ]
@@ -629,23 +586,33 @@
           "ads": "2",
           "language": "English"
         }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/liverpool-vs-tottenham-hotspur/4760",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
       }
     ]
   },
   {
-    "title": "Villarreal Osasuna",
-    "category": "Villarreal",
-    "logo": "https://cdn.img4every1.org/team/villarreal/logo.webp",
+    "title": "RB Leipzig Borussia Dortmund",
+    "category": "RB Leipzig",
+    "logo": "https://cdn.img4every1.org/team/rb-leipzig/logo.webp",
     "start_iso": "2026-12-19T17:30:00.000Z",
     "end_iso": "2026-12-19T19:40:00.000Z",
     "date": "Saturday, 19 December 2026",
     "time": "19:30",
     "status": "next",
-    "event_url": "https://www.footystreams.pk/events/villarreal-vs-osasuna",
+    "event_url": "https://www.footystreams.pk/events/rb-leipzig-vs-borussia-dortmund",
     "servers": [
       {
         "label": "English",
-        "url": "https://playeraio.top/alpha/villarreal-vs-osasuna/4755",
+        "url": "https://playeraio.top/alpha/rb-leipzig-vs-borussia-dortmund/4744",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
@@ -654,13 +621,13 @@
         }
       },
       {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/villarreal-vs-osasuna/4756",
+        "label": "Deutsch",
+        "url": "https://playeraio.top/alpha/rb-leipzig-vs-borussia-dortmund/4745",
         "meta": {
           "mobile": "Yes",
           "quality": "720p",
           "ads": "2",
-          "language": "Español"
+          "language": "Deutsch"
         }
       }
     ]

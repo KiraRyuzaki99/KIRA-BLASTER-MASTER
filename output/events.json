@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:03:46.133827+00:00",
-  "count": 73,
+  "generated_at": "2026-12-19T07:04:39.160970+00:00",
+  "count": 74,
   "with_servers": 0,
   "events": [
     {
@@ -1093,6 +1093,21 @@
       "status": "NEXT",
       "league": "Rugby",
       "page_url": "https://sportshaze.link/watch-1305-rugby-stade-francais-paris-stade-toulousain-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Nick Ball",
+      "away": "Anthony Cacace",
+      "home_logo": "",
+      "away_logo": "",
+      "time": "20:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Boxing",
+      "page_url": "https://sportshaze.link/watch-1306-boxing-anthony-cacace-nick-ball-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

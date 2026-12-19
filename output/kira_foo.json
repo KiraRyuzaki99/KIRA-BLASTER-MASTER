@@ -9,38 +9,7 @@
     "time": "21:00",
     "status": "live",
     "event_url": "https://www.footystreams.pk/events/world-darts-championship",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/world-darts-championship/4490",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/world-darts-championship/4555",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/world-darts-championship/4677",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
+    "servers": []
   },
   {
     "title": "Snooker Scottish Open Snooker",
@@ -76,92 +45,6 @@
     ]
   },
   {
-    "title": "AS Roma Juventus",
-    "category": "AS Roma",
-    "logo": "https://cdn.img4every1.org/team/as-roma/logo.webp",
-    "start_iso": "2026-12-19T19:45:00.000Z",
-    "end_iso": "2026-12-19T21:55:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "21:45",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/roma-vs-juventus",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/roma-vs-juventus/4761",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "SD",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/roma-vs-juventus/4762",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Italiano",
-        "url": "https://playeraio.top/alpha/roma-vs-juventus/4763",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Italiano"
-        }
-      }
-    ]
-  },
-  {
-    "title": "FC Barcelona Real Sociedad",
-    "category": "FC Barcelona",
-    "logo": "https://cdn.img4every1.org/team/fc-barcelona/logo.webp",
-    "start_iso": "2026-12-19T20:00:00.000Z",
-    "end_iso": "2026-12-19T22:10:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "22:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/barcelona-vs-real-sociedad",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/barcelona-vs-real-sociedad/4764",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/barcelona-vs-real-sociedad/4765",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      },
-      {
-        "label": "Español",
-        "url": "https://playeraio.top/alpha/barcelona-vs-real-sociedad/4766",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Español"
-        }
-      }
-    ]
-  },
-  {
     "title": "Devin Haney Liam Paro",
     "category": "Devin Haney",
     "logo": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
@@ -174,29 +57,6 @@
     "servers": []
   },
   {
-    "title": "Arouca Casa Pia",
-    "category": "Arouca",
-    "logo": "https://cdn.img4every1.org/team/arouca/logo.webp",
-    "start_iso": "2026-12-19T20:30:00.000Z",
-    "end_iso": "2026-12-19T22:40:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "22:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/arouca-vs-casa-pia",
-    "servers": [
-      {
-        "label": "Portuguese",
-        "url": "https://playeraio.top/alpha/arouca-vs-casa-pia/4739",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "Portuguese"
-        }
-      }
-    ]
-  },
-  {
     "title": "Philadelphia Eagles Seattle Seahawks",
     "category": "Philadelphia Eagles",
     "logo": "https://cdn.img4every1.org/team/philadelphia-eagles/logo.webp",
@@ -204,7 +64,7 @@
     "end_iso": "2026-12-20T01:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "00:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/philadelphia-eagles-vs-seattle-seahawks",
     "servers": []
   },
@@ -481,6 +341,18 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/pittsburgh-steelers-vs-baltimore-ravens",
+    "servers": []
+  },
+  {
+    "title": "New York Giants Cleveland Browns",
+    "category": "New York Giants",
+    "logo": "https://cdn.img4every1.org/team/new-york-giants/logo.webp",
+    "start_iso": "2026-12-20T18:00:00.000Z",
+    "end_iso": "2026-12-20T21:10:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/new-york-giants-vs-cleveland-browns",
     "servers": []
   },
   {

@@ -1,13 +1,4 @@
 {
-  "https://sportshaze.link/watch-1575-boxing-devin-haney-liam-paro-1/": {
-    "home": "Liam Paro",
-    "away": "Devin Haney",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1521-premier-league-ipswich-town-brighton-hove-albion-1/": {
     "home": "Brighton & Hove Albion",
     "away": "Ipswich Town",
@@ -38,8 +29,8 @@
   "https://sportshaze.link/watch-1524-premier-league-manchester-united-arsenal-1/": {
     "home": "Arsenal",
     "away": "Manchester United",
-    "league": "Premier League",
-    "time": "17:30",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -499,6 +490,15 @@
     "away": "Pau",
     "league": "Rugby",
     "time": "21:05",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1577-boxing-jarrell-miller-tony-yoka-1/": {
+    "home": "Tony Yoka",
+    "away": "Jarrell Miller",
+    "league": "Boxing",
+    "time": "20:00",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

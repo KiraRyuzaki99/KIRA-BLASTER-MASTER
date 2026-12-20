@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T05:03:52.286267+00:00",
-  "count": 55,
+  "generated_at": "2026-12-20T07:04:20.472845+00:00",
+  "count": 56,
   "with_servers": 0,
   "events": [
     {
@@ -538,6 +538,21 @@
       "status": "NEXT",
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1555-hockey-seattle-kraken-colorado-avalanche-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Winnipeg Jets",
+      "away": "Dallas Stars",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+      "time": "23:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1576-hockey-dallas-stars-winnipeg-jets-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

@@ -45,29 +45,6 @@
     ]
   },
   {
-    "title": "Rayo Vallecano Málaga",
-    "category": "Rayo Vallecano",
-    "logo": "https://cdn.img4every1.org/team/rayo-vallecano/logo.webp",
-    "start_iso": "2026-12-20T13:00:00.000Z",
-    "end_iso": "2026-12-20T15:10:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "15:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/rayo-vallecano-vs-malaga",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/rayo-vallecano-vs-malaga/4772",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
     "title": "Venezia Monza",
     "category": "Venezia",
     "logo": "https://cdn.img4every1.org/team/venezia/logo.webp",
@@ -223,7 +200,7 @@
     "end_iso": "2026-12-20T17:25:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "17:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/atletico-madrid-vs-celta-vigo",
     "servers": [
       {
@@ -246,7 +223,7 @@
     "end_iso": "2026-12-20T17:40:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "17:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/nacional-vs-moreirense",
     "servers": []
   },
@@ -639,18 +616,6 @@
     "servers": []
   },
   {
-    "title": "Real Betis Athletic Club",
-    "category": "Real Betis",
-    "logo": "https://cdn.img4every1.org/team/real-betis/logo.webp",
-    "start_iso": "2026-12-21T20:00:00.000Z",
-    "end_iso": "2026-12-21T22:10:00.000Z",
-    "date": "Monday, 21 December 2026",
-    "time": "22:00",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/real-betis-vs-athletic-club",
-    "servers": []
-  },
-  {
     "title": "Chelsea Aston Villa",
     "category": "Chelsea",
     "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
@@ -660,6 +625,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/chelsea-vs-aston-villa",
+    "servers": []
+  },
+  {
+    "title": "Real Betis Athletic Club",
+    "category": "Real Betis",
+    "logo": "https://cdn.img4every1.org/team/real-betis/logo.webp",
+    "start_iso": "2026-12-21T20:00:00.000Z",
+    "end_iso": "2026-12-21T22:10:00.000Z",
+    "date": "Monday, 21 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/real-betis-vs-athletic-club",
     "servers": []
   },
   {

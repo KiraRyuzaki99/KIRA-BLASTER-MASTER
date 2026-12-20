@@ -52,7 +52,7 @@
     "end_iso": "2026-12-20T13:40:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "13:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/bologna-vs-fiorentina",
     "servers": []
   },
@@ -64,21 +64,20 @@
     "end_iso": "2026-12-20T15:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "15:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/rayo-vallecano-vs-malaga",
-    "servers": []
-  },
-  {
-    "title": "Cagliari Torino",
-    "category": "Cagliari",
-    "logo": "https://cdn.img4every1.org/team/cagliari/logo.webp",
-    "start_iso": "2026-12-20T14:00:00.000Z",
-    "end_iso": "2026-12-20T16:10:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "16:00",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/cagliari-vs-torino",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/rayo-vallecano-vs-malaga/4772",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Brighton & Hove Albion Ipswich Town",
@@ -90,7 +89,18 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/brighton-vs-ipswich",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/brighton-vs-ipswich/4777",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Everton Nottingham Forest",
@@ -102,7 +112,28 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/everton-vs-nottm-forest",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/everton-vs-nottm-forest/4775",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/everton-vs-nottm-forest/4776",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Crystal Palace Sunderland",
@@ -114,6 +145,39 @@
     "time": "16:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/crystal-palace-vs-sunderland",
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/crystal-palace-vs-sunderland/4773",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/crystal-palace-vs-sunderland/4774",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Cagliari Torino",
+    "category": "Cagliari",
+    "logo": "https://cdn.img4every1.org/team/cagliari/logo.webp",
+    "start_iso": "2026-12-20T14:00:00.000Z",
+    "end_iso": "2026-12-20T16:10:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/cagliari-vs-torino",
     "servers": []
   },
   {
@@ -185,7 +249,28 @@
     "time": "18:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/arsenal-vs-manchester-united",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/arsenal-vs-manchester-united/4778",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      },
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/arsenal-vs-manchester-united/4779",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Union Berlin Hoffenheim",

@@ -52,154 +52,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2602045",
-      "strTimestamp": "2026-12-19T23:00:00",
-      "strEvent": "Charlotte Hornets vs Portland Trail Blazers",
-      "strSport": "Basketball",
-      "strLeague": "NBA",
-      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Charlotte Hornets",
-      "strAwayTeam": "Portland Trail Blazers",
-      "intHomeScore": "91",
-      "intAwayScore": "88",
-      "dateEvent": "2026-12-19",
-      "strTime": "23:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=9ff33c094f3ca31a1bd62c205cc3f342.png",
-      "strAwayTeamBadge": "/api/img.php?p=cd9ad69ffc2ab5a9b0a300bf7968a015.png",
-      "strThumb": "/api/img.php?p=2c9e37c3032c7236fe53d071848979ba.jpg",
-      "strStatus": "Q4",
-      "featured": false,
-      "strProgress": "5",
-      "epg_added": [
-        "89",
-        "293",
-        "s_1796499371_9942d0",
-        "332",
-        "s_1797604959_22bc46"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Setanta Sport 1",
-          "url": "https://liveon1.li/sonic/index.php?a=570274147",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Tring Sport 1 Albania",
-          "url": "https://liveon1.li/sonic/index.php?a=326851625",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "name": "Sport 5 IL",
-          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
-          "language": "il",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 89,
-          "name": "Bein Sports MENA 1",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal99",
-          "language": "MO",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 125,
-          "name": "NBA 1 (Evento)",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal81_1_2",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 293,
-          "name": "Setanta Sport 1",
-          "url": "https://asiria.is/setantasport1.php",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 332,
-          "name": "SuperSport 1 Albania",
-          "url": "https://asiria.is/supersport1albania.php",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2642575",
-      "strTimestamp": "2026-12-19T23:00:00",
-      "strEvent": "Duke Women vs Texas Women",
-      "strSport": "Basketball",
-      "strLeague": "NCAA Division I Basketball Women",
-      "strLeagueBadge": "/api/img.php?p=e6b875dcdc98f7892df07bb4b5b5dced.png",
-      "strHomeTeam": "Duke Women",
-      "strAwayTeam": "Texas Women",
-      "intHomeScore": "80",
-      "intAwayScore": "75",
-      "dateEvent": "2026-12-19",
-      "strTime": "23:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=501c905e45b1ce64597c2e29f4508128.png",
-      "strAwayTeamBadge": "/api/img.php?p=b9524b935e60c38d10fd5239e2815681.png",
-      "strThumb": "",
-      "strStatus": "Q4",
-      "featured": false,
-      "strProgress": "9",
-      "epg_added": [
-        "346"
-      ],
-      "streams": [
-        {
-          "tier": "other",
-          "channel_id": 346,
-          "name": "ESPN 2 USA",
-          "url": "https://asiria.is/espn2.php",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2482290",
       "strTimestamp": "2026-12-20T17:00:00",
       "strEvent": "Genoa vs Udinese",
@@ -603,16 +455,16 @@
       "strLeagueBadge": "/api/img.php?p=b7e8285fa7ad705d9acaafc5ca920e69.png",
       "strHomeTeam": "Fiorentina",
       "strAwayTeam": "Bologna",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-20",
       "strTime": "11:30:00",
       "strHomeTeamBadge": "/api/img.php?p=5c45f7bfc4c143c8cbbbe69a853c8afa.png",
       "strAwayTeamBadge": "/api/img.php?p=8f761f3bd0dc8a6effc2b7e84fd74643.png",
       "strThumb": "/api/img.php?p=32c831bdb6ff2ea60227102564948dab.jpg",
-      "strStatus": "NS",
+      "strStatus": "2H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "69",
       "epg_added": [
         "95",
         "118",
@@ -801,7 +653,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2482294",
@@ -2157,16 +2009,16 @@
       "strLeagueBadge": "/api/img.php?p=3922e2e684182b590260a2d110279468.png",
       "strHomeTeam": "Aberdeen",
       "strAwayTeam": "Celtic",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-20",
       "strTime": "12:00:00",
       "strHomeTeamBadge": "/api/img.php?p=3ef9198b6d646af22bcbe4d0f639cb36.png",
       "strAwayTeamBadge": "/api/img.php?p=1a613a4669fd7c4f8cdf4c6abdd2dd3f.png",
       "strThumb": "/api/img.php?p=502e3f4dbc09443f5d058ae6153e8dd9.jpg",
-      "strStatus": "NS",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "45",
       "epg_added": [
         "188",
         "323",
@@ -2210,7 +2062,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2494522",
@@ -2511,6 +2363,10 @@
       "featured": false,
       "strProgress": "",
       "api_time_prev": "2026-12-20T16:00:00",
+      "epg_added": [
+        "200",
+        "84"
+      ],
       "streams": [
         {
           "tier": "owner",
@@ -2972,13 +2828,13 @@
         },
         {
           "tier": "owner",
-          "channel_id": 290,
-          "name": "Match Futbol 2 Russia",
-          "url": "https://asiria.is/match2.php",
-          "language": "RU",
+          "channel_id": 284,
+          "name": "Z1  ⚽️",
+          "url": "https://freematchs26.blogspot.com/p/z.html?id=65280",
+          "language": "ES",
           "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
         },
@@ -3607,6 +3463,18 @@
           "geo_note": "",
           "owner_username": "antenasport2",
           "owner_display_name": "Antena",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 316,
+          "name": "Z2 ⚽️",
+          "url": "https://freematchs26.blogspot.com/p/z.html?id=65284",
+          "language": "ES",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
         },
@@ -4512,16 +4380,16 @@
       "strLeagueBadge": "/api/img.php?p=f4e4e0b465f950847eb4d6d982959e7f.png",
       "strHomeTeam": "Hannover 96",
       "strAwayTeam": "Kaiserslautern",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-20",
       "strTime": "12:30:00",
       "strHomeTeamBadge": "/api/img.php?p=811c87e9162d41f5b4c32471fd29ad8d.png",
       "strAwayTeamBadge": "/api/img.php?p=627670c5850574bee3a06dd54bd1e950.png",
       "strThumb": "/api/img.php?p=1bb4b70fee77b278f86ff58f4e901146.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "32",
       "epg_added": [
         "300",
         "s_1796499446_6407b2"
@@ -4549,6 +4417,44 @@
           "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
+        }
+      ],
+      "eventState": "live"
+    },
+    {
+      "idEvent": "2514060",
+      "strTimestamp": "2026-12-22T18:45:00",
+      "strEvent": "Braga vs Académico de Viseu",
+      "strSport": "Soccer",
+      "strLeague": "Portuguese Primeira Liga",
+      "strLeagueBadge": "/api/img.php?p=7cb61fb41f31551252972858de84a6c4.png",
+      "strHomeTeam": "Braga",
+      "strAwayTeam": "Académico de Viseu",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "18:45:00",
+      "strHomeTeamBadge": "/api/img.php?p=81f73f320d539bf3bdd95528508a871a.png",
+      "strAwayTeamBadge": "/api/img.php?p=04387befdd12d4fb66a4573ec782e7cf.png",
+      "strThumb": "/api/img.php?p=007c4b70d831afb1813725dedc0629aa.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "api_time_prev": "2026-12-20T16:00:00",
+      "epg_added": [
+        "s_1797524012_1060a4"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN 4 Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=1244386503",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -4624,7 +4530,21 @@
       "featured": false,
       "strProgress": "",
       "api_time_prev": "2026-12-20T16:00:00",
+      "epg_added": [
+        "s_1797523889_d98b4f"
+      ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "other",
           "channel_id": 330,
@@ -4855,58 +4775,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2540150",
-      "strTimestamp": "2026-12-20T08:00:00",
-      "strEvent": "Adelaide United vs Newcastle Jets",
-      "strSport": "Soccer",
-      "strLeague": "Australian A-League",
-      "strLeagueBadge": "/api/img.php?p=2050a03078390ccadcfffbd96e979bfe.png",
-      "strHomeTeam": "Adelaide United",
-      "strAwayTeam": "Newcastle Jets",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "08:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=0baeec385994a1293708c4fbca426502.png",
-      "strAwayTeamBadge": "/api/img.php?p=2903fb91ef9eeb1ceacbd7acce3961c4.png",
-      "strThumb": "/api/img.php?p=89371cc79495d37091c5586e96174c42.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "api_time_prev": "2026-12-20T06:00:00",
-      "epg_added": [
-        "135",
-        "329"
-      ],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 135,
-          "name": "TNT Sports 4 UK",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal19_4",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 329,
-          "name": "TNT Sports 4 UK",
-          "url": "https://asiria.is/maxtnt4.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
       "idEvent": "2554413",
       "strTimestamp": "2026-12-20T12:00:00",
       "strEvent": "Manchester City WFC vs Everton FC Women",
@@ -4915,16 +4783,16 @@
       "strLeagueBadge": "/api/img.php?p=4703291ddba94ec054d08fe000e36b01.png",
       "strHomeTeam": "Manchester City WFC",
       "strAwayTeam": "Everton FC Women",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-20",
       "strTime": "12:00:00",
       "strHomeTeamBadge": "/api/img.php?p=976737d9d30585d433af286fd866fe0b.png",
       "strAwayTeamBadge": "/api/img.php?p=f5cf8b99675385a122bb3a5be4be2ab5.png",
       "strThumb": "/api/img.php?p=fd127e54649bbd4068ececb8a8b31e9d.jpg",
-      "strStatus": "NS",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "45",
       "api_time_prev": "2026-12-20T14:00:00",
       "epg_added": [
         "343"
@@ -4943,7 +4811,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2555166",
@@ -4992,16 +4860,16 @@
       "strLeagueBadge": "/api/img.php?p=fd199ea370ccd09c9c94cc66af58271f.png",
       "strHomeTeam": "Inter Milan U23",
       "strAwayTeam": "Casarano",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "3",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-20",
       "strTime": "11:30:00",
       "strHomeTeamBadge": "/api/img.php?p=160841d19fdcabd158d15439ddcc3c7e.png",
       "strAwayTeamBadge": "/api/img.php?p=974224c609ecad22d6f86c367a75646d.png",
       "strThumb": "/api/img.php?p=9fe6e60153375c37b15e2a4e9bc7c62d.jpg",
-      "strStatus": "NS",
+      "strStatus": "2H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "72",
       "epg_added": [
         "338"
       ],
@@ -5019,109 +4887,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2580937",
-      "strTimestamp": "2026-12-20T02:00:00",
-      "strEvent": "Wellington Phoenix Women vs Brisbane Roar FC Women",
-      "strSport": "Soccer",
-      "strLeague": "Australian A-League Women",
-      "strLeagueBadge": "/api/img.php?p=add863c65f43304caf0ba5cc50fb4846.png",
-      "strHomeTeam": "Wellington Phoenix Women",
-      "strAwayTeam": "Brisbane Roar FC Women",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "02:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=e1aacb821ce9d119e8874fbe9b3b23d8.png",
-      "strAwayTeamBadge": "/api/img.php?p=cb045b36b84a38915fbe86d6cf40e9f1.png",
-      "strThumb": "/api/img.php?p=96800f0cc38b895c5674f20d292ff4b2.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "133",
-        "327"
-      ],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 133,
-          "name": "TNT Sports 2 UK",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal19_2",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 327,
-          "name": "TNT Sports 2 UK",
-          "url": "https://asiria.is/maxtnt2.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2580938",
-      "strTimestamp": "2026-12-20T06:00:00",
-      "strEvent": "Sydney FC Women vs Central Coast Mariners Women",
-      "strSport": "Soccer",
-      "strLeague": "Australian A-League Women",
-      "strLeagueBadge": "/api/img.php?p=add863c65f43304caf0ba5cc50fb4846.png",
-      "strHomeTeam": "Sydney FC Women",
-      "strAwayTeam": "Central Coast Mariners Women",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "06:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=d2d15238b4a032fbf148f3cded4c5d4b.png",
-      "strAwayTeamBadge": "/api/img.php?p=94d492ab8166e676e737b21e6774e1c0.png",
-      "strThumb": "/api/img.php?p=a75fe88e788b1a89767cbe36c389eefb.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "133",
-        "327"
-      ],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 133,
-          "name": "TNT Sports 2 UK",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal19_2",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 327,
-          "name": "TNT Sports 2 UK",
-          "url": "https://asiria.is/maxtnt2.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2624997",
@@ -5394,16 +5160,16 @@
       "strLeagueBadge": "/api/img.php?p=d02a0c381eaa1f3e4eacd500ec1c9461.png",
       "strHomeTeam": "Drita",
       "strAwayTeam": "Ballkani",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-20",
       "strTime": "12:00:00",
       "strHomeTeamBadge": "/api/img.php?p=43669164189b59fbb1935fc3edcd09fd.png",
       "strAwayTeamBadge": "/api/img.php?p=acd77554d8eeca6201e453b1d03a452d.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "45+1",
       "epg_added": [
         "332",
         "s_1797604959_22bc46"
@@ -5433,7 +5199,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2571836",
@@ -5444,16 +5210,16 @@
       "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
       "strHomeTeam": "Basquet Manresa",
       "strAwayTeam": "Bàsquet Girona",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "91",
+      "intAwayScore": "89",
       "dateEvent": "2026-12-20",
       "strTime": "11:00:00",
       "strHomeTeamBadge": "/api/img.php?p=204a7ccbaf9a773b172e0e747ec52719.png",
       "strAwayTeamBadge": "/api/img.php?p=8b352a9d5c87ef73de7b864b81161788.png",
       "strThumb": "/api/img.php?p=ae9cdcc134fce9c5f1aa5348c208cc8d.jpg",
-      "strStatus": "NS",
+      "strStatus": "Q4",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "10",
       "streams": [
         {
           "tier": "owner",
@@ -5468,45 +5234,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2571837",
-      "strTimestamp": "2026-12-20T11:00:00",
-      "strEvent": "Kids&Us Manresa vs Basquet Girona",
-      "strSport": "Basketball",
-      "strLeague": "Spanish Liga ACB",
-      "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
-      "strHomeTeam": "Kids&Us Manresa",
-      "strAwayTeam": "Basquet Girona",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "11:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=b9e70bca14fea5389246dc0450fe0bb3.png",
-      "strAwayTeamBadge": "/api/img.php?p=3ea327f53ba78c4b15a7e933716729cf.png",
-      "strThumb": "/api/img.php?p=68c6e3ace36d580d7414c8be771d4b4b.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "manual": true,
-      "manual_origin": "api",
-      "strEndTimestamp": "2026-12-20T13:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 281,
-          "name": "PDAZN Baloncesto 3",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a43195",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2571838",
@@ -5517,16 +5245,16 @@
       "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
       "strHomeTeam": "Valencia Basket",
       "strAwayTeam": "CB 1939 Canarias",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "76",
+      "intAwayScore": "68",
       "dateEvent": "2026-12-20",
       "strTime": "11:30:00",
       "strHomeTeamBadge": "/api/img.php?p=94f880644686f837a974481c8db81090.png",
       "strAwayTeamBadge": "/api/img.php?p=23c684d4741bc19a1f28f86982e7bd71.png",
       "strThumb": "/api/img.php?p=018cb328e67dccf97e50ea38ef3b45ac.jpg",
-      "strStatus": "NS",
+      "strStatus": "Q4",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "1",
       "streams": [
         {
           "tier": "owner",
@@ -5553,7 +5281,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2571839",
@@ -5610,159 +5338,6 @@
       "featured": false,
       "strProgress": "",
       "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 224,
-          "name": "PDAZN Baloncesto 1",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a42898",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2602046",
-      "strTimestamp": "2026-12-20T00:00:00",
-      "strEvent": "Atlanta Hawks vs Orlando Magic",
-      "strSport": "Basketball",
-      "strLeague": "NBA",
-      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Atlanta Hawks",
-      "strAwayTeam": "Orlando Magic",
-      "intHomeScore": "47",
-      "intAwayScore": "44",
-      "dateEvent": "2026-12-20",
-      "strTime": "00:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=44462db1273b7d094103dc48d20938f5.png",
-      "strAwayTeamBadge": "/api/img.php?p=c583714674ba83065a101c24fb438a4b.png",
-      "strThumb": "/api/img.php?p=84116f6fbd9f53b01e19e46bc66c8e76.jpg",
-      "strStatus": "Q2",
-      "featured": false,
-      "strProgress": "10",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 124,
-          "name": "NBA 2 (Evento)",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal81_2_2",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2602047",
-      "strTimestamp": "2026-12-20T01:00:00",
-      "strEvent": "Dallas Mavericks vs Chicago Bulls",
-      "strSport": "Basketball",
-      "strLeague": "NBA",
-      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Dallas Mavericks",
-      "strAwayTeam": "Chicago Bulls",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "01:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=f0bf6de390b2556431e6c79611bd7454.png",
-      "strAwayTeamBadge": "/api/img.php?p=e98c59aacf4442f593b353328250040a.png",
-      "strThumb": "/api/img.php?p=7e667151a9bce558c87aa7e22ed8a82b.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "0",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 126,
-          "name": "NBA 3 (Evento)",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal81_3_2",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2602048",
-      "strTimestamp": "2026-12-20T02:00:00",
-      "strEvent": "Denver Nuggets vs Los Angeles Lakers",
-      "strSport": "Basketball",
-      "strLeague": "NBA",
-      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Denver Nuggets",
-      "strAwayTeam": "Los Angeles Lakers",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "02:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=f068aff3a98c86eac08580b4f4ad09a7.png",
-      "strAwayTeamBadge": "/api/img.php?p=83ca82945b593a15bdbc1f069ad7a91b.png",
-      "strThumb": "/api/img.php?p=7f4dec3920ebcc8417efb83dd788636b.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "s_1797523951_5ba1d3"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 2 Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=448648869",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "name": "Sport 5 IL",
-          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
-          "language": "il",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 127,
-          "name": "NBA 4 (Evento)",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal81_4_2",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 181,
-          "name": "TSN 4 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26_4",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
         {
           "tier": "owner",
           "channel_id": 224,
@@ -6011,108 +5586,6 @@
           "geo_note": "",
           "owner_username": "antenasport2",
           "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2475584",
-      "strTimestamp": "2026-12-20T01:20:00",
-      "strEvent": "Buffalo Bills vs Chicago Bears",
-      "strSport": "American Football",
-      "strLeague": "NFL",
-      "strLeagueBadge": "/api/img.php?p=d0e54930bb48179e66d3e6758d956646.png",
-      "strHomeTeam": "Buffalo Bills",
-      "strAwayTeam": "Chicago Bears",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "01:20:00",
-      "strHomeTeamBadge": "/api/img.php?p=898009e1e9b061e3058070c590b58862.png",
-      "strAwayTeamBadge": "/api/img.php?p=902d3cf4b8e5eb85853bd053fa4e7697.png",
-      "strThumb": "/api/img.php?p=eaccdd06f165c206403bf2755b50b95d.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "104",
-        "155",
-        "s_1793928690_50c2af",
-        "178",
-        "180",
-        "181"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 3 Argentina",
-          "url": "https://liveon1.li/sonic/index.php?a=1508222173",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 104,
-          "name": "ESPN 3 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=3",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 155,
-          "name": "ESPN 3 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=3",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 178,
-          "name": "TSN 1 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 180,
-          "name": "TSN 3 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26_3",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 181,
-          "name": "TSN 4 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26_4",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
         }
@@ -6375,7 +5848,8 @@
       "strProgress": "",
       "epg_added": [
         "178",
-        "s_1797523951_5ba1d3"
+        "s_1797523951_5ba1d3",
+        "100"
       ],
       "streams": [
         {
@@ -6388,6 +5862,18 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 100,
+          "name": "Arena Sports 2 Croacia (Geo Europa)",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_2",
+          "language": "HR",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
         },
         {
           "tier": "owner",
@@ -6636,7 +6122,8 @@
         "s_1795058645_30447d",
         "s_1795130220_beb6ad",
         "s_1797523889_d98b4f",
-        "310"
+        "310",
+        "99"
       ],
       "streams": [
         {
@@ -6711,6 +6198,18 @@
           "name": "Bein Sports MENA 1",
           "url": "https://freematchs26.blogspot.com/p/c.html?id=canal99",
           "language": "MO",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 99,
+          "name": "Arena Sports 1 Croacia (Geo Europa)",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_1",
+          "language": "HR",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -6813,7 +6312,8 @@
       "strProgress": "",
       "epg_added": [
         "312",
-        "s_1796530857_fae89d"
+        "s_1796530857_fae89d",
+        "101"
       ],
       "streams": [
         {
@@ -6826,6 +6326,18 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 101,
+          "name": "Arena Sports 3 Croacia (Geo Europa)",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_3",
+          "language": "HR",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
         },
         {
           "tier": "other",
@@ -7078,9 +6590,23 @@
       "strProgress": "",
       "epg_added": [
         "133",
-        "327"
+        "327",
+        "132",
+        "326"
       ],
       "streams": [
+        {
+          "tier": "owner",
+          "channel_id": 132,
+          "name": "TNT Sports 1 UK",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal19",
+          "language": "GB",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
         {
           "tier": "owner",
           "channel_id": 133,
@@ -7090,6 +6616,18 @@
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "other",
+          "channel_id": 326,
+          "name": "TNT Sports 1 UK",
+          "url": "https://asiria.is/maxtnt1.php",
+          "language": "GB",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         },
@@ -7220,7 +6758,8 @@
         "s_1794795126_ad29ff",
         "s_1795109701_2d5fbe",
         "121",
-        "191"
+        "191",
+        "99"
       ],
       "streams": [
         {
@@ -7255,6 +6794,18 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 99,
+          "name": "Arena Sports 1 Croacia (Geo Europa)",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_1",
+          "language": "HR",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
         },
         {
           "tier": "owner",
@@ -7358,7 +6909,7 @@
       "strTime": "19:00:00",
       "strHomeTeamBadge": "",
       "strAwayTeamBadge": "",
-      "strThumb": "",
+      "strThumb": "/api/img.php?p=a43d4f5813e48cb59cf9ea6d89155844.jpg",
       "strStatus": "NS",
       "featured": false,
       "strProgress": "",
@@ -7375,6 +6926,232 @@
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2612849",
+      "strTimestamp": "2026-12-22T20:00:00",
+      "strEvent": "Inter Milan vs Lazio",
+      "strSport": "Soccer",
+      "strLeague": "Supercoppa Italiana",
+      "strLeagueBadge": "/api/img.php?p=59e8107adf16ac877cafdfbb87d434bf.png",
+      "strHomeTeam": "Inter Milan",
+      "strAwayTeam": "Lazio",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "20:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=3f4e89f1ceb96a4b80744291a9581132.png",
+      "strAwayTeamBadge": "/api/img.php?p=1727917785ffee2bde2113efb591f3fa.png",
+      "strThumb": "",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "87",
+        "99"
+      ],
+      "streams": [
+        {
+          "tier": "owner",
+          "channel_id": 87,
+          "name": "Premier Sports 1",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal7",
+          "language": "IE",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 99,
+          "name": "Arena Sports 1 Croacia (Geo Europa)",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_1",
+          "language": "HR",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2525201",
+      "strTimestamp": "2026-12-22T17:00:00",
+      "strEvent": "Nanterre vs Trabzonspor BK",
+      "strSport": "Basketball",
+      "strLeague": "Basketball Champions League",
+      "strLeagueBadge": "/api/img.php?p=3d7432081a74e7935e8df832e6ef9232.png",
+      "strHomeTeam": "Nanterre",
+      "strAwayTeam": "Trabzonspor BK",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "17:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=d9f3fc2574645f6060f808ab5628e356.png",
+      "strAwayTeamBadge": "/api/img.php?p=a7cf24700082585ad2b90fc7c141f522.png",
+      "strThumb": "/api/img.php?p=689cd5f7d1eea087caa3940b81bbf9f3.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2565626",
+      "strTimestamp": "2026-12-22T17:00:00",
+      "strEvent": "Besiktas Basketbol vs Fenerbahçe Basketbol",
+      "strSport": "Basketball",
+      "strLeague": "EuroLeague Basketball",
+      "strLeagueBadge": "/api/img.php?p=09961b23a5b4396a334981de4c103b43.png",
+      "strHomeTeam": "Besiktas Basketbol",
+      "strAwayTeam": "Fenerbahçe Basketbol",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "17:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=938bd28b22d109624a7b4f5663e28a75.png",
+      "strAwayTeamBadge": "/api/img.php?p=88af162a851e79c9732c0a7e37249aaa.png",
+      "strThumb": "/api/img.php?p=63aa051dab07ce3113ae49ad696bff62.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1795109701_2d5fbe"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Live IL",
+          "url": "https://liveon1.li/sonic/index.php?a=925904115",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2565628",
+      "strTimestamp": "2026-12-22T19:00:00",
+      "strEvent": "Lyon-Villeurbanne vs FC Barcelona Basquet",
+      "strSport": "Basketball",
+      "strLeague": "EuroLeague Basketball",
+      "strLeagueBadge": "/api/img.php?p=09961b23a5b4396a334981de4c103b43.png",
+      "strHomeTeam": "Lyon-Villeurbanne",
+      "strAwayTeam": "FC Barcelona Basquet",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "19:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=10b16cc7d515a6bb2199457ea730d1d4.png",
+      "strAwayTeamBadge": "/api/img.php?p=09c8525244e7c404560a58232526622e.png",
+      "strThumb": "/api/img.php?p=4c00dc776efa4e269bd5d7c84d566a42.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2565630",
+      "strTimestamp": "2026-12-22T19:30:00",
+      "strEvent": "Virtus Pallacanestro Bologna vs Real Madrid Baloncesto",
+      "strSport": "Basketball",
+      "strLeague": "EuroLeague Basketball",
+      "strLeagueBadge": "/api/img.php?p=09961b23a5b4396a334981de4c103b43.png",
+      "strHomeTeam": "Virtus Pallacanestro Bologna",
+      "strAwayTeam": "Real Madrid Baloncesto",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "19:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=53d1778bdd6b26b1d5152d45a2eae430.png",
+      "strAwayTeamBadge": "/api/img.php?p=c4ba146d7e22edf88178007ffd8df60d.png",
+      "strThumb": "/api/img.php?p=b1fab8738174b57ffc2afbe9bd0c8bb7.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "338"
+      ],
+      "streams": [
+        {
+          "tier": "other",
+          "channel_id": 338,
+          "name": "Sky Sport Uno Italy",
+          "url": "https://asiria.is/skyuno.php",
+          "language": "IT",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         }
@@ -7531,6 +7308,43 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2602068",
+      "strTimestamp": "2026-12-22T03:30:00",
+      "strEvent": "Los Angeles Clippers vs Denver Nuggets",
+      "strSport": "Basketball",
+      "strLeague": "NBA",
+      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
+      "strHomeTeam": "Los Angeles Clippers",
+      "strAwayTeam": "Denver Nuggets",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "03:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=3aeb8f96882f53fd097a6de942bd2fb1.png",
+      "strAwayTeamBadge": "/api/img.php?p=f068aff3a98c86eac08580b4f4ad09a7.png",
+      "strThumb": "/api/img.php?p=5654f3bc1e0776835b838475a70f0d88.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1797524012_1060a4"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN 4 Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=1244386503",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2475597",
       "strTimestamp": "2026-12-22T01:15:00",
       "strEvent": "Kansas City Chiefs vs New England Patriots",
@@ -7559,7 +7373,9 @@
         "s_1797523951_5ba1d3",
         "117",
         "s_1793915953_dd6791",
-        "s_1795109701_2d5fbe"
+        "s_1795109701_2d5fbe",
+        "99",
+        "s_1795150758_1e4bf6"
       ],
       "streams": [
         {
@@ -7605,6 +7421,29 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "ESPN 2 Colombia",
+          "url": "https://liveon1.li/sonic/index.php?a=183317839",
+          "language": "CO",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 99,
+          "name": "Arena Sports 1 Croacia (Geo Europa)",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_1",
+          "language": "HR",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
         },
         {
           "tier": "owner",
@@ -7709,6 +7548,57 @@
           "channel_id": 324,
           "name": "Sky Sports Main Event",
           "url": "https://asiria.is/skymain.php",
+          "language": "GB",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2647295",
+      "strTimestamp": "2026-12-22T13:30:00",
+      "strEvent": "India Cricket vs Sri Lanka Cricket",
+      "strSport": "Cricket",
+      "strLeague": "Twenty20 International Series",
+      "strLeagueBadge": "/api/img.php?p=8e78d6fcd92c3db44cd8d7050d501bb0.png",
+      "strHomeTeam": "India Cricket",
+      "strAwayTeam": "Sri Lanka Cricket",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "13:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=ad392ec181bc667c3ee99c57d0b36b0e.png",
+      "strAwayTeamBadge": "/api/img.php?p=726f2c0fb5e7d4ad9bdf10b73a51e9c5.png",
+      "strThumb": "",
+      "strStatus": "",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "132",
+        "326"
+      ],
+      "streams": [
+        {
+          "tier": "owner",
+          "channel_id": 132,
+          "name": "TNT Sports 1 UK",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal19",
+          "language": "GB",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "other",
+          "channel_id": 326,
+          "name": "TNT Sports 1 UK",
+          "url": "https://asiria.is/maxtnt1.php",
           "language": "GB",
           "geo_note": "",
           "owner_username": "antenasport2",
@@ -7905,7 +7795,10 @@
       "strProgress": "",
       "epg_added": [
         "s_1794000282_6acf9b",
-        "89"
+        "89",
+        "338",
+        "s_1795107830_25d8e0",
+        "s_1795108897_96dfbc"
       ],
       "streams": [
         {
@@ -7913,6 +7806,28 @@
           "name": "TNT Sports Argentina",
           "url": "https://liveon1.li/sonic/index.php?a=2112704395",
           "language": "AR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "Sport 5 IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Sport IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -7928,6 +7843,18 @@
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "other",
+          "channel_id": 338,
+          "name": "Sky Sport Uno Italy",
+          "url": "https://asiria.is/skyuno.php",
+          "language": "IT",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         }
@@ -7985,127 +7912,73 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2649083",
-      "strTimestamp": "2026-12-19T23:00:00",
-      "strEvent": "Once Caldas vs América de Cali",
-      "strSport": "Soccer",
-      "strLeague": "Copa Colombia",
-      "strLeagueBadge": "/api/img.php?p=485770b474b8cffb04a6caf275b5951b.png",
-      "strHomeTeam": "Once Caldas",
-      "strAwayTeam": "América de Cali",
-      "intHomeScore": "1",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-19",
-      "strTime": "23:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=3f996f96789d41e99edb72d3faea156a.png",
-      "strAwayTeamBadge": "/api/img.php?p=faf770c893fe1dbbbfd54858b886c16b.png",
-      "strThumb": "",
-      "strStatus": "P",
-      "featured": false,
-      "strProgress": "90+2",
-      "epg_added": [
-        "153",
-        "s_1795141166_4a0fd6",
-        "s_1794789198_9ca476"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Win Sports +",
-          "url": "https://liveon1.li/sonic/index.php?a=503382688",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 153,
-          "name": "WIN + Colombia",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=4218",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2649304",
-      "strTimestamp": "2026-12-19T23:00:00",
-      "strEvent": "Belgrano vs River Plate",
-      "strSport": "Soccer",
-      "strLeague": "Argentinian Trofeo de Campeones",
-      "strLeagueBadge": "/api/img.php?p=7c274f300f4581e7349932e28804b5a6.png",
-      "strHomeTeam": "Belgrano",
-      "strAwayTeam": "River Plate",
+      "idEvent": "2620642",
+      "strTimestamp": "2026-12-23T08:15:00",
+      "strEvent": "Adelaide Strikers vs Sydney Thunder",
+      "strSport": "Cricket",
+      "strLeague": "Australian Big Bash League",
+      "strLeagueBadge": "/api/img.php?p=cddf3ac4b659aa24d236909cc7328548.png",
+      "strHomeTeam": "Adelaide Strikers",
+      "strAwayTeam": "Sydney Thunder",
       "intHomeScore": null,
       "intAwayScore": null,
-      "dateEvent": "2026-12-19",
-      "strTime": "23:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=6abffa05731a09649c8bb6a1eea7aac5.png",
-      "strAwayTeamBadge": "/api/img.php?p=d3bd06cc20aecd18f6bbfdab94390515.png",
-      "strThumb": "",
-      "strStatus": "TBD",
+      "dateEvent": "2026-12-23",
+      "strTime": "08:15:00",
+      "strHomeTeamBadge": "/api/img.php?p=38e2ae72e838665e8bf6b62a2a0ab3ea.png",
+      "strAwayTeamBadge": "/api/img.php?p=3dccb09c2d8662525ab4bc40d6940383.png",
+      "strThumb": "/api/img.php?p=bb2bd4d048f107fbd084f62628fefa73.jpg",
+      "strStatus": "",
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "s_1795122996_aefa50",
-        "s_1795130220_beb6ad",
-        "105",
-        "144",
-        "174",
-        "101",
-        "131",
-        "194",
-        "s_1794000282_6acf9b",
-        "s_1797523889_d98b4f"
+        "324"
       ],
       "streams": [
         {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
+          "tier": "other",
+          "channel_id": 324,
+          "name": "Sky Sports Main Event",
+          "url": "https://asiria.is/skymain.php",
+          "language": "GB",
           "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
           "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Chile",
-          "url": "https://liveon1.li/sonic/index.php?a=1753413272",
-          "language": "CL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2602081",
+      "strTimestamp": "2026-12-24T01:00:00",
+      "strEvent": "Memphis Grizzlies vs Toronto Raptors",
+      "strSport": "Basketball",
+      "strLeague": "NBA",
+      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
+      "strHomeTeam": "Memphis Grizzlies",
+      "strAwayTeam": "Toronto Raptors",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-24",
+      "strTime": "01:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=76147dcb25d061203879720c727dc251.png",
+      "strAwayTeamBadge": "/api/img.php?p=230c423c7b4e6db40197a50d154e4b16.png",
+      "strThumb": "/api/img.php?p=9500a02aeed265a391d36345f80b45d3.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "178",
+        "181"
+      ],
+      "streams": [
         {
           "tier": "owner",
-          "channel_id": 101,
-          "name": "Arena Sports 3 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_3",
-          "language": "HR",
+          "channel_id": 178,
+          "name": "TSN 1 Canadá",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26",
+          "language": "CA",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -8114,58 +7987,10 @@
         },
         {
           "tier": "owner",
-          "channel_id": 105,
-          "name": "DSports 1 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal2_2",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 131,
-          "name": "Movistar Liga de Campeones",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal49_15",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 144,
-          "name": "DSports 1 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal2_2",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 174,
-          "name": "Premier Sports 2 Irlanda",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal1_3_2",
-          "language": "IE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 194,
-          "name": "P6 Movistar Campeones 1",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a6",
-          "language": "ES",
+          "channel_id": 181,
+          "name": "TSN 4 Canadá",
+          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26_4",
+          "language": "CA",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -8173,7 +7998,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "live"
+      "eventState": "scheduled"
     },
     {
       "idEvent": "2494161",
@@ -8211,66 +8036,74 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2649739",
-      "strTimestamp": "2026-12-20T00:30:00",
-      "strEvent": "Miami (FL) vs Texas Tech",
-      "strSport": "American Football",
-      "strLeague": "NCAA Division 1 Football",
-      "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
-      "strHomeTeam": "Miami (FL)",
-      "strAwayTeam": "Texas Tech",
+      "idEvent": "2501517",
+      "strTimestamp": "2026-12-26T12:30:00",
+      "strEvent": "Sheffield United vs Middlesbrough",
+      "strSport": "Soccer",
+      "strLeague": "English League Championship",
+      "strLeagueBadge": "/api/img.php?p=d5b4338a3383eddc2041c19e95b215d6.png",
+      "strHomeTeam": "Sheffield United",
+      "strAwayTeam": "Middlesbrough",
       "intHomeScore": null,
       "intAwayScore": null,
-      "dateEvent": "2026-12-20",
-      "strTime": "00:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=b1b62caa0bb26121b11438b3aff4644d.png",
-      "strAwayTeamBadge": "/api/img.php?p=2be3bae8cf2f1a59f79847c2a7489336.png",
-      "strThumb": "",
-      "strStatus": "",
+      "dateEvent": "2026-12-26",
+      "strTime": "12:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=8a5eba10bfe3fe6b744828e2f0133ca2.png",
+      "strAwayTeamBadge": "/api/img.php?p=7f3c75507174bc843507512afb278ec4.png",
+      "strThumb": "/api/img.php?p=3f886475a3d4c91f1efe9a16071a8171.jpg",
+      "strStatus": "NS",
       "featured": false,
       "strProgress": "",
-      "epg_added": [
-        "s_1794795126_ad29ff",
-        "119",
-        "s_1793928769_db2d59"
-      ],
       "streams": [
         {
-          "tier": "admin",
-          "name": "ESPN Mexico",
-          "url": "https://liveon1.li/sonic/index.php?a=1881181403",
-          "language": "MX",
+          "tier": "other",
+          "channel_id": 323,
+          "name": "Sky Sports Football",
+          "url": "https://asiria.is/skyfootball.php",
+          "language": "GB",
           "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 4 Argentina",
-          "url": "https://liveon1.li/sonic/index.php?a=1021062630",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 119,
-          "name": "ESPN 4 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=4",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         }
       ],
-      "eventState": "live"
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2494165",
+      "strTimestamp": "2026-12-27T19:00:00",
+      "strEvent": "Crystal Palace vs Arsenal",
+      "strSport": "Soccer",
+      "strLeague": "English Premier League",
+      "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
+      "strHomeTeam": "Crystal Palace",
+      "strAwayTeam": "Arsenal",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-27",
+      "strTime": "19:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=b45a5d3d1fe55608bbe619706e226a8a.png",
+      "strAwayTeamBadge": "/api/img.php?p=b84dd6c0277c7ce98bff27b42011b0cb.png",
+      "strThumb": "/api/img.php?p=0e158b0b842f54bf1b9ab446d60ee396.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "streams": [
+        {
+          "tier": "other",
+          "channel_id": 324,
+          "name": "Sky Sports Main Event",
+          "url": "https://asiria.is/skymain.php",
+          "language": "GB",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
     },
     {
       "idEvent": "2649741",
@@ -8359,106 +8192,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2649889",
-      "strTimestamp": "2026-12-19T17:00:00",
-      "strEvent": "Tennessee vs Iowa",
-      "strSport": "American Football",
-      "strLeague": "NCAA Division 1 Football",
-      "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
-      "strHomeTeam": "Tennessee",
-      "strAwayTeam": "Iowa",
-      "intHomeScore": "24",
-      "intAwayScore": "25",
-      "dateEvent": "2026-12-19",
-      "strTime": "17:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=fdbb3e50795553887741ca6d0d116232.png",
-      "strAwayTeamBadge": "/api/img.php?p=315dd220542ff82ea8c934db6d4196f1.png",
-      "strThumb": "/api/img.php?p=ac05a54ba41989f3b02f04f9008069c2.jpg",
-      "strStatus": "FT",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "s_1794795126_ad29ff",
-        "s_1795123387_5b0a90",
-        "178",
-        "181",
-        "347"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN Mexico",
-          "url": "https://liveon1.li/sonic/index.php?a=1881181403",
-          "language": "MX",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 7 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=334878138",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 178,
-          "name": "TSN 1 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 181,
-          "name": "TSN 4 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal26_4",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 222,
-          "name": "P19 Movistar Deportes 1",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a19",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 347,
-          "name": "ESPN USA",
-          "url": "https://asiria.is/espn.php",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "finished"
-    },
-    {
       "idEvent": "2649891",
       "strTimestamp": "2026-12-21T16:00:00",
       "strEvent": "Middle Tennessee vs Appalachian State",
@@ -8516,7 +8249,8 @@
       "strProgress": "",
       "epg_added": [
         "178",
-        "182"
+        "182",
+        "347"
       ],
       "streams": [
         {
@@ -8540,6 +8274,18 @@
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "other",
+          "channel_id": 347,
+          "name": "ESPN USA",
+          "url": "https://asiria.is/espn.php",
+          "language": "US",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         }
@@ -8566,9 +8312,22 @@
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "182"
+        "182",
+        "347",
+        "s_1794795126_ad29ff"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN Mexico",
+          "url": "https://liveon1.li/sonic/index.php?a=1881181403",
+          "language": "MX",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 182,
@@ -8580,51 +8339,53 @@
           "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
+        },
+        {
+          "tier": "other",
+          "channel_id": 347,
+          "name": "ESPN USA",
+          "url": "https://asiria.is/espn.php",
+          "language": "US",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
+          "owner_rank": 1,
+          "priority": "normal"
         }
       ],
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1797556601_27da8fad",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
+      "idEvent": "2653249",
+      "strTimestamp": "2026-12-22T22:00:00",
+      "strEvent": "Georgia Southern vs Toledo",
+      "strSport": "American Football",
+      "strLeague": "NCAA Division 1 Football",
+      "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
+      "strHomeTeam": "Georgia Southern",
+      "strAwayTeam": "Toledo",
       "intHomeScore": null,
       "intAwayScore": null,
+      "dateEvent": "2026-12-22",
+      "strTime": "22:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=be138419902020759cf21deb147f8cae.png",
+      "strAwayTeamBadge": "/api/img.php?p=3a3c87fe784ba8faafc67d2f55c729bb.png",
       "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
+      "strStatus": "NS",
       "featured": false,
-      "strEvent": "Adrián Curiel vs Pedro Guevara",
-      "strLeague": "Boxeo",
-      "strSport": "Fighting",
-      "dateEvent": "2026-12-20",
-      "strTime": "02:00:00",
-      "strTimestamp": "2026-12-20T02:00:00",
-      "strEndTimestamp": "2026-12-20T05:30:00",
+      "strProgress": "",
+      "epg_added": [
+        "s_1794795126_ad29ff"
+      ],
       "streams": [
         {
           "tier": "admin",
-          "name": "ESPN 2 Argentina",
-          "url": "https://liveon1.li/sonic/index.php?a=1295610453",
-          "language": "AR",
+          "name": "ESPN Mexico",
+          "url": "https://liveon1.li/sonic/index.php?a=1881181403",
+          "language": "MX",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 2 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=2",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "first"
         }
@@ -8661,53 +8422,6 @@
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "m_1797556639_76280a3f",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Baldwin-Wallace vs Cortland",
-      "strLeague": "Fútbol Americano Universitario",
-      "strSport": "American Football",
-      "dateEvent": "2026-12-20",
-      "strTime": "05:00:00",
-      "strTimestamp": "2026-12-20T05:00:00",
-      "strEndTimestamp": "2026-12-20T07:55:00",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 4 Argentina",
-          "url": "https://liveon1.li/sonic/index.php?a=1021062630",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 4 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=4",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "first"
         }
@@ -8786,179 +8500,6 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2654175",
-      "strTimestamp": "2026-12-19T22:30:00",
-      "strEvent": "Belgrano vs River Plate",
-      "strSport": "Soccer",
-      "strLeague": "Argentinian Trofeo de Campeones",
-      "strLeagueBadge": "/api/img.php?p=7c274f300f4581e7349932e28804b5a6.png",
-      "strHomeTeam": "Belgrano",
-      "strAwayTeam": "River Plate",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-19",
-      "strTime": "22:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=6abffa05731a09649c8bb6a1eea7aac5.png",
-      "strAwayTeamBadge": "/api/img.php?p=d3bd06cc20aecd18f6bbfdab94390515.png",
-      "strThumb": "",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "101",
-        "105",
-        "131",
-        "144",
-        "174",
-        "194",
-        "s_1794000282_6acf9b",
-        "s_1795122996_aefa50",
-        "s_1795130220_beb6ad",
-        "s_1797523889_d98b4f"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Chile",
-          "url": "https://liveon1.li/sonic/index.php?a=1753413272",
-          "language": "CL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "DirecTV Sports Uruguay",
-          "url": "https://liveon1.li/sonic/index.php?a=461019908",
-          "language": "UY",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "name": "Sportdigital Fussball",
-          "url": "https://liveon1.li/sonic/index.php?a=186985143",
-          "language": "DE",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 101,
-          "name": "Arena Sports 3 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal4_3",
-          "language": "HR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 131,
-          "name": "Movistar Liga de Campeones",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal49_15",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 136,
-          "name": "Vamos ES",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal61_2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 174,
-          "name": "Premier Sports 2 Irlanda",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal1_3_2",
-          "language": "IE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 187,
-          "name": "SportsDigital Fussball Alemania",
-          "url": "https://freematchs26.blogspot.com/p/c.html?id=canal41",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 194,
-          "name": "P6 Movistar Campeones 1",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a6",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 197,
-          "name": "P9 Vamos",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a9",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
     },
     {
       "idEvent": "2654285",
@@ -9134,7 +8675,48 @@
         }
       ],
       "eventState": "scheduled"
+    },
+    {
+      "idEvent": "m_1797781500_08ed2b5f",
+      "strEvent": "Al-Nassr vs Al-Kholood",
+      "strLeague": "Saudi-Arabian Pro League",
+      "strSport": "Soccer",
+      "dateEvent": "2026-12-20",
+      "strTime": "15:45:00",
+      "strTimestamp": "2026-12-20T15:45:00",
+      "strEndTimestamp": "2026-12-20T18:00:00",
+      "strHomeTeam": "",
+      "strAwayTeam": "",
+      "strStatus": "NS",
+      "strProgress": "",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "strThumb": "",
+      "strLeagueBadge": "",
+      "strHomeTeamBadge": "",
+      "strAwayTeamBadge": "",
+      "manual": true,
+      "epg_created": true,
+      "epg_key": "api|136022|149112|20261220",
+      "featured": false,
+      "epg_added": [
+        "s_1797523529_9ad74e"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "Band Sports",
+          "url": "https://liveon1.li/sonic/index.php?a=820471978",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
     }
   ],
-  "count": 112
+  "count": 109
 }

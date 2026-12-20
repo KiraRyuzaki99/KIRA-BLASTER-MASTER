@@ -45,18 +45,6 @@
     ]
   },
   {
-    "title": "Genoa Udinese",
-    "category": "Genoa",
-    "logo": "https://cdn.img4every1.org/team/genoa/logo.webp",
-    "start_iso": "2026-12-20T17:00:00.000Z",
-    "end_iso": "2026-12-20T19:10:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/genoa-vs-udinese",
-    "servers": []
-  },
-  {
     "title": "NFL Redzone NFL",
     "category": "NFL Redzone",
     "logo": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
@@ -67,52 +55,6 @@
     "status": "live",
     "event_url": "https://www.footystreams.pk/events/nfl-redzone",
     "servers": []
-  },
-  {
-    "title": "Elche CF Deportivo Alavés",
-    "category": "Elche CF",
-    "logo": "https://cdn.img4every1.org/team/elche-cf/logo.webp",
-    "start_iso": "2026-12-20T17:30:00.000Z",
-    "end_iso": "2026-12-20T19:40:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/elche-vs-alaves",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/elche-vs-alaves/4782",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Getafe Levante",
-    "category": "Getafe",
-    "logo": "https://cdn.img4every1.org/team/getafe/logo.webp",
-    "start_iso": "2026-12-20T17:30:00.000Z",
-    "end_iso": "2026-12-20T19:40:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/getafe-vs-levante",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/getafe-vs-levante/4781",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
   },
   {
     "title": "Estrela Maritimo",
@@ -242,7 +184,7 @@
     "end_iso": "2026-12-20T21:55:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "21:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/napoli-vs-atalanta",
     "servers": []
   },

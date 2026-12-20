@@ -10,63 +10,45 @@
         "url": "https://streamixsports.blogspot.com/p/ch6.html"
       }
     ],
-    "resolved_at": "2026-12-19T23:04:17.445117+00:00",
+    "resolved_at": "2026-12-20T01:04:18.051834+00:00",
     "ready_hint": true
-  },
-  "https://sportshaze.link/watch-1480-ncaab-boise-state-broncos-texas-longhorns-1/": {
-    "home": "Texas Longhorns",
-    "away": "Boise State Broncos",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1481-ncaab-south-dakota-coyotes-south-dakota-state-jackrabbits-1/": {
-    "home": "South Dakota State Jackrabbits",
-    "away": "South Dakota Coyotes",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1486-hockey-utah-mammoth-edmonton-oilers-1/": {
-    "home": "Edmonton Oilers",
-    "away": "Utah Mammoth",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
   },
   "https://sportshaze.link/watch-1476-basketball-orlando-magic-atlanta-hawks-1/": {
     "home": "Atlanta Hawks",
     "away": "Orlando Magic",
-    "league": "Basketball",
-    "time": "01:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [
       {
         "server": "link",
         "url": "https://streamixsports.blogspot.com/p/ch7.html"
       }
     ],
-    "resolved_at": "2026-12-19T23:04:17.445173+00:00",
+    "resolved_at": "2026-12-20T01:04:18.051864+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1477-basketball-chicago-bulls-dallas-mavericks-1/": {
     "home": "Dallas Mavericks",
     "away": "Chicago Bulls",
-    "league": "Basketball",
-    "time": "02:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [
       {
         "server": "link",
         "url": "https://streamixsports.blogspot.com/p/ch8.html"
       }
     ],
-    "resolved_at": "2026-12-19T23:04:17.445178+00:00",
+    "resolved_at": "2026-12-20T01:04:18.051869+00:00",
     "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1482-ncaab-texas-tech-red-raiders-miami-hurricanes-1/": {
+    "home": "Miami Hurricanes",
+    "away": "Texas Tech Red Raiders",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
   },
   "https://sportshaze.link/watch-1478-basketball-los-angeles-lakers-denver-nuggets-1/": {
     "home": "Denver Nuggets",
@@ -79,23 +61,14 @@
         "url": "https://streamixsports.blogspot.com/p/ch8.html"
       }
     ],
-    "resolved_at": "2026-12-19T23:04:17.445181+00:00",
+    "resolved_at": "2026-12-20T01:04:18.051876+00:00",
     "ready_hint": true
-  },
-  "https://sportshaze.link/watch-1482-ncaab-texas-tech-red-raiders-miami-hurricanes-1/": {
-    "home": "Miami Hurricanes",
-    "away": "Texas Tech Red Raiders",
-    "league": "CFB",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
   },
   "https://sportshaze.link/watch-1483-ncaab-stephen-f-austin-lumberjacks-montana-state-bobcats-1/": {
     "home": "Montana State Bobcats",
     "away": "Stephen F. Austin Lumberjacks",
     "league": "CFB",
-    "time": "02:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -109,11 +82,29 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1480-ncaab-boise-state-broncos-texas-longhorns-1/": {
+    "home": "Texas Longhorns",
+    "away": "Boise State Broncos",
+    "league": "CFB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1481-ncaab-south-dakota-coyotes-south-dakota-state-jackrabbits-1/": {
+    "home": "South Dakota State Jackrabbits",
+    "away": "South Dakota Coyotes",
+    "league": "CFB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1487-hockey-tampa-bay-lightning-toronto-maple-leafs-1/": {
     "home": "Toronto Maple Leafs",
     "away": "Tampa Bay Lightning",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -122,7 +113,7 @@
     "home": "Washington Capitals",
     "away": "St. Louis Blues",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -131,7 +122,7 @@
     "home": "Columbus Blue Jackets",
     "away": "Los Angeles Kings",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -140,7 +131,7 @@
     "home": "Minnesota Wild",
     "away": "Montreal Canadiens",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -149,7 +140,7 @@
     "home": "Winnipeg Jets",
     "away": "Dallas Stars",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -181,28 +172,10 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1495-ncaab-quinnipiac-bobcats-ucla-bruins-1/": {
-    "home": "UCLA Bruins",
-    "away": "Quinnipiac Bobcats",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1496-ncaab-jacksonville-dolphins-usc-trojans-1/": {
-    "home": "USC Trojans",
-    "away": "Jacksonville Dolphins",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1497-ncaab-gonzaga-bulldogs-michigan-state-spartans-1/": {
-    "home": "Michigan State Spartans",
-    "away": "Gonzaga Bulldogs",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1486-hockey-utah-mammoth-edmonton-oilers-1/": {
+    "home": "Edmonton Oilers",
+    "away": "Utah Mammoth",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -212,7 +185,7 @@
     "home": "Arizona Wildcats",
     "away": "Arkansas Razorbacks",
     "league": "NCAAB",
-    "time": "00:30",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -221,7 +194,7 @@
     "home": "Ole Miss Rebels",
     "away": "NC State Wolfpack",
     "league": "NCAAB",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -271,18 +244,45 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1503-nfl-seattle-seahawks-philadelphia-eagles-1/": {
-    "home": "Philadelphia Eagles",
-    "away": "Seattle Seahawks",
-    "league": "NFL",
+  "https://sportshaze.link/watch-1495-ncaab-quinnipiac-bobcats-ucla-bruins-1/": {
+    "home": "UCLA Bruins",
+    "away": "Quinnipiac Bobcats",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1496-ncaab-jacksonville-dolphins-usc-trojans-1/": {
+    "home": "USC Trojans",
+    "away": "Jacksonville Dolphins",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1497-ncaab-gonzaga-bulldogs-michigan-state-spartans-1/": {
+    "home": "Michigan State Spartans",
+    "away": "Gonzaga Bulldogs",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1520-boxing-anthony-cacace-nick-ball-1/": {
+    "home": "Nick Ball",
+    "away": "Anthony Cacace",
+    "league": "Boxing",
     "time": "",
     "servers": [
       {
         "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch9.html"
+        "url": "https://streamixsports.blogspot.com/p/ch5.html"
       }
     ],
-    "resolved_at": "2026-12-19T23:04:17.445207+00:00",
+    "resolved_at": "2026-12-20T01:04:18.051908+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1504-nfl-chicago-bears-buffalo-bills-1/": {
@@ -296,22 +296,17 @@
         "url": "https://streamixsports.blogspot.com/p/ch10.html"
       }
     ],
-    "resolved_at": "2026-12-19T23:04:17.445210+00:00",
+    "resolved_at": "2026-12-20T01:04:18.051911+00:00",
     "ready_hint": true
   },
-  "https://sportshaze.link/watch-1520-boxing-anthony-cacace-nick-ball-1/": {
-    "home": "Nick Ball",
-    "away": "Anthony Cacace",
-    "league": "Boxing",
+  "https://sportshaze.link/watch-1503-nfl-seattle-seahawks-philadelphia-eagles-1/": {
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "league": "NFL",
     "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch5.html"
-      }
-    ],
-    "resolved_at": "2026-12-19T23:04:17.445213+00:00",
-    "ready_hint": true
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
   },
   "https://sportshaze.link/watch-1397-serie-a-parma-sassuolo-1/": {
     "home": "Sassuolo",

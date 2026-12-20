@@ -45,109 +45,6 @@
     ]
   },
   {
-    "title": "Bristol Bears Harlequins",
-    "category": "Bristol Bears",
-    "logo": "https://cdn.img4every1.org/team/bristol-bears/logo.webp",
-    "start_iso": "2026-12-20T15:00:00.000Z",
-    "end_iso": "2026-12-20T17:15:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "17:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/bristol-bears-vs-harlequins",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/bristol-bears-vs-harlequins/4771",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Atlético Madrid Celta de Vigo",
-    "category": "Atlético Madrid",
-    "logo": "https://cdn.img4every1.org/team/atletico-madrid/logo.webp",
-    "start_iso": "2026-12-20T15:15:00.000Z",
-    "end_iso": "2026-12-20T17:25:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "17:15",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/atletico-madrid-vs-celta-vigo",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/atletico-madrid-vs-celta-vigo/4780",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Nacional de Madeira Moreirense",
-    "category": "Nacional de Madeira",
-    "logo": "https://cdn.img4every1.org/team/nacional-de-madeira/logo.webp",
-    "start_iso": "2026-12-20T15:30:00.000Z",
-    "end_iso": "2026-12-20T17:40:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "17:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/nacional-vs-moreirense",
-    "servers": []
-  },
-  {
-    "title": "Arsenal Manchester United",
-    "category": "Arsenal",
-    "logo": "https://cdn.img4every1.org/team/arsenal/logo.webp",
-    "start_iso": "2026-12-20T16:30:00.000Z",
-    "end_iso": "2026-12-20T18:40:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "18:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/arsenal-vs-manchester-united",
-    "servers": [
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/arsenal-vs-manchester-united/4778",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      },
-      {
-        "label": "English",
-        "url": "https://playeraio.top/alpha/arsenal-vs-manchester-united/4779",
-        "meta": {
-          "mobile": "Yes",
-          "quality": "720p",
-          "ads": "2",
-          "language": "English"
-        }
-      }
-    ]
-  },
-  {
-    "title": "Union Berlin Hoffenheim",
-    "category": "Union Berlin",
-    "logo": "https://cdn.img4every1.org/team/union-berlin/logo.webp",
-    "start_iso": "2026-12-20T16:30:00.000Z",
-    "end_iso": "2026-12-20T18:40:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "18:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/union-berlin-vs-hoffenheim",
-    "servers": []
-  },
-  {
     "title": "Genoa Udinese",
     "category": "Genoa",
     "logo": "https://cdn.img4every1.org/team/genoa/logo.webp",
@@ -167,7 +64,7 @@
     "end_iso": "2026-12-21T01:00:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/nfl-redzone",
     "servers": []
   },
@@ -179,7 +76,7 @@
     "end_iso": "2026-12-20T19:40:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/elche-vs-alaves",
     "servers": [
       {
@@ -202,7 +99,7 @@
     "end_iso": "2026-12-20T19:40:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/getafe-vs-levante",
     "servers": [
       {
@@ -218,6 +115,18 @@
     ]
   },
   {
+    "title": "Estrela Maritimo",
+    "category": "Estrela",
+    "logo": "https://cdn.img4every1.org/team/estrela/logo.webp",
+    "start_iso": "2026-12-20T18:00:00.000Z",
+    "end_iso": "2026-12-20T20:10:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "20:00",
+    "status": "live",
+    "event_url": "https://www.footystreams.pk/events/estrela-vs-maritimo",
+    "servers": []
+  },
+  {
     "title": "Tampa Bay Buccaneers New Orleans Saints",
     "category": "Tampa Bay Buccaneers",
     "logo": "https://cdn.img4every1.org/team/tampa-bay-buccaneers/logo.webp",
@@ -225,7 +134,7 @@
     "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/tampa-bay-buccaneers-vs-new-orleans-saints",
     "servers": []
   },
@@ -237,7 +146,7 @@
     "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/washington-commanders-vs-atlanta-falcons",
     "servers": []
   },
@@ -249,7 +158,7 @@
     "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/tennessee-titans-vs-indianapolis-colts",
     "servers": []
   },
@@ -261,7 +170,7 @@
     "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/carolina-panthers-vs-cincinnati-bengals",
     "servers": []
   },
@@ -273,7 +182,7 @@
     "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/green-bay-packers-vs-miami-dolphins",
     "servers": []
   },
@@ -285,7 +194,7 @@
     "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/pittsburgh-steelers-vs-baltimore-ravens",
     "servers": []
   },
@@ -297,20 +206,20 @@
     "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/new-york-giants-vs-cleveland-browns",
     "servers": []
   },
   {
-    "title": "Estrela Maritimo",
-    "category": "Estrela",
-    "logo": "https://cdn.img4every1.org/team/estrela/logo.webp",
+    "title": "Houston Texans Jacksonville Jaguars",
+    "category": "Houston Texans",
+    "logo": "https://cdn.img4every1.org/team/houston-texans/logo.webp",
     "start_iso": "2026-12-20T18:00:00.000Z",
-    "end_iso": "2026-12-20T20:10:00.000Z",
+    "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/estrela-vs-maritimo",
+    "status": "live",
+    "event_url": "https://www.footystreams.pk/events/houston-texans-vs-jacksonville-jaguars",
     "servers": []
   },
   {
@@ -321,7 +230,7 @@
     "end_iso": "2026-12-20T20:40:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/schalke-04-vs-borussia-mgladbach",
     "servers": []
   },
@@ -383,18 +292,6 @@
     "servers": []
   },
   {
-    "title": "Santa Clara Vitória Guimarães",
-    "category": "Santa Clara",
-    "logo": "https://cdn.img4every1.org/team/santa-clara/logo.webp",
-    "start_iso": "2026-12-20T20:30:00.000Z",
-    "end_iso": "2026-12-20T22:40:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "22:30",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/santa-clara-vs-vitoria-guimaraes",
-    "servers": []
-  },
-  {
     "title": "Houston Rockets Toronto Raptors",
     "category": "Houston Rockets",
     "logo": "https://cdn.img4every1.org/team/houston-rockets/logo.webp",
@@ -407,6 +304,18 @@
     "servers": []
   },
   {
+    "title": "Santa Clara Vitória Guimarães",
+    "category": "Santa Clara",
+    "logo": "https://cdn.img4every1.org/team/santa-clara/logo.webp",
+    "start_iso": "2026-12-20T20:30:00.000Z",
+    "end_iso": "2026-12-20T22:40:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "22:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/santa-clara-vs-vitoria-guimaraes",
+    "servers": []
+  },
+  {
     "title": "Phoenix Suns Memphis Grizzlies",
     "category": "Phoenix Suns",
     "logo": "https://cdn.img4every1.org/team/phoenix-suns/logo.webp",
@@ -416,6 +325,42 @@
     "time": "23:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/phoenix-suns-vs-memphis-grizzlies",
+    "servers": []
+  },
+  {
+    "title": "New York Jets Arizona Cardinals",
+    "category": "New York Jets",
+    "logo": "https://cdn.img4every1.org/team/new-york-jets/logo.webp",
+    "start_iso": "2026-12-20T21:05:00.000Z",
+    "end_iso": "2026-12-21T00:15:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "23:05",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/new-york-jets-vs-arizona-cardinals",
+    "servers": []
+  },
+  {
+    "title": "Los Angeles Rams Dallas Cowboys",
+    "category": "Los Angeles Rams",
+    "logo": "https://cdn.img4every1.org/team/los-angeles-rams/logo.webp",
+    "start_iso": "2026-12-20T21:25:00.000Z",
+    "end_iso": "2026-12-21T00:35:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "23:25",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/los-angeles-rams-vs-dallas-cowboys",
+    "servers": []
+  },
+  {
+    "title": "Las Vegas Raiders Denver Broncos",
+    "category": "Las Vegas Raiders",
+    "logo": "https://cdn.img4every1.org/team/las-vegas-raiders/logo.webp",
+    "start_iso": "2026-12-20T21:25:00.000Z",
+    "end_iso": "2026-12-21T00:35:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "23:25",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/las-vegas-raiders-vs-denver-broncos",
     "servers": []
   },
   {
@@ -479,6 +424,18 @@
     "servers": []
   },
   {
+    "title": "Minnesota Vikings Detroit Lions",
+    "category": "Minnesota Vikings",
+    "logo": "https://cdn.img4every1.org/team/minnesota-vikings/logo.webp",
+    "start_iso": "2026-12-21T01:20:00.000Z",
+    "end_iso": "2026-12-21T04:30:00.000Z",
+    "date": "Monday, 21 December 2026",
+    "time": "03:20",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/minnesota-vikings-vs-detroit-lions",
+    "servers": []
+  },
+  {
     "title": "Rio Ave Benfica",
     "category": "Rio Ave",
     "logo": "https://cdn.img4every1.org/team/rio-ave/logo.webp",
@@ -524,6 +481,18 @@
     "time": "22:45",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/porto-vs-famalicao",
+    "servers": []
+  },
+  {
+    "title": "Kansas City Chiefs New England Patriots",
+    "category": "Kansas City Chiefs",
+    "logo": "https://cdn.img4every1.org/team/kansas-city-chiefs/logo.webp",
+    "start_iso": "2026-12-22T01:15:00.000Z",
+    "end_iso": "2026-12-22T04:25:00.000Z",
+    "date": "Tuesday, 22 December 2026",
+    "time": "03:15",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/kansas-city-chiefs-vs-new-england-patriots",
     "servers": []
   }
 ]

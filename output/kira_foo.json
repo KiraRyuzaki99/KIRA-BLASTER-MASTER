@@ -45,42 +45,6 @@
     ]
   },
   {
-    "title": "Devin Haney Liam Paro",
-    "category": "Devin Haney",
-    "logo": "https://cdn.img4every1.org/league/boxing-streams/logo.webp",
-    "start_iso": "2026-12-19T20:00:00.000Z",
-    "end_iso": "2026-12-20T01:30:00.000Z",
-    "date": "Saturday, 19 December 2026",
-    "time": "22:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/devin-haney-vs-liam-paro",
-    "servers": []
-  },
-  {
-    "title": "Philadelphia Eagles Seattle Seahawks",
-    "category": "Philadelphia Eagles",
-    "logo": "https://cdn.img4every1.org/team/philadelphia-eagles/logo.webp",
-    "start_iso": "2026-12-19T22:00:00.000Z",
-    "end_iso": "2026-12-20T01:10:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "00:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/philadelphia-eagles-vs-seattle-seahawks",
-    "servers": []
-  },
-  {
-    "title": "Atlanta Hawks Orlando Magic",
-    "category": "Atlanta Hawks",
-    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
-    "start_iso": "2026-12-20T00:00:00.000Z",
-    "end_iso": "2026-12-20T02:35:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/atlanta-hawks-vs-orlando-magic",
-    "servers": []
-  },
-  {
     "title": "Chicago Bulls Dallas Mavericks",
     "category": "Chicago Bulls",
     "logo": "https://cdn.img4every1.org/team/chicago-bulls/logo.webp",
@@ -100,7 +64,7 @@
     "end_iso": "2026-12-20T04:30:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "03:20",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/buffalo-bills-vs-chicago-bears",
     "servers": []
   },
@@ -112,7 +76,7 @@
     "end_iso": "2026-12-20T04:35:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "04:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/los-angeles-lakers-vs-denver-nuggets",
     "servers": []
   },
@@ -210,7 +174,18 @@
     "time": "17:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/bristol-bears-vs-harlequins",
-    "servers": []
+    "servers": [
+      {
+        "label": "English",
+        "url": "https://playeraio.top/alpha/bristol-bears-vs-harlequins/4771",
+        "meta": {
+          "mobile": "Yes",
+          "quality": "720p",
+          "ads": "2",
+          "language": "English"
+        }
+      }
+    ]
   },
   {
     "title": "Atlético Madrid Celta de Vigo",
@@ -294,6 +269,18 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/getafe-vs-levante",
+    "servers": []
+  },
+  {
+    "title": "Estrela Maritimo",
+    "category": "Estrela",
+    "logo": "https://cdn.img4every1.org/team/estrela/logo.webp",
+    "start_iso": "2026-12-20T18:00:00.000Z",
+    "end_iso": "2026-12-20T20:10:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/estrela-vs-maritimo",
     "servers": []
   },
   {
@@ -381,15 +368,15 @@
     "servers": []
   },
   {
-    "title": "Estrela Maritimo",
-    "category": "Estrela",
-    "logo": "https://cdn.img4every1.org/team/estrela/logo.webp",
+    "title": "Houston Texans Jacksonville Jaguars",
+    "category": "Houston Texans",
+    "logo": "https://cdn.img4every1.org/team/houston-texans/logo.webp",
     "start_iso": "2026-12-20T18:00:00.000Z",
-    "end_iso": "2026-12-20T20:10:00.000Z",
+    "end_iso": "2026-12-20T21:10:00.000Z",
     "date": "Sunday, 20 December 2026",
     "time": "20:00",
     "status": "next",
-    "event_url": "https://www.footystreams.pk/events/estrela-vs-maritimo",
+    "event_url": "https://www.footystreams.pk/events/houston-texans-vs-jacksonville-jaguars",
     "servers": []
   },
   {
@@ -417,18 +404,6 @@
     "servers": []
   },
   {
-    "title": "Washington Wizards Brooklyn Nets",
-    "category": "Washington Wizards",
-    "logo": "https://cdn.img4every1.org/team/washington-wizards/logo.webp",
-    "start_iso": "2026-12-20T20:00:00.000Z",
-    "end_iso": "2026-12-20T22:35:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "22:00",
-    "status": "next",
-    "event_url": "https://www.footystreams.pk/events/washington-wizards-vs-brooklyn-nets",
-    "servers": []
-  },
-  {
     "title": "Real Madrid Deportivo La Coruña",
     "category": "Real Madrid",
     "logo": "https://cdn.img4every1.org/team/real-madrid/logo.webp",
@@ -441,15 +416,15 @@
     "servers": []
   },
   {
-    "title": "Houston Rockets Toronto Raptors",
-    "category": "Houston Rockets",
-    "logo": "https://cdn.img4every1.org/team/houston-rockets/logo.webp",
-    "start_iso": "2026-12-20T20:30:00.000Z",
-    "end_iso": "2026-12-20T23:05:00.000Z",
+    "title": "Washington Wizards Brooklyn Nets",
+    "category": "Washington Wizards",
+    "logo": "https://cdn.img4every1.org/team/washington-wizards/logo.webp",
+    "start_iso": "2026-12-20T20:00:00.000Z",
+    "end_iso": "2026-12-20T22:35:00.000Z",
     "date": "Sunday, 20 December 2026",
-    "time": "22:30",
+    "time": "22:00",
     "status": "next",
-    "event_url": "https://www.footystreams.pk/events/houston-rockets-vs-toronto-raptors",
+    "event_url": "https://www.footystreams.pk/events/washington-wizards-vs-brooklyn-nets",
     "servers": []
   },
   {
@@ -462,6 +437,18 @@
     "time": "22:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/santa-clara-vs-vitoria-guimaraes",
+    "servers": []
+  },
+  {
+    "title": "Houston Rockets Toronto Raptors",
+    "category": "Houston Rockets",
+    "logo": "https://cdn.img4every1.org/team/houston-rockets/logo.webp",
+    "start_iso": "2026-12-20T20:30:00.000Z",
+    "end_iso": "2026-12-20T23:05:00.000Z",
+    "date": "Sunday, 20 December 2026",
+    "time": "22:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/houston-rockets-vs-toronto-raptors",
     "servers": []
   },
   {
@@ -486,6 +473,54 @@
     "time": "01:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/utah-jazz-vs-cleveland-cavaliers",
+    "servers": []
+  },
+  {
+    "title": "Miami Heat Sacramento Kings",
+    "category": "Miami Heat",
+    "logo": "https://cdn.img4every1.org/team/miami-heat/logo.webp",
+    "start_iso": "2026-12-20T23:00:00.000Z",
+    "end_iso": "2026-12-21T01:35:00.000Z",
+    "date": "Monday, 21 December 2026",
+    "time": "01:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/miami-heat-vs-sacramento-kings",
+    "servers": []
+  },
+  {
+    "title": "San Antonio Spurs New Orleans Pelicans",
+    "category": "San Antonio Spurs",
+    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
+    "start_iso": "2026-12-21T00:00:00.000Z",
+    "end_iso": "2026-12-21T02:35:00.000Z",
+    "date": "Monday, 21 December 2026",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/san-antonio-spurs-vs-new-orleans-pelicans",
+    "servers": []
+  },
+  {
+    "title": "Atlanta Hawks Oklahoma City Thunder",
+    "category": "Atlanta Hawks",
+    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
+    "start_iso": "2026-12-21T00:00:00.000Z",
+    "end_iso": "2026-12-21T02:35:00.000Z",
+    "date": "Monday, 21 December 2026",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/atlanta-hawks-vs-oklahoma-city-thunder",
+    "servers": []
+  },
+  {
+    "title": "Boston Celtics Detroit Pistons",
+    "category": "Boston Celtics",
+    "logo": "https://cdn.img4every1.org/team/boston-celtics/logo.webp",
+    "start_iso": "2026-12-21T01:00:00.000Z",
+    "end_iso": "2026-12-21T03:35:00.000Z",
+    "date": "Monday, 21 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/boston-celtics-vs-detroit-pistons",
     "servers": []
   }
 ]

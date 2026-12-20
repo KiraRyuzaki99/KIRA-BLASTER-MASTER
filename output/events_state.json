@@ -1,32 +1,4 @@
 {
-  "https://sportshaze.link/watch-1475-basketball-portland-trail-blazers-charlotte-hornets-1/": {
-    "home": "Charlotte Hornets",
-    "away": "Portland Trail Blazers",
-    "league": "Unknown",
-    "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch6.html"
-      }
-    ],
-    "resolved_at": "2026-12-20T01:04:18.051834+00:00",
-    "ready_hint": true
-  },
-  "https://sportshaze.link/watch-1476-basketball-orlando-magic-atlanta-hawks-1/": {
-    "home": "Atlanta Hawks",
-    "away": "Orlando Magic",
-    "league": "Unknown",
-    "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch7.html"
-      }
-    ],
-    "resolved_at": "2026-12-20T01:04:18.051864+00:00",
-    "ready_hint": true
-  },
   "https://sportshaze.link/watch-1477-basketball-chicago-bulls-dallas-mavericks-1/": {
     "home": "Dallas Mavericks",
     "away": "Chicago Bulls",
@@ -38,7 +10,21 @@
         "url": "https://streamixsports.blogspot.com/p/ch8.html"
       }
     ],
-    "resolved_at": "2026-12-20T01:04:18.051869+00:00",
+    "resolved_at": "2026-12-20T03:04:18.996120+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1478-basketball-los-angeles-lakers-denver-nuggets-1/": {
+    "home": "Denver Nuggets",
+    "away": "Los Angeles Lakers",
+    "league": "Unknown",
+    "time": "",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch8.html"
+      }
+    ],
+    "resolved_at": "2026-12-20T03:04:18.996144+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1482-ncaab-texas-tech-red-raiders-miami-hurricanes-1/": {
@@ -50,24 +36,28 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1478-basketball-los-angeles-lakers-denver-nuggets-1/": {
-    "home": "Denver Nuggets",
-    "away": "Los Angeles Lakers",
-    "league": "Basketball",
-    "time": "03:00",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch8.html"
-      }
-    ],
-    "resolved_at": "2026-12-20T01:04:18.051876+00:00",
-    "ready_hint": true
-  },
   "https://sportshaze.link/watch-1483-ncaab-stephen-f-austin-lumberjacks-montana-state-bobcats-1/": {
     "home": "Montana State Bobcats",
     "away": "Stephen F. Austin Lumberjacks",
-    "league": "CFB",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1475-basketball-portland-trail-blazers-charlotte-hornets-1/": {
+    "home": "Charlotte Hornets",
+    "away": "Portland Trail Blazers",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1476-basketball-orlando-magic-atlanta-hawks-1/": {
+    "home": "Atlanta Hawks",
+    "away": "Orlando Magic",
+    "league": "Basketball",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -100,45 +90,9 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1487-hockey-tampa-bay-lightning-toronto-maple-leafs-1/": {
-    "home": "Toronto Maple Leafs",
-    "away": "Tampa Bay Lightning",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1488-hockey-st-louis-blues-washington-capitals-1/": {
-    "home": "Washington Capitals",
-    "away": "St. Louis Blues",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1489-hockey-los-angeles-kings-columbus-blue-jackets-1/": {
     "home": "Columbus Blue Jackets",
     "away": "Los Angeles Kings",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1490-hockey-montreal-canadiens-minnesota-wild-1/": {
-    "home": "Minnesota Wild",
-    "away": "Montreal Canadiens",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1491-hockey-dallas-stars-winnipeg-jets-1/": {
-    "home": "Winnipeg Jets",
-    "away": "Dallas Stars",
     "league": "Hockey",
     "time": "",
     "servers": [],
@@ -149,7 +103,7 @@
     "home": "Vancouver Canucks",
     "away": "San Jose Sharks",
     "league": "Hockey",
-    "time": "04:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -181,19 +135,37 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1498-ncaab-arkansas-razorbacks-arizona-wildcats-1/": {
-    "home": "Arizona Wildcats",
-    "away": "Arkansas Razorbacks",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1487-hockey-tampa-bay-lightning-toronto-maple-leafs-1/": {
+    "home": "Toronto Maple Leafs",
+    "away": "Tampa Bay Lightning",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1499-ncaab-nc-state-wolfpack-ole-miss-rebels-1/": {
-    "home": "Ole Miss Rebels",
-    "away": "NC State Wolfpack",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1488-hockey-st-louis-blues-washington-capitals-1/": {
+    "home": "Washington Capitals",
+    "away": "St. Louis Blues",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1490-hockey-montreal-canadiens-minnesota-wild-1/": {
+    "home": "Minnesota Wild",
+    "away": "Montreal Canadiens",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1491-hockey-dallas-stars-winnipeg-jets-1/": {
+    "home": "Winnipeg Jets",
+    "away": "Dallas Stars",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -203,7 +175,7 @@
     "home": "St. John's Red Storm",
     "away": "DePaul Blue Demons",
     "league": "NCAAB",
-    "time": "02:30",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -212,16 +184,16 @@
     "home": "Tulsa Golden Hurricane",
     "away": "Utah State Aggies",
     "league": "NCAAB",
-    "time": "02:30",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1502-ncaab-byu-cougars-san-diego-state-aztecs-1/": {
-    "home": "San Diego State Aztecs",
-    "away": "BYU Cougars",
+  "https://sportshaze.link/watch-1502-ncaab-san-diego-state-aztecs-byu-cougars-1/": {
+    "home": "BYU Cougars",
+    "away": "San Diego State Aztecs",
     "league": "NCAAB",
-    "time": "04:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -271,32 +243,36 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1520-boxing-anthony-cacace-nick-ball-1/": {
-    "home": "Nick Ball",
-    "away": "Anthony Cacace",
-    "league": "Boxing",
+  "https://sportshaze.link/watch-1498-ncaab-arkansas-razorbacks-arizona-wildcats-1/": {
+    "home": "Arizona Wildcats",
+    "away": "Arkansas Razorbacks",
+    "league": "NCAAB",
     "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch5.html"
-      }
-    ],
-    "resolved_at": "2026-12-20T01:04:18.051908+00:00",
-    "ready_hint": true
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1499-ncaab-nc-state-wolfpack-ole-miss-rebels-1/": {
+    "home": "Ole Miss Rebels",
+    "away": "NC State Wolfpack",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
   },
   "https://sportshaze.link/watch-1504-nfl-chicago-bears-buffalo-bills-1/": {
     "home": "Buffalo Bills",
     "away": "Chicago Bears",
     "league": "NFL",
-    "time": "02:20",
+    "time": "",
     "servers": [
       {
         "server": "link",
         "url": "https://streamixsports.blogspot.com/p/ch10.html"
       }
     ],
-    "resolved_at": "2026-12-20T01:04:18.051911+00:00",
+    "resolved_at": "2026-12-20T03:04:18.996179+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1503-nfl-seattle-seahawks-philadelphia-eagles-1/": {

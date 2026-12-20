@@ -1,9 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Football",04:00 - Cartaginés vs Alajuelense
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2429f0b2ba.m3u8&name=FUTV
-
 #EXTINF:-1 group-title="Football",10:00 - Adelaide United FC vs Newcastle Jets
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
 
@@ -13,8 +10,8 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F87
 #EXTINF:-1 group-title="Football",11:00 - AmaZulu vs Kruger United
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2a39136b28.m3u8&name=SuperSport%20PSL
 
-#EXTINF:-1 group-title="Football",12:00 - Ankara Demirspor vs İnegölspor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2429f0b2ba.m3u8&name=Tivibu%20Spor%201%20Turkey
+#EXTINF:-1 group-title="Football",12:30 - İstanbulspor vs Sivasspor
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fffa8cbfdc3.m3u8&name=TRT%20Spor%20Turkey
 
 #EXTINF:-1 group-title="Football",12:30 - İstanbulspor vs Sivasspor
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd29d844992.m3u8&name=beIN%20Sports%202%20Turkey
@@ -24,6 +21,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F77
 
 #EXTINF:-1 group-title="Football",12:30 - Genclerbirligi vs Çorum FK
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fee3a556d66.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",13:00 - Vizela vs Penafiel
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
 
 #EXTINF:-1 group-title="Football",13:00 - Vizela vs Penafiel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F37076f69d3.m3u8&name=Server%201
@@ -99,9 +99,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e
 
 #EXTINF:-1 group-title="Football",14:30 - Karşıyaka vs 1922 Akşehirspor
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F36d51eda59.m3u8&name=Tivibu%20Spor%202%20Turkey
-
-#EXTINF:-1 group-title="Football",14:30 - Sakaryaspor vs Fethiyespor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2429f0b2ba.m3u8&name=Tivibu%20Spor%201%20Turkey
 
 #EXTINF:-1 group-title="Football",14:30 - 1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb10a885d31.m3u8&name=Sky%20Sport%20Bundesliga%203
@@ -413,7 +410,7 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5a
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e9279ddc4.m3u8&name=Magenta%20Sport%20301
 
 #EXTINF:-1 group-title="Football",17:30 - C.D. Nacional vs Moreirense
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F82d4f0fc54.m3u8&name=Sport%20TV1%20Portugal
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
 
 #EXTINF:-1 group-title="Football",17:30 - C.D. Nacional vs Moreirense
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F37076f69d3.m3u8&name=Server%201
@@ -437,6 +434,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F52
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5e63747c64.m3u8&name=ESPN4%20Argentina
 
 #EXTINF:-1 group-title="Football",18:00 - Muğlaspor vs Ankara Keçiörengücü
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fffa8cbfdc3.m3u8&name=TRT%20Spor%20Turkey
+
+#EXTINF:-1 group-title="Football",18:00 - Muğlaspor vs Ankara Keçiörengücü
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd29d844992.m3u8&name=beIN%20Sports%202%20Turkey
 
 #EXTINF:-1 group-title="Football",18:00 - Al Ahly vs Raja Casablanca
@@ -458,7 +458,7 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F06
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F77badd3359.m3u8&name=beIN%20Sports%201%20Turkey
 
 #EXTINF:-1 group-title="Football",18:00 - Besiktas vs Caykur Rizespor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a8fb69cb6.m3u8&name=ESPN4%20Brazil
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=Arena%205%20Premium%20Serbia
 
 #EXTINF:-1 group-title="Football",18:00 - Besiktas vs Caykur Rizespor
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7eefbacedf.m3u8&name=Fox%20Sports%201%20Argentina
@@ -626,7 +626,7 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc3
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F065e43a440.m3u8&name=Arryadia%20Morocco
 
 #EXTINF:-1 group-title="Football",20:00 - Estrela vs Maritimo
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F82d4f0fc54.m3u8&name=Sport%20TV2%20Portugal
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb7c2124b85.m3u8&name=Sport%20TV2%20Portugal
 
 #EXTINF:-1 group-title="Football",20:00 - Estrela vs Maritimo
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3ef0f5d494.m3u8&name=Server%201
@@ -639,9 +639,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5f
 
 #EXTINF:-1 group-title="Football",20:30 - Fortuna Düsseldorf vs Rot-Weiss Essen
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e9279ddc4.m3u8&name=Magenta%20Sport%20301
-
-#EXTINF:-1 group-title="Football",20:30 - Fortuna Düsseldorf vs Rot-Weiss Essen
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2429f0b2ba.m3u8&name=Kanal%201%20Xtra%20Slovakia
 
 #EXTINF:-1 group-title="Football",20:30 - Schalke 04 vs Borussia Mönchengladbach
 https://ondemand.st/embed/?id=mm-own-875d495dad
@@ -731,388 +728,31 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F38ae58ddf9.m3u8&name=beIN%20Sports%20HD%203
 
 #EXTINF:-1 group-title="Football",22:30 - Santa Clara vs Vitória de Guimaraes
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
+
+#EXTINF:-1 group-title="Football",22:30 - Santa Clara vs Vitória de Guimaraes
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fca0eb4e691.m3u8&name=MagentaSport%202%20Greece
+
+#EXTINF:-1 group-title="Fight",02:00 - Boxing Jarrell Miller vs Tony Yoka
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc5cfb013f2.m3u8&name=DAZN4%20Spain
+
+#EXTINF:-1 group-title="Fight",03:00 - AEW Worlds End
+https://ondemand.st/embed/?id=tsdb-2620183
+
+#EXTINF:-1 group-title="Fight",03:00 - AEW Worlds End
+https://ondemand.st/embed/?id=aew-worlds-end-34013_540p
 
 #EXTINF:-1 group-title="Fight",03:00 - AEW Worlds End
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6615b1a2b5.m3u8&name=PPV%20Feed
-
-#EXTINF:-1 group-title="Fight",03:00 - AEW Saturday Night Collision
-https://ondemand.st/embed/?id=mm-fight-ppv-33845
-
-#EXTINF:-1 group-title="Fight",03:00 - AEW Saturday Night Collision
-https://ondemand.st/embed/?id=aew%2F2026-12-19_540p
-
-#EXTINF:-1 group-title="Basketball",02:00 - Atlanta Hawks vs Orlando Magic
-https://ondemand.st/embed/?id=m401910146
-
-#EXTINF:-1 group-title="Basketball",02:00 - Atlanta Hawks vs Orlando Magic
-https://ondemand.st/embed/?id=nba%2F2026-12-19%2Forl-atl_540p
-
-#EXTINF:-1 group-title="Basketball",02:00 - Atlanta Hawks vs Orlando Magic
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7ec69e034e.m3u8&name=NBA%20League%20Pass
-
-#EXTINF:-1 group-title="Basketball",02:00 - Atlanta Hawks vs Orlando Magic
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1de559604f.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Basketball",02:00 - Ole Miss Rebels vs NC State Wolfpack
-https://ondemand.st/embed/?id=m401918964
-
-#EXTINF:-1 group-title="Basketball",02:00 - Ole Miss Rebels vs NC State Wolfpack
-https://ondemand.st/embed/?id=cbb%2F2026-12-19%2Fncsu-miss_540p
-
-#EXTINF:-1 group-title="Basketball",03:00 - Dallas Mavericks vs Chicago Bulls
-https://ondemand.st/embed/?id=m401910147
-
-#EXTINF:-1 group-title="Basketball",03:00 - Dallas Mavericks vs Chicago Bulls
-https://ondemand.st/embed/?id=nba%2F2026-12-19%2Fchi-dal_540p
-
-#EXTINF:-1 group-title="Basketball",03:00 - Dallas Mavericks vs Chicago Bulls
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fca4553fbbf.m3u8&name=Chicago%20Sports%20Network
-
-#EXTINF:-1 group-title="Basketball",03:00 - Creighton vs Villanova
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc931da8da2.m3u8&name=FOX%20USA
-
-#EXTINF:-1 group-title="Basketball",03:00 - Creighton vs Villanova
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3ba7798314.m3u8&name=FOXNY%20USA
-
-#EXTINF:-1 group-title="Basketball",03:30 - St. John's Red Storm vs DePaul Blue Demons
-https://ondemand.st/embed/?id=m401920466
-
-#EXTINF:-1 group-title="Basketball",03:30 - St. John's Red Storm vs DePaul Blue Demons
-https://ondemand.st/embed/?id=cbb%2F2026-12-19%2Fdep-sju_540p
-
-#EXTINF:-1 group-title="Basketball",03:30 - UCLA Bruins vs South Carolina Gamecocks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c1c199431.m3u8&name=ESPN%20USA
-
-#EXTINF:-1 group-title="Basketball",03:30 - Greensboro Swarm vs San Diego Clippers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9685c9c9db.m3u8&name=ESPNews%20USA
-
-#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
-https://ondemand.st/embed/?id=m401910148
-
-#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
-https://ondemand.st/embed/?id=nba%2F2026-12-19%2Flal-den_540p
-
-#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
-https://ondemand.st/embed/?id=nba%2F2026-12-19%2Flal-den%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe9c0ee8ab4.m3u8&name=TSN4
-
-#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4d6dffafb2.m3u8&name=Altitude%20USA
-
-#EXTINF:-1 group-title="Basketball",04:00 - Tulsa Golden Hurricane vs Utah State Aggies
-https://ondemand.st/embed/?id=m401925870
-
-#EXTINF:-1 group-title="Basketball",04:00 - Tulsa Golden Hurricane vs Utah State Aggies
-https://ondemand.st/embed/?id=cbb%2F2026-12-19%2Fusu-tlsa_540p
-
-#EXTINF:-1 group-title="Basketball",04:00 - Tulsa Golden Hurricane vs Utah State Aggies
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbaeebc67f1.m3u8&name=CBS%20Sports%20Network
-
-#EXTINF:-1 group-title="Basketball",04:00 - Clemson vs Cincinnati
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
-
-#EXTINF:-1 group-title="Basketball",05:00 - Washington vs Baylor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5f3ab15fe7.m3u8&name=FOX%20Sports%201%20USA
-
-#EXTINF:-1 group-title="Basketball",05:00 - BYU Cougars vs San Diego State Aztecs
-https://ondemand.st/embed/?id=m401921677
-
-#EXTINF:-1 group-title="Basketball",05:00 - BYU Cougars vs San Diego State Aztecs
-https://ondemand.st/embed/?id=cbb%2F2026-12-19%2Fbyu-sdsu_540p
-
-#EXTINF:-1 group-title="Basketball",06:00 - Illawarra Hawks vs Melbourne United
-https://ondemand.st/embed/?id=m401875334
-
-#EXTINF:-1 group-title="Basketball",06:00 - Illawarra Hawks vs Melbourne United
-https://ondemand.st/embed/?id=nbl%2F2026-12-20%2Fhwk-mel_540p
-
-#EXTINF:-1 group-title="Basketball",08:00 - Cairns Taipans vs Perth Wildcats
-https://ondemand.st/embed/?id=m401875327
-
-#EXTINF:-1 group-title="Basketball",08:00 - Cairns Taipans vs Perth Wildcats
-https://ondemand.st/embed/?id=nbl%2F2026-12-20%2Fcns-per_540p
-
-#EXTINF:-1 group-title="Basketball",13:00 - Basquet Manresa vs Bàsquet Girona
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F234468f20f.m3u8&name=DAZN%20Baloncesto%203
-
-#EXTINF:-1 group-title="Basketball",13:00 - Obradoiro CAB vs Básquet Coruña
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3d62bce4e9.m3u8&name=Sportklub%2010%20Croatia
-
-#EXTINF:-1 group-title="Basketball",13:00 - Obradoiro CAB vs Básquet Coruña
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8281eba304.m3u8&name=DAZN%20Baloncesto%202
-
-#EXTINF:-1 group-title="Basketball",13:00 - Uralmash Ekaterinburg vs BC UNICS
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc413c56803.m3u8&name=Match%20TV%20Russia
-
-#EXTINF:-1 group-title="Basketball",13:00 - Emlak Konut SK vs Fenerbahçe Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa27df851ef.m3u8&name=HT%20Sports%20Turkey
-
-#EXTINF:-1 group-title="Basketball",13:30 - Dziki Warszawa vs MKS Dąbrowa Górnicza
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6b12b6b97d.m3u8&name=Polsat%20Sport%202%20Poland
-
-#EXTINF:-1 group-title="Basketball",13:30 - Dziki Warszawa vs MKS Dąbrowa Górnicza
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ddfd3e1fb.m3u8&name=Polsat%20Sport%20Extra%204%20Poland
-
-#EXTINF:-1 group-title="Basketball",17:00 - BC Levski Sofia vs BC Spartak Pleven
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0257c5b436.m3u8&name=bTV%20Action
-
-#EXTINF:-1 group-title="Basketball",18:00 - Bilbao Basket vs FC Barcelona Basquet
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd269daeb2f.m3u8&name=MagentaSport%205%20Greece
-
-#EXTINF:-1 group-title="Basketball",18:00 - Bilbao Basket vs FC Barcelona Basquet
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3a3e331568.m3u8&name=Arena%20Sport%203%20Serbia
-
-#EXTINF:-1 group-title="Basketball",18:00 - Bilbao Basket vs FC Barcelona Basquet
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8281eba304.m3u8&name=DAZN%20Baloncesto%202
-
-#EXTINF:-1 group-title="Basketball",18:30 - Górnik Wałbrzych vs Trefl Sopot
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6c5ee1eaa8.m3u8&name=Polsat%20Sport%203%20Poland
-
-#EXTINF:-1 group-title="Basketball",18:30 - Górnik Wałbrzych vs Trefl Sopot
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ddfd3e1fb.m3u8&name=Polsat%20Sport%20Extra%204%20Poland
-
-#EXTINF:-1 group-title="Basketball",18:30 - Hapoel HaEmek vs Maccabi Tel Aviv BC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
-
-#EXTINF:-1 group-title="Basketball",19:00 - Braunschweig vs Ulm
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9685c9c9db.m3u8&name=ESPNews
-
-#EXTINF:-1 group-title="Basketball",19:00 - Rutgers vs Army
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4c830cb083.m3u8&name=BTN%20USA
-
-#EXTINF:-1 group-title="Basketball",20:00 - Florida State Seminoles vs Houston Cougars
-https://ondemand.st/embed/?id=m401909703
-
-#EXTINF:-1 group-title="Basketball",20:00 - Florida State Seminoles vs Houston Cougars
-https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Fhou-fsu_540p
-
-#EXTINF:-1 group-title="Basketball",20:00 - Basket Zaragoza vs Real Madrid Baloncesto
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3a3e331568.m3u8&name=Arena%20Sport%203%20Serbia
-
-#EXTINF:-1 group-title="Basketball",20:00 - Basket Zaragoza vs Real Madrid Baloncesto
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8683fa2a7c.m3u8&name=Diema%20Sport%20Bulgaria
-
-#EXTINF:-1 group-title="Basketball",20:00 - Basket Zaragoza vs Real Madrid Baloncesto
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8fa5c3b4f6.m3u8&name=DAZN%20Baloncesto
-
-#EXTINF:-1 group-title="Basketball",20:00 - Paris Basketball vs Dijon
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fde7ff8dfb1.m3u8&name=L'Equipe%20France
-
-#EXTINF:-1 group-title="Basketball",20:00 - Paris Basketball vs Dijon
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f3e6622b5.m3u8&name=Arena%20Sport%209%20Serbia
-
-#EXTINF:-1 group-title="Basketball",20:00 - Doxa Lefkadas BC vs Panathinaikos BC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F583146dd10.m3u8&name=Sportklub%209%20Croatia
-
-#EXTINF:-1 group-title="Basketball",20:00 - Oklahoma State vs Northwestern
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
-
-#EXTINF:-1 group-title="Basketball",20:00 - Iowa Wolves vs Westchester Knicks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9685c9c9db.m3u8&name=ESPNews%20USA
-
-#EXTINF:-1 group-title="Basketball",20:55 - Hapoel Jerusalem BC vs Maccabi Ironi Ramat Gan
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
-
-#EXTINF:-1 group-title="Basketball",21:00 - Minnesota vs Alcorn State
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4c830cb083.m3u8&name=BTN%20USA
-
-#EXTINF:-1 group-title="Basketball",21:00 - Georgia vs Gardner-Webb
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c5686770c.m3u8&name=SEC%20Network%20USA
-
-#EXTINF:-1 group-title="Basketball",21:30 - Stockton Kings vs Noblesville Boom
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc43be3accb.m3u8&name=NBA%20TV%20USA
-
-#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
-https://ondemand.st/embed/?id=m401910149
-
-#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
-https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fwsh-bkn_540p
-
-#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
-https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fwsh-bkn%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5a658bd5ec.m3u8&name=YES%20USA
-
-#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8853be9c63.m3u8&name=Monumental%20Sports%20Network
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virginia Cavaliers vs UConn Huskies
-https://ondemand.st/embed/?id=m401920433
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virginia Cavaliers vs UConn Huskies
-https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Fconn-uva_540p
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virginia vs Connecticut
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c1c199431.m3u8&name=ESPN%20USA
-
-#EXTINF:-1 group-title="Basketball",22:00 - Virginia vs Connecticut
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ae0b59652.m3u8&name=beIN%20Sports%206%20Max%20France
-
-#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
-https://ondemand.st/embed/?id=m401910150
-
-#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
-https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fhou-tor_540p
-
-#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
-https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fhou-tor%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe9c0ee8ab4.m3u8&name=TSN4
-
-#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F575d140b55.m3u8&name=Space%20City%20Home%20Network
-
-#EXTINF:-1 group-title="Basketball",22:30 - Santa Cruz Warriors vs Laketown Squadron
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
-
-#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
-https://ondemand.st/embed/?id=m401910151
-
-#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
-https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fphx-mem_540p
-
-#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
-https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fphx-mem%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec920ef0b2.m3u8&name=NBA%20League%20Pass
-
-#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
-https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fphx-mem%2Faway
-
-#EXTINF:-1 group-title="Basketball",23:00 - Nebraska Cornhuskers vs Fairleigh Dickinson Knights
-https://ondemand.st/embed/?id=m401919766
-
-#EXTINF:-1 group-title="Basketball",23:00 - Nebraska Cornhuskers vs Fairleigh Dickinson Knights
-https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Ffdu-neb_540p
-
-#EXTINF:-1 group-title="Basketball",23:00 - Tennessee Volunteers vs Marist Red Foxes
-https://ondemand.st/embed/?id=m401906858
-
-#EXTINF:-1 group-title="Basketball",23:00 - Tennessee Volunteers vs Marist Red Foxes
-https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Fmrst-tenn_540p
-
-#EXTINF:-1 group-title="Basketball",00:00 - Long Island Nets vs Rio Grande Valley Vipers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc43be3accb.m3u8&name=NBA%20TV%20USA
-
-#EXTINF:-1 group-title="Hockey",02:00 - Toronto Maple Leafs vs Tampa Bay Lightning
-https://ondemand.st/embed/?id=m401892964
-
-#EXTINF:-1 group-title="Hockey",02:00 - Toronto Maple Leafs vs Tampa Bay Lightning
-https://ondemand.st/embed/?id=nhl%2F2026-12-19%2Ftb-tor_540p
-
-#EXTINF:-1 group-title="Hockey",02:00 - Toronto Maple Leafs vs Tampa Bay Lightning
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F108bc89b19.m3u8&name=Sportsnet%20Ontario
-
-#EXTINF:-1 group-title="Hockey",02:00 - Toronto Maple Leafs vs Tampa Bay Lightning
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
-
-#EXTINF:-1 group-title="Hockey",02:00 - Washington Capitals vs St. Louis Blues
-https://ondemand.st/embed/?id=m401892965
-
-#EXTINF:-1 group-title="Hockey",02:00 - Washington Capitals vs St. Louis Blues
-https://ondemand.st/embed/?id=nhl%2F2026-12-19%2Fstl-wsh_540p
-
-#EXTINF:-1 group-title="Hockey",02:00 - Washington Capitals vs St. Louis Blues
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5ba39a95b5.m3u8&name=Viaplay%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Hockey",02:00 - Washington Capitals vs St. Louis Blues
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8853be9c63.m3u8&name=Monumental%20Sports%20Network
-
-#EXTINF:-1 group-title="Hockey",02:00 - Columbus Blue Jackets vs Los Angeles Kings
-https://ondemand.st/embed/?id=m401892966
-
-#EXTINF:-1 group-title="Hockey",02:00 - Columbus Blue Jackets vs Los Angeles Kings
-https://ondemand.st/embed/?id=nhl%2F2026-12-19%2Fla-cbj_540p
-
-#EXTINF:-1 group-title="Hockey",02:00 - Minnesota Wild vs Montreal Canadiens
-https://ondemand.st/embed/?id=m401892967
-
-#EXTINF:-1 group-title="Hockey",02:00 - Minnesota Wild vs Montreal Canadiens
-https://ondemand.st/embed/?id=nhl%2F2026-12-19%2Fmtl-min_540p
-
-#EXTINF:-1 group-title="Hockey",02:00 - Minnesota Wild vs Montreal Canadiens
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360
-
-#EXTINF:-1 group-title="Hockey",02:00 - Minnesota Wild vs Montreal Canadiens
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F409ba10b0f.m3u8&name=NHL%20Gamecenter
-
-#EXTINF:-1 group-title="Hockey",02:00 - Winnipeg Jets vs Dallas Stars
-https://ondemand.st/embed/?id=m401892968
-
-#EXTINF:-1 group-title="Hockey",02:00 - Winnipeg Jets vs Dallas Stars
-https://ondemand.st/embed/?id=nhl%2F2026-12-19%2Fdal-wpg_540p
-
-#EXTINF:-1 group-title="Hockey",02:00 - Winnipeg Jets vs Dallas Stars
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9047d6ff46.m3u8&name=Sportsnet%20West
-
-#EXTINF:-1 group-title="Hockey",02:00 - Winnipeg Jets vs Dallas Stars
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb1ec718583.m3u8&name=NHL%20Gamecenter
-
-#EXTINF:-1 group-title="Hockey",02:00 - Winnipeg Jets vs Dallas Stars
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcacea98959.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
-https://ondemand.st/embed/?id=m401892969
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
-https://ondemand.st/embed/?id=nhl%2F2026-12-19%2Fsj-van_540p
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F351b9e9a45.m3u8&name=NBC%20Sports%20California
-
-#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
-
-#EXTINF:-1 group-title="Hockey",15:00 - Ottawa Senators vs Chicago Blackhawks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
-
-#EXTINF:-1 group-title="Hockey",15:00 - Ottawa Senators vs Chicago Blackhawks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd750eeeaec.m3u8&name=TSN5
-
-#EXTINF:-1 group-title="Hockey",15:00 - Ottawa Senators vs Chicago Blackhawks
-https://ondemand.st/player/hls/?url=https%3A%2F%2Fmessi.damitv.st%2Fdami-feed%2F035224cc5fde%2Fplaylist.m3u8%3Ftk%3DOj_o8Z5__MAjUwunfqFRgg%26e%3D1797749982&name=Ottawa%20Senators%20vs%20Chicago%20Blackhawks
-
-#EXTINF:-1 group-title="Hockey",20:00 - Boston Bruins vs Philadelphia Flyers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7891d3533f.m3u8&name=NESN%20USA
-
-#EXTINF:-1 group-title="Hockey",20:00 - Boston Bruins vs Philadelphia Flyers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
-
-#EXTINF:-1 group-title="Hockey",21:00 - Minnesota Frost vs Montréal Victoire
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360
-
-#EXTINF:-1 group-title="Hockey",21:00 - Minnesota Frost vs Montréal Victoire
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F409ba10b0f.m3u8&name=NHL%20Gamecenter
-
-#EXTINF:-1 group-title="Hockey",21:00 - Minnesota Frost vs Montréal Victoire
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fefc5e30925.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Hockey",00:00 - Detroit Red Wings vs Tampa Bay Lightning
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
-
-#EXTINF:-1 group-title="Hockey",00:00 - Detroit Red Wings vs Tampa Bay Lightning
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360
-
-#EXTINF:-1 group-title="Hockey",00:00 - Winnipeg Jets vs Dallas Stars
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3
-
-#EXTINF:-1 group-title="Hockey",00:00 - Winnipeg Jets vs Dallas Stars
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e9279ddc4.m3u8&name=NHL%20Gamecenter
 
 #EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Round 2 Day 1
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3534236bb.m3u8&name=Sky%20Sports%20F1%20UK
 
 #EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Round 2 Day 1
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F87cad238ba.m3u8&name=Sky%20Sport%202%20NZ
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
 
 #EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Round 2 Day 1
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc79d358326.m3u8&name=DAZN2%20DE
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4a2c801ab2.m3u8&name=Sky%20Sports%20Main%20Event
 
 #EXTINF:-1 group-title="American-football",02:30 - Miami Hurricanes vs Texas Tech Red Raiders
 https://ondemand.st/embed/?id=m401874298
@@ -1136,10 +776,10 @@ https://ondemand.st/embed/?id=m401873126
 https://ondemand.st/embed/?id=nfl%2F2026-12-19%2Fchi-buf_540p
 
 #EXTINF:-1 group-title="American-football",03:20 - Buffalo Bills vs Chicago Bears
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3%20CA
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe7b03edc0b.m3u8&name=CBSNY%20USA
 
 #EXTINF:-1 group-title="American-football",03:20 - Buffalo Bills vs Chicago Bears
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe7b03edc0b.m3u8&name=CBSNY%20USA
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3%20CA
 
 #EXTINF:-1 group-title="American-football",03:20 - Buffalo Bills vs Chicago Bears
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F402f087c1b.m3u8&name=ESPN3%20Argentina
@@ -1333,6 +973,291 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28
 #EXTINF:-1 group-title="Cricket",00:00 - New Zealand Women vs Bangladesh Women
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3c06b44b0.m3u8&name=TNT%20Sports%203%20UK
 
+#EXTINF:-1 group-title="Basketball",03:00 - Dallas Mavericks vs Chicago Bulls
+https://ondemand.st/embed/?id=m401910147
+
+#EXTINF:-1 group-title="Basketball",03:00 - Dallas Mavericks vs Chicago Bulls
+https://ondemand.st/embed/?id=nba%2F2026-12-19%2Fchi-dal_540p
+
+#EXTINF:-1 group-title="Basketball",03:00 - Dallas Mavericks vs Chicago Bulls
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fca4553fbbf.m3u8&name=Chicago%20Sports%20Network
+
+#EXTINF:-1 group-title="Basketball",03:00 - Dallas Mavericks vs Chicago Bulls
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",03:30 - St. John's Red Storm vs DePaul Blue Demons
+https://ondemand.st/embed/?id=m401920466
+
+#EXTINF:-1 group-title="Basketball",03:30 - St. John's Red Storm vs DePaul Blue Demons
+https://ondemand.st/embed/?id=cbb%2F2026-12-19%2Fdep-sju_540p
+
+#EXTINF:-1 group-title="Basketball",03:30 - UCLA Bruins vs South Carolina Gamecocks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c1c199431.m3u8&name=ESPN%20USA
+
+#EXTINF:-1 group-title="Basketball",03:30 - Greensboro Swarm vs San Diego Clippers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9685c9c9db.m3u8&name=ESPNews%20USA
+
+#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
+https://ondemand.st/embed/?id=m401910148
+
+#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
+https://ondemand.st/embed/?id=nba%2F2026-12-19%2Flal-den_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
+https://ondemand.st/embed/?id=nba%2F2026-12-19%2Flal-den%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4d6dffafb2.m3u8&name=Altitude%20USA
+
+#EXTINF:-1 group-title="Basketball",04:00 - Denver Nuggets vs Los Angeles Lakers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe9c0ee8ab4.m3u8&name=TSN4
+
+#EXTINF:-1 group-title="Basketball",04:00 - Tulsa Golden Hurricane vs Utah State Aggies
+https://ondemand.st/embed/?id=m401925870
+
+#EXTINF:-1 group-title="Basketball",04:00 - Tulsa Golden Hurricane vs Utah State Aggies
+https://ondemand.st/embed/?id=cbb%2F2026-12-19%2Fusu-tlsa_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - Tulsa Golden Hurricane vs Utah State Aggies
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbaeebc67f1.m3u8&name=CBS%20Sports%20Network
+
+#EXTINF:-1 group-title="Basketball",04:00 - Clemson vs Cincinnati
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
+
+#EXTINF:-1 group-title="Basketball",05:00 - San Diego State Aztecs vs BYU Cougars
+https://ondemand.st/embed/?id=m401921677
+
+#EXTINF:-1 group-title="Basketball",05:00 - San Diego State Aztecs vs BYU Cougars
+https://ondemand.st/embed/?id=cbb%2F2026-12-19%2Fbyu-sdsu_540p
+
+#EXTINF:-1 group-title="Basketball",05:00 - Washington vs Baylor
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5f3ab15fe7.m3u8&name=FOX%20Sports%201%20USA
+
+#EXTINF:-1 group-title="Basketball",06:00 - Illawarra Hawks vs Melbourne United
+https://ondemand.st/embed/?id=m401875334
+
+#EXTINF:-1 group-title="Basketball",06:00 - Illawarra Hawks vs Melbourne United
+https://ondemand.st/embed/?id=nbl%2F2026-12-20%2Fhwk-mel_540p
+
+#EXTINF:-1 group-title="Basketball",08:00 - Cairns Taipans vs Perth Wildcats
+https://ondemand.st/embed/?id=m401875327
+
+#EXTINF:-1 group-title="Basketball",08:00 - Cairns Taipans vs Perth Wildcats
+https://ondemand.st/embed/?id=nbl%2F2026-12-20%2Fcns-per_540p
+
+#EXTINF:-1 group-title="Basketball",13:00 - Basquet Manresa vs Bàsquet Girona
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F483627ec44.m3u8&name=Diema%20Sport%202%20Bulgaria
+
+#EXTINF:-1 group-title="Basketball",13:00 - Basquet Manresa vs Bàsquet Girona
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F234468f20f.m3u8&name=DAZN%20Baloncesto%203
+
+#EXTINF:-1 group-title="Basketball",13:00 - Obradoiro CAB vs Básquet Coruña
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3d62bce4e9.m3u8&name=Sportklub%2010%20Croatia
+
+#EXTINF:-1 group-title="Basketball",13:00 - Obradoiro CAB vs Básquet Coruña
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8281eba304.m3u8&name=DAZN%20Baloncesto%202
+
+#EXTINF:-1 group-title="Basketball",13:00 - Uralmash Ekaterinburg vs BC UNICS
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc413c56803.m3u8&name=Match%20TV%20Russia
+
+#EXTINF:-1 group-title="Basketball",13:00 - Emlak Konut SK vs Fenerbahçe Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa27df851ef.m3u8&name=HT%20Sports%20Turkey
+
+#EXTINF:-1 group-title="Basketball",13:30 - Dziki Warszawa vs MKS Dąbrowa Górnicza
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6b12b6b97d.m3u8&name=Polsat%20Sport%202%20Poland
+
+#EXTINF:-1 group-title="Basketball",13:30 - Dziki Warszawa vs MKS Dąbrowa Górnicza
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ddfd3e1fb.m3u8&name=Polsat%20Sport%20Extra%204%20Poland
+
+#EXTINF:-1 group-title="Basketball",17:00 - Manchester Basketball vs Newcastle Eagles
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F05cc9d540f.m3u8&name=MagentaSport%204%20Greece
+
+#EXTINF:-1 group-title="Basketball",17:00 - BC Levski Sofia vs BC Spartak Pleven
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0257c5b436.m3u8&name=bTV%20Action
+
+#EXTINF:-1 group-title="Basketball",18:00 - Bilbao Basket vs FC Barcelona Basquet
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd269daeb2f.m3u8&name=MagentaSport%205%20Greece
+
+#EXTINF:-1 group-title="Basketball",18:00 - Bilbao Basket vs FC Barcelona Basquet
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3a3e331568.m3u8&name=Arena%20Sport%203%20Serbia
+
+#EXTINF:-1 group-title="Basketball",18:00 - Bilbao Basket vs FC Barcelona Basquet
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8281eba304.m3u8&name=DAZN%20Baloncesto%202
+
+#EXTINF:-1 group-title="Basketball",18:30 - Górnik Wałbrzych vs Trefl Sopot
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6c5ee1eaa8.m3u8&name=Polsat%20Sport%203%20Poland
+
+#EXTINF:-1 group-title="Basketball",18:30 - Górnik Wałbrzych vs Trefl Sopot
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ddfd3e1fb.m3u8&name=Polsat%20Sport%20Extra%204%20Poland
+
+#EXTINF:-1 group-title="Basketball",19:00 - Braunschweig vs Ulm
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9685c9c9db.m3u8&name=ESPNews
+
+#EXTINF:-1 group-title="Basketball",19:00 - Rutgers vs Army
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4c830cb083.m3u8&name=BTN%20USA
+
+#EXTINF:-1 group-title="Basketball",20:00 - Florida State Seminoles vs Houston Cougars
+https://ondemand.st/embed/?id=m401909703
+
+#EXTINF:-1 group-title="Basketball",20:00 - Florida State Seminoles vs Houston Cougars
+https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Fhou-fsu_540p
+
+#EXTINF:-1 group-title="Basketball",20:00 - Basket Zaragoza vs Real Madrid Baloncesto
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3a3e331568.m3u8&name=Arena%20Sport%203%20Serbia
+
+#EXTINF:-1 group-title="Basketball",20:00 - Basket Zaragoza vs Real Madrid Baloncesto
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8683fa2a7c.m3u8&name=Diema%20Sport%20Bulgaria
+
+#EXTINF:-1 group-title="Basketball",20:00 - Basket Zaragoza vs Real Madrid Baloncesto
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8fa5c3b4f6.m3u8&name=DAZN%20Baloncesto
+
+#EXTINF:-1 group-title="Basketball",20:00 - Paris Basketball vs Dijon
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fde7ff8dfb1.m3u8&name=L'Equipe%20France
+
+#EXTINF:-1 group-title="Basketball",20:00 - Paris Basketball vs Dijon
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f3e6622b5.m3u8&name=Arena%20Sport%209%20Serbia
+
+#EXTINF:-1 group-title="Basketball",20:00 - Doxa Lefkadas BC vs Panathinaikos BC
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F583146dd10.m3u8&name=Sportklub%209%20Croatia
+
+#EXTINF:-1 group-title="Basketball",20:00 - Oklahoma State vs Northwestern
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
+
+#EXTINF:-1 group-title="Basketball",20:00 - Iowa Wolves vs Westchester Knicks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9685c9c9db.m3u8&name=ESPNews%20USA
+
+#EXTINF:-1 group-title="Basketball",21:00 - Minnesota vs Alcorn State
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4c830cb083.m3u8&name=BTN%20USA
+
+#EXTINF:-1 group-title="Basketball",21:00 - Georgia vs Gardner-Webb
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c5686770c.m3u8&name=SEC%20Network%20USA
+
+#EXTINF:-1 group-title="Basketball",21:30 - Stockton Kings vs Noblesville Boom
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc43be3accb.m3u8&name=NBA%20TV%20USA
+
+#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
+https://ondemand.st/embed/?id=m401910149
+
+#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
+https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fwsh-bkn_540p
+
+#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
+https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fwsh-bkn%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5a658bd5ec.m3u8&name=YES%20USA
+
+#EXTINF:-1 group-title="Basketball",22:00 - Brooklyn Nets vs Washington Wizards
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8853be9c63.m3u8&name=Monumental%20Sports%20Network
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virginia Cavaliers vs UConn Huskies
+https://ondemand.st/embed/?id=m401920433
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virginia Cavaliers vs UConn Huskies
+https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Fconn-uva_540p
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virginia vs Connecticut
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c1c199431.m3u8&name=ESPN%20USA
+
+#EXTINF:-1 group-title="Basketball",22:00 - Virginia vs Connecticut
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ae0b59652.m3u8&name=beIN%20Sports%206%20Max%20France
+
+#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
+https://ondemand.st/embed/?id=m401910150
+
+#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
+https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fhou-tor_540p
+
+#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
+https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fhou-tor%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe9c0ee8ab4.m3u8&name=TSN4
+
+#EXTINF:-1 group-title="Basketball",22:30 - Toronto Raptors vs Houston Rockets
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F575d140b55.m3u8&name=Space%20City%20Home%20Network
+
+#EXTINF:-1 group-title="Basketball",22:30 - Santa Cruz Warriors vs Laketown Squadron
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
+
+#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
+https://ondemand.st/embed/?id=m401910151
+
+#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
+https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fphx-mem_540p
+
+#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
+https://ondemand.st/embed/?id=nba%2F2026-12-20%2Fphx-mem%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec920ef0b2.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",23:00 - Memphis Grizzlies vs Phoenix Suns
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb7c2124b85.m3u8&name=Sport%20TV2%20Portugal
+
+#EXTINF:-1 group-title="Basketball",23:00 - Nebraska Cornhuskers vs Fairleigh Dickinson Knights
+https://ondemand.st/embed/?id=m401919766
+
+#EXTINF:-1 group-title="Basketball",23:00 - Nebraska Cornhuskers vs Fairleigh Dickinson Knights
+https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Ffdu-neb_540p
+
+#EXTINF:-1 group-title="Basketball",23:00 - Tennessee Volunteers vs Marist Red Foxes
+https://ondemand.st/embed/?id=m401906858
+
+#EXTINF:-1 group-title="Basketball",23:00 - Tennessee Volunteers vs Marist Red Foxes
+https://ondemand.st/embed/?id=cbb%2F2026-12-20%2Fmrst-tenn_540p
+
+#EXTINF:-1 group-title="Basketball",00:00 - Long Island Nets vs Rio Grande Valley Vipers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc43be3accb.m3u8&name=NBA%20TV%20USA
+
+#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
+https://ondemand.st/embed/?id=m401892969
+
+#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
+https://ondemand.st/embed/?id=nhl%2F2026-12-19%2Fsj-van_540p
+
+#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
+
+#EXTINF:-1 group-title="Hockey",05:00 - Vancouver Canucks vs San Jose Sharks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F351b9e9a45.m3u8&name=NBC%20Sports%20California
+
+#EXTINF:-1 group-title="Hockey",15:00 - Ottawa Senators vs Chicago Blackhawks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
+
+#EXTINF:-1 group-title="Hockey",15:00 - Ottawa Senators vs Chicago Blackhawks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd750eeeaec.m3u8&name=TSN5
+
+#EXTINF:-1 group-title="Hockey",15:00 - Ottawa Senators vs Chicago Blackhawks
+https://ondemand.st/player/hls/?url=https%3A%2F%2Fmessi.damitv.st%2Fdami-feed%2F035224cc5fde%2Fplaylist.m3u8%3Ftk%3DFh976NAQrbDwWq2Ekdv-ng%26e%3D1797752676&name=Ottawa%20Senators%20vs%20Chicago%20Blackhawks
+
+#EXTINF:-1 group-title="Hockey",20:00 - Boston Bruins vs Philadelphia Flyers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7891d3533f.m3u8&name=NESN%20USA
+
+#EXTINF:-1 group-title="Hockey",20:00 - Boston Bruins vs Philadelphia Flyers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
+
+#EXTINF:-1 group-title="Hockey",21:00 - Minnesota Frost vs Montréal Victoire
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360
+
+#EXTINF:-1 group-title="Hockey",21:00 - Minnesota Frost vs Montréal Victoire
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F409ba10b0f.m3u8&name=NHL%20Gamecenter
+
+#EXTINF:-1 group-title="Hockey",21:00 - Minnesota Frost vs Montréal Victoire
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fefc5e30925.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Hockey",00:00 - Detroit Red Wings vs Tampa Bay Lightning
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
+
+#EXTINF:-1 group-title="Hockey",00:00 - Detroit Red Wings vs Tampa Bay Lightning
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360
+
+#EXTINF:-1 group-title="Hockey",00:00 - Winnipeg Jets vs Dallas Stars
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3
+
+#EXTINF:-1 group-title="Hockey",00:00 - Winnipeg Jets vs Dallas Stars
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e9279ddc4.m3u8&name=NHL%20Gamecenter
+
 #EXTINF:-1 group-title="Motor-sports",15:30 - Amg Cup: Super Final: Race 1
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F618ab8d8fd.m3u8&name=Bandsports%20Brasil
 
@@ -1369,41 +1294,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa7
 #EXTINF:-1 group-title="Volleyball",20:00 - Volley Milano vs Volley Lube
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Feaef65ab1f.m3u8&name=MAX%20Sport%202%20Bulgaria
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",05:44 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",05:44 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",05:44 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",05:44 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",05:44 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",05:44 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",05:44 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",05:44 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",05:44 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",05:44 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",05:44 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",05:44 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",04:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",05:44 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

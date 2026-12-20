@@ -1,28 +1,8 @@
 {
-  "generated_at": "2026-12-20T03:04:18.998119+00:00",
+  "generated_at": "2026-12-20T03:47:19.871209+00:00",
   "count": 73,
-  "with_servers": 3,
+  "with_servers": 2,
   "events": [
-    {
-      "home": "Dallas Mavericks",
-      "away": "Chicago Bulls",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1477-basketball-chicago-bulls-dallas-mavericks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch8.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
     {
       "home": "Denver Nuggets",
       "away": "Los Angeles Lakers",
@@ -74,6 +54,21 @@
       "ready_hint": false
     },
     {
+      "home": "Vancouver Canucks",
+      "away": "San Jose Sharks",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1492-hockey-san-jose-sharks-vancouver-canucks-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Charlotte Hornets",
       "away": "Portland Trail Blazers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
@@ -98,6 +93,21 @@
       "status": "DONE",
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1476-basketball-orlando-magic-atlanta-hawks-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Dallas Mavericks",
+      "away": "Chicago Bulls",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1477-basketball-chicago-bulls-dallas-mavericks-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
@@ -143,36 +153,6 @@
       "status": "DONE",
       "league": "CFB",
       "page_url": "https://sportshaze.link/watch-1481-ncaab-south-dakota-coyotes-south-dakota-state-jackrabbits-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Columbus Blue Jackets",
-      "away": "Los Angeles Kings",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1489-hockey-los-angeles-kings-columbus-blue-jackets-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Vancouver Canucks",
-      "away": "San Jose Sharks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1492-hockey-san-jose-sharks-vancouver-canucks-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
@@ -254,6 +234,21 @@
       "ready_hint": false
     },
     {
+      "home": "Columbus Blue Jackets",
+      "away": "Los Angeles Kings",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1489-hockey-los-angeles-kings-columbus-blue-jackets-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Minnesota Wild",
       "away": "Montreal Canadiens",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
@@ -314,15 +309,15 @@
       "ready_hint": false
     },
     {
-      "home": "BYU Cougars",
-      "away": "San Diego State Aztecs",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+      "home": "San Diego State Aztecs",
+      "away": "BYU Cougars",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
       "time": "",
       "next_day": false,
       "status": "LIVE",
       "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1502-ncaab-san-diego-state-aztecs-byu-cougars-1/",
+      "page_url": "https://sportshaze.link/watch-1502-ncaab-byu-cougars-san-diego-state-aztecs-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

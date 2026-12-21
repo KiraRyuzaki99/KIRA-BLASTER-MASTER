@@ -1,18 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Cricket",10:00 - South Africa A vs England Lions
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",10:00 - South Africa A vs England Lions
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
-
-#EXTINF:-1 group-title="Football",16:00 - Mardin 1969 vs Pendikspor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fffa8cbfdc3.m3u8&name=TRT%20Spor%20Turkey
-
-#EXTINF:-1 group-title="Football",16:00 - Mardin 1969 vs Pendikspor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd29d844992.m3u8&name=beIN%20Sports%202%20Turkey
-
 #EXTINF:-1 group-title="Football",16:45 - Al Riyadh vs Al Hilal
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9312c6fb66.m3u8&name=Fox%20Sports%202%20USA
 
@@ -39,6 +27,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2
 
 #EXTINF:-1 group-title="Football",19:00 - Krasava Ypsonas vs Omonia Aradippou
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbeb16f9540.m3u8&name=Cytavision%20Sports%202%20Cyprus
+
+#EXTINF:-1 group-title="Football",19:00 - Krasava Ypsonas vs Omonia Aradippou
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8686ecb13d.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",19:00 - Trabzonspor vs Kocaelispor
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd43268eb45.m3u8&name=beIN%20SPORTS%20USA
@@ -196,41 +187,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26
 #EXTINF:-1 group-title="Hockey",21:00 - Toronto Maple Leafs vs Washington Capitals
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F860df9e0fb.m3u8&name=NHL%20Network
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",19:00 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",19:00 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",19:00 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",19:00 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",19:00 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",19:00 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",19:00 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",19:00 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",19:00 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",19:00 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",19:00 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",19:00 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",19:00 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

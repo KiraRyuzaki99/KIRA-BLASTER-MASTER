@@ -1,22 +1,4 @@
 {
-  "https://sportshaze.link/watch-1539-basketball-houston-rockets-toronto-raptors-1/": {
-    "home": "Toronto Raptors",
-    "away": "Houston Rockets",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1540-basketball-phoenix-suns-memphis-grizzlies-1/": {
-    "home": "Memphis Grizzlies",
-    "away": "Phoenix Suns",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1541-basketball-utah-jazz-cleveland-cavaliers-1/": {
     "home": "Cleveland Cavaliers",
     "away": "Utah Jazz",
@@ -38,8 +20,8 @@
   "https://sportshaze.link/watch-1543-basketball-oklahoma-city-thunder-atlanta-hawks-1/": {
     "home": "Atlanta Hawks",
     "away": "Oklahoma City Thunder",
-    "league": "Basketball",
-    "time": "01:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -47,8 +29,8 @@
   "https://sportshaze.link/watch-1544-basketball-san-antonio-spurs-new-orleans-pelicans-1/": {
     "home": "New Orleans Pelicans",
     "away": "San Antonio Spurs",
-    "league": "Basketball",
-    "time": "01:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -57,7 +39,7 @@
     "home": "Boston Celtics",
     "away": "Detroit Pistons",
     "league": "Basketball",
-    "time": "02:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -66,7 +48,7 @@
     "home": "Milwaukee Bucks",
     "away": "Golden State Warriors",
     "league": "Basketball",
-    "time": "02:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -89,10 +71,19 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1550-hockey-tampa-bay-lightning-detroit-red-wings-1/": {
-    "home": "Detroit Red Wings",
-    "away": "Tampa Bay Lightning",
-    "league": "Hockey",
+  "https://sportshaze.link/watch-1539-basketball-houston-rockets-toronto-raptors-1/": {
+    "home": "Toronto Raptors",
+    "away": "Houston Rockets",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1540-basketball-phoenix-suns-memphis-grizzlies-1/": {
+    "home": "Memphis Grizzlies",
+    "away": "Phoenix Suns",
+    "league": "Basketball",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -107,20 +98,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1576-hockey-dallas-stars-winnipeg-jets-1/": {
-    "home": "Winnipeg Jets",
-    "away": "Dallas Stars",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1552-hockey-nashville-predators-new-jersey-devils-1/": {
     "home": "New Jersey Devils",
     "away": "Nashville Predators",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -129,7 +111,7 @@
     "home": "New York Islanders",
     "away": "New York Rangers",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -138,7 +120,7 @@
     "home": "Edmonton Oilers",
     "away": "Anaheim Ducks",
     "league": "Hockey",
-    "time": "01:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -147,7 +129,7 @@
     "home": "Colorado Avalanche",
     "away": "Seattle Kraken",
     "league": "Hockey",
-    "time": "02:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -165,6 +147,51 @@
     "home": "Boston Bruins",
     "away": "Philadelphia Flyers",
     "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1550-hockey-tampa-bay-lightning-detroit-red-wings-1/": {
+    "home": "Detroit Red Wings",
+    "away": "Tampa Bay Lightning",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1576-hockey-dallas-stars-winnipeg-jets-1/": {
+    "home": "Winnipeg Jets",
+    "away": "Dallas Stars",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1560-ncaab-illinois-fighting-illini-missouri-tigers-1/": {
+    "home": "Missouri Tigers",
+    "away": "Illinois Fighting Illini",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1556-ncaab-houston-cougars-florida-state-seminoles-1/": {
+    "home": "Florida State Seminoles",
+    "away": "Houston Cougars",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1557-ncaab-uconn-huskies-virginia-cavaliers-1/": {
+    "home": "Virginia Cavaliers",
+    "away": "UConn Huskies",
+    "league": "NCAAB",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -188,55 +215,10 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1560-ncaab-illinois-fighting-illini-missouri-tigers-1/": {
-    "home": "Missouri Tigers",
-    "away": "Illinois Fighting Illini",
-    "league": "NCAAB",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1556-ncaab-houston-cougars-florida-state-seminoles-1/": {
-    "home": "Florida State Seminoles",
-    "away": "Houston Cougars",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1557-ncaab-uconn-huskies-virginia-cavaliers-1/": {
-    "home": "Virginia Cavaliers",
-    "away": "UConn Huskies",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1569-nfl-new-york-jets-arizona-cardinals-1/": {
-    "home": "Arizona Cardinals",
-    "away": "New York Jets",
-    "league": "NFL",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1570-nfl-denver-broncos-las-vegas-raiders-1/": {
-    "home": "Las Vegas Raiders",
-    "away": "Denver Broncos",
-    "league": "NFL",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1571-nfl-dallas-cowboys-los-angeles-rams-1/": {
-    "home": "Los Angeles Rams",
-    "away": "Dallas Cowboys",
-    "league": "NFL",
+  "https://sportshaze.link/watch-1579-boxing-jarrell-miller-tony-yoka-1/": {
+    "home": "Tony Yoka",
+    "away": "Jarrell Miller",
+    "league": "Boxing",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -323,10 +305,28 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1579-boxing-jarrell-miller-tony-yoka-1/": {
-    "home": "Tony Yoka",
-    "away": "Jarrell Miller",
-    "league": "Boxing",
+  "https://sportshaze.link/watch-1569-nfl-new-york-jets-arizona-cardinals-1/": {
+    "home": "Arizona Cardinals",
+    "away": "New York Jets",
+    "league": "NFL",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1570-nfl-denver-broncos-las-vegas-raiders-1/": {
+    "home": "Las Vegas Raiders",
+    "away": "Denver Broncos",
+    "league": "NFL",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1571-nfl-dallas-cowboys-los-angeles-rams-1/": {
+    "home": "Los Angeles Rams",
+    "away": "Dallas Cowboys",
+    "league": "NFL",
     "time": "",
     "servers": [],
     "resolved_at": null,

@@ -1,107 +1,143 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA PPVTV - Playlist
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 18:00 - NFL RedZone [HD | NFL RedZone]
-https://august.ppvtv.icu/embed.html?match=c1pwxmex&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [HD | Home]
+https://august.ppvtv.icu/embed.html?match=fccpa9a&server=0
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 18:00 - NFL RedZone [SD | NFL RedZone]
-https://august.ppvtv.icu/embed.html?match=c1pwxmex&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [SD | Home]
+https://august.ppvtv.icu/embed.html?match=fccpa9a&server=1
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 20:30 - Houston Rockets vs. Toronto Raptors [HD | Home]
-https://august.ppvtv.icu/embed.html?match=fq1t7ij&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [HD | Away]
+https://august.ppvtv.icu/embed.html?match=fccpa9a&server=2
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 20:30 - Houston Rockets vs. Toronto Raptors [SD | Home]
-https://august.ppvtv.icu/embed.html?match=fq1t7ij&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [SD | Away]
+https://august.ppvtv.icu/embed.html?match=fccpa9a&server=3
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 20:30 - Houston Rockets vs. Toronto Raptors [HD | Away]
-https://august.ppvtv.icu/embed.html?match=fq1t7ij&server=2
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - San Antonio Spurs vs. New Orleans Pelicans [HD | Home]
+https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=0
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 20:30 - Houston Rockets vs. Toronto Raptors [SD | Away]
-https://august.ppvtv.icu/embed.html?match=fq1t7ij&server=3
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - San Antonio Spurs vs. New Orleans Pelicans [SD | Home]
+https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=1
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 21:00 - Phoenix Suns vs. Memphis Grizzlies [HD | Home]
-https://august.ppvtv.icu/embed.html?match=fnas9hm&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - San Antonio Spurs vs. New Orleans Pelicans [HD | Away]
+https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=2
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 21:00 - Phoenix Suns vs. Memphis Grizzlies [SD | Home]
-https://august.ppvtv.icu/embed.html?match=fnas9hm&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 00:00 - San Antonio Spurs vs. New Orleans Pelicans [SD | Away]
+https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=3
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 21:00 - Phoenix Suns vs. Memphis Grizzlies [HD | Away]
-https://august.ppvtv.icu/embed.html?match=fnas9hm&server=2
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 00:00 - Nashville Predators vs. New Jersey Devils [HD | MSGSN]
+https://august.ppvtv.icu/embed.html?match=f1sjzpwq&server=0
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 21:00 - Phoenix Suns vs. Memphis Grizzlies [SD | Away]
-https://august.ppvtv.icu/embed.html?match=fnas9hm&server=3
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 00:00 - Nashville Predators vs. New Jersey Devils [SD | MSGSN]
+https://august.ppvtv.icu/embed.html?match=f1sjzpwq&server=1
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 21:00 - Fairleigh Dickinson Knights at Nebraska Cornhuskers [HD | BTN]
-https://august.ppvtv.icu/embed.html?match=c15ltk26&server=0
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 00:00 - New York Rangers vs. New York Islanders [HD | MSG2]
+https://august.ppvtv.icu/embed.html?match=ffrfrsq&server=0
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 21:00 - Fairleigh Dickinson Knights at Nebraska Cornhuskers [SD | BTN]
-https://august.ppvtv.icu/embed.html?match=c15ltk26&server=1
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 00:00 - New York Rangers vs. New York Islanders [SD | MSG2]
+https://august.ppvtv.icu/embed.html?match=ffrfrsq&server=1
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 21:00 - Marist Red Foxes at Tennessee Volunteers [HD | SEC Network]
-https://august.ppvtv.icu/embed.html?match=cbdxgwg&server=0
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 00:00 - Anaheim Ducks vs. Edmonton Oilers [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=follpre&server=0
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 21:00 - Marist Red Foxes at Tennessee Volunteers [SD | SEC Network]
-https://august.ppvtv.icu/embed.html?match=cbdxgwg&server=1
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 00:00 - Anaheim Ducks vs. Edmonton Oilers [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=follpre&server=1
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 21:05 - New York Jets at Arizona Cardinals [HD | Fox]
-https://august.ppvtv.icu/embed.html?match=c1mdphjz&server=0
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 00:30 - Illinois Fighting Illini at Missouri Tigers [HD | ESPN2]
+https://august.ppvtv.icu/embed.html?match=czkgwfc&server=0
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 21:05 - New York Jets at Arizona Cardinals [SD | Fox]
-https://august.ppvtv.icu/embed.html?match=c1mdphjz&server=1
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 00:30 - Illinois Fighting Illini at Missouri Tigers [SD | ESPN2]
+https://august.ppvtv.icu/embed.html?match=czkgwfc&server=1
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 21:25 - Denver Broncos at Las Vegas Raiders [HD | CBS]
-https://august.ppvtv.icu/embed.html?match=c1n7ajbj&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Detroit Pistons vs. Boston Celtics [HD | Home]
+https://august.ppvtv.icu/embed.html?match=ffavrph&server=0
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 21:25 - Denver Broncos at Las Vegas Raiders [SD | CBS]
-https://august.ppvtv.icu/embed.html?match=c1n7ajbj&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Detroit Pistons vs. Boston Celtics [SD | Home]
+https://august.ppvtv.icu/embed.html?match=ffavrph&server=1
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 21:25 - Dallas Cowboys at Los Angeles Rams [HD | CBS]
-https://august.ppvtv.icu/embed.html?match=cfdgt8q&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Detroit Pistons vs. Boston Celtics [HD | Away]
+https://august.ppvtv.icu/embed.html?match=ffavrph&server=2
 
-#EXTINF:-1 group-title="American Football – NFL",Oggi 21:25 - Dallas Cowboys at Los Angeles Rams [SD | CBS]
-https://august.ppvtv.icu/embed.html?match=cfdgt8q&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Detroit Pistons vs. Boston Celtics [SD | Away]
+https://august.ppvtv.icu/embed.html?match=ffavrph&server=3
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 22:00 - Tampa Bay Lightning vs. Detroit Red Wings [HD | DSN]
-https://august.ppvtv.icu/embed.html?match=f4g21ta&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Golden State Warriors vs. Milwaukee Bucks [HD | Home]
+https://august.ppvtv.icu/embed.html?match=fd80bwz&server=0
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 22:00 - Tampa Bay Lightning vs. Detroit Red Wings [SD | DSN]
-https://august.ppvtv.icu/embed.html?match=f4g21ta&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Golden State Warriors vs. Milwaukee Bucks [SD | Home]
+https://august.ppvtv.icu/embed.html?match=fd80bwz&server=1
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 22:00 - Dallas Stars vs. Winnipeg Jets [HD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=fyrma46&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Golden State Warriors vs. Milwaukee Bucks [HD | Away]
+https://august.ppvtv.icu/embed.html?match=fd80bwz&server=2
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 22:00 - Dallas Stars vs. Winnipeg Jets [SD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=fyrma46&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 01:00 - Golden State Warriors vs. Milwaukee Bucks [SD | Away]
+https://august.ppvtv.icu/embed.html?match=fd80bwz&server=3
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Utah Jazz vs. Cleveland Cavaliers [HD | Home]
-https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=0
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 01:00 - Seattle Kraken vs. Colorado Avalanche [HD | Altitude Sports]
+https://august.ppvtv.icu/embed.html?match=f18gf29h&server=0
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Utah Jazz vs. Cleveland Cavaliers [SD | Home]
-https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=1
+#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 01:00 - Seattle Kraken vs. Colorado Avalanche [SD | Altitude Sports]
+https://august.ppvtv.icu/embed.html?match=f18gf29h&server=1
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Utah Jazz vs. Cleveland Cavaliers [HD | Away]
-https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=2
+#EXTINF:-1 group-title="American Football – NFL",Oggi 01:20 - Detroit Lions at Minnesota Vikings [HD | NBC]
+https://august.ppvtv.icu/embed.html?match=ccd2jq8&server=0
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Utah Jazz vs. Cleveland Cavaliers [SD | Away]
-https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=3
+#EXTINF:-1 group-title="American Football – NFL",Oggi 01:20 - Detroit Lions at Minnesota Vikings [SD | NBC]
+https://august.ppvtv.icu/embed.html?match=ccd2jq8&server=1
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Sacramento Kings vs. Miami Heat [HD | Home]
-https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Indiana Pacers vs. LA Clippers [HD | Home]
+https://august.ppvtv.icu/embed.html?match=f15szb8z&server=0
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Sacramento Kings vs. Miami Heat [SD | Home]
-https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Indiana Pacers vs. LA Clippers [SD | Home]
+https://august.ppvtv.icu/embed.html?match=f15szb8z&server=1
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Sacramento Kings vs. Miami Heat [HD | Away]
-https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=2
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Indiana Pacers vs. LA Clippers [HD | Away]
+https://august.ppvtv.icu/embed.html?match=f15szb8z&server=2
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 23:00 - Sacramento Kings vs. Miami Heat [SD | Away]
-https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=3
+#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Indiana Pacers vs. LA Clippers [SD | Away]
+https://august.ppvtv.icu/embed.html?match=f15szb8z&server=3
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 23:00 - Los Angeles Kings vs. Buffalo Sabres [HD | MSGB]
-https://august.ppvtv.icu/embed.html?match=f1al9m1l&server=0
+#EXTINF:-1 group-title="Basketball – NBL",Oggi 08:30 - Tasmania JackJumpers vs. Adelaide 36ers [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1j8xyuc&server=0
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 23:00 - Los Angeles Kings vs. Buffalo Sabres [SD | MSGB]
-https://august.ppvtv.icu/embed.html?match=f1al9m1l&server=1
+#EXTINF:-1 group-title="Basketball – NBL",Oggi 08:30 - Tasmania JackJumpers vs. Adelaide 36ers [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=f1j8xyuc&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 18:00 - South Carolina Upstate Spartans at Miami Hurricanes [HD | ACCNX]
+https://august.ppvtv.icu/embed.html?match=c1q8dptw&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 18:00 - South Carolina Upstate Spartans at Miami Hurricanes [SD | ACCNX]
+https://august.ppvtv.icu/embed.html?match=c1q8dptw&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 19:00 - North Florida Ospreys at Texas A&M Aggies [HD | SECN+]
+https://august.ppvtv.icu/embed.html?match=ccnfijb&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 19:00 - North Florida Ospreys at Texas A&M Aggies [SD | SECN+]
+https://august.ppvtv.icu/embed.html?match=ccnfijb&server=1
+
+#EXTINF:-1 group-title="Football – LaLiga",Oggi 20:00 - Athletic Club vs. Real Betis [HD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fmx3l5i&server=0
+
+#EXTINF:-1 group-title="Football – LaLiga",Oggi 20:00 - Athletic Club vs. Real Betis [SD | ESPN+]
+https://august.ppvtv.icu/embed.html?match=fmx3l5i&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Oggi 20:00 - Chelsea vs. Aston Villa [HD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fz5rxjo&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Oggi 20:00 - Chelsea vs. Aston Villa [SD | Premier League]
+https://august.ppvtv.icu/embed.html?match=fz5rxjo&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 22:00 - Milwaukee Panthers at Vanderbilt Commodores [HD | SECN+]
+https://august.ppvtv.icu/embed.html?match=cghk4dv&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 22:00 - Milwaukee Panthers at Vanderbilt Commodores [SD | SECN+]
+https://august.ppvtv.icu/embed.html?match=cghk4dv&server=1
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 23:30 - Utah State Aggies at George Washington Revolutionaries [HD | CBSSN]
+https://august.ppvtv.icu/embed.html?match=ck768pq&server=0
+
+#EXTINF:-1 group-title="Basketball – College Basketball",Oggi 23:30 - Utah State Aggies at George Washington Revolutionaries [SD | CBSSN]
+https://august.ppvtv.icu/embed.html?match=ck768pq&server=1
 
 #EXTINF:-1 group-title="American Football – 24/7 channel",Oggi N/A - NFL Network [HD | NFL Network (ESPN)]
 https://august.ppvtv.icu/embed.html?match=c15q87wa&server=0
@@ -157,30 +193,6 @@ https://august.ppvtv.icu/embed.html?match=c1ed9edx&server=0
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Oggi N/A - 24/7 South Park [SD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c1ed9edx&server=1
 
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [HD | Home]
-https://august.ppvtv.icu/embed.html?match=fccpa9a&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [SD | Home]
-https://august.ppvtv.icu/embed.html?match=fccpa9a&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [HD | Away]
-https://august.ppvtv.icu/embed.html?match=fccpa9a&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Oklahoma City Thunder vs. Atlanta Hawks [SD | Away]
-https://august.ppvtv.icu/embed.html?match=fccpa9a&server=3
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - San Antonio Spurs vs. New Orleans Pelicans [HD | Home]
-https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - San Antonio Spurs vs. New Orleans Pelicans [SD | Home]
-https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - San Antonio Spurs vs. New Orleans Pelicans [HD | Away]
-https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - San Antonio Spurs vs. New Orleans Pelicans [SD | Away]
-https://august.ppvtv.icu/embed.html?match=fz7ue0k&server=3
-
 #EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Philadelphia 76ers vs. Charlotte Hornets [HD | Home]
 https://august.ppvtv.icu/embed.html?match=f1d42fnb&server=0
 
@@ -235,24 +247,6 @@ https://august.ppvtv.icu/embed.html?match=c1cy20d1&server=0
 #EXTINF:-1 group-title="Darts – 24/7 channel",Passato 00:00 - Sky Sports Darts [SD | Sky Sports Darts]
 https://august.ppvtv.icu/embed.html?match=c1cy20d1&server=1
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Nashville Predators vs. New Jersey Devils [HD | MSGSN]
-https://august.ppvtv.icu/embed.html?match=f1sjzpwq&server=0
-
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Nashville Predators vs. New Jersey Devils [SD | MSGSN]
-https://august.ppvtv.icu/embed.html?match=f1sjzpwq&server=1
-
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - New York Rangers vs. New York Islanders [HD | MSG2]
-https://august.ppvtv.icu/embed.html?match=ffrfrsq&server=0
-
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - New York Rangers vs. New York Islanders [SD | MSG2]
-https://august.ppvtv.icu/embed.html?match=ffrfrsq&server=1
-
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Anaheim Ducks vs. Edmonton Oilers [HD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=follpre&server=0
-
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 00:00 - Anaheim Ducks vs. Edmonton Oilers [SD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=follpre&server=1
-
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 00:00 - 24/7 SpongeBob Squarepants [HD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c10yqzo0&server=0
 
@@ -280,12 +274,6 @@ https://august.ppvtv.icu/embed.html?match=c1cqxdh4&server=0
 #EXTINF:-1 group-title="Tennis – 24/7 channel",Passato 00:01 - Tennis Channel [SD | Tennis Channel]
 https://august.ppvtv.icu/embed.html?match=c1cqxdh4&server=1
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 00:30 - Illinois Fighting Illini at Missouri Tigers [HD | ESPN2]
-https://august.ppvtv.icu/embed.html?match=czkgwfc&server=0
-
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 00:30 - Illinois Fighting Illini at Missouri Tigers [SD | ESPN2]
-https://august.ppvtv.icu/embed.html?match=czkgwfc&server=1
-
 #EXTINF:-1 group-title="Basketball – NBA",Domani 00:30 - Portland Trail Blazers vs. Brooklyn Nets [HD | Home]
 https://august.ppvtv.icu/embed.html?match=fzsi629&server=0
 
@@ -309,30 +297,6 @@ https://august.ppvtv.icu/embed.html?match=f1pex7pn&server=2
 
 #EXTINF:-1 group-title="Basketball – NBA",Domani 00:30 - Chicago Bulls vs. Miami Heat [SD | Away]
 https://august.ppvtv.icu/embed.html?match=f1pex7pn&server=3
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Detroit Pistons vs. Boston Celtics [HD | Home]
-https://august.ppvtv.icu/embed.html?match=ffavrph&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Detroit Pistons vs. Boston Celtics [SD | Home]
-https://august.ppvtv.icu/embed.html?match=ffavrph&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Detroit Pistons vs. Boston Celtics [HD | Away]
-https://august.ppvtv.icu/embed.html?match=ffavrph&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Detroit Pistons vs. Boston Celtics [SD | Away]
-https://august.ppvtv.icu/embed.html?match=ffavrph&server=3
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Golden State Warriors vs. Milwaukee Bucks [HD | Home]
-https://august.ppvtv.icu/embed.html?match=fd80bwz&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Golden State Warriors vs. Milwaukee Bucks [SD | Home]
-https://august.ppvtv.icu/embed.html?match=fd80bwz&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Golden State Warriors vs. Milwaukee Bucks [HD | Away]
-https://august.ppvtv.icu/embed.html?match=fd80bwz&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Golden State Warriors vs. Milwaukee Bucks [SD | Away]
-https://august.ppvtv.icu/embed.html?match=fd80bwz&server=3
 
 #EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Phoenix Suns vs. Minnesota Timberwolves [HD | Home]
 https://august.ppvtv.icu/embed.html?match=f1watpcx&server=0
@@ -376,23 +340,11 @@ https://august.ppvtv.icu/embed.html?match=c135ym8g&server=0
 #EXTINF:-1 group-title="Basketball – College Basketball",Domani 01:00 - Prairie View A&M Panthers at Texas Longhorns [SD | SECN+]
 https://august.ppvtv.icu/embed.html?match=c135ym8g&server=1
 
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 01:00 - Seattle Kraken vs. Colorado Avalanche [HD | Altitude Sports]
-https://august.ppvtv.icu/embed.html?match=f18gf29h&server=0
-
-#EXTINF:-1 group-title="Ice Hockey – NHL",Domani 01:00 - Seattle Kraken vs. Colorado Avalanche [SD | Altitude Sports]
-https://august.ppvtv.icu/embed.html?match=f18gf29h&server=1
-
 #EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - New England Patriots at Kansas City Chiefs [HD | ESPN]
 https://august.ppvtv.icu/embed.html?match=c2uyuws&server=0
 
 #EXTINF:-1 group-title="American Football – NFL",Domani 01:15 - New England Patriots at Kansas City Chiefs [SD | ESPN]
 https://august.ppvtv.icu/embed.html?match=c2uyuws&server=1
-
-#EXTINF:-1 group-title="American Football – NFL",Domani 01:20 - Detroit Lions at Minnesota Vikings [HD | NBC]
-https://august.ppvtv.icu/embed.html?match=ccd2jq8&server=0
-
-#EXTINF:-1 group-title="American Football – NFL",Domani 01:20 - Detroit Lions at Minnesota Vikings [SD | NBC]
-https://august.ppvtv.icu/embed.html?match=ccd2jq8&server=1
 
 #EXTINF:-1 group-title="American Football – College Football",Domani 01:30 - Arizona State Sun Devils at Washington Huskies [HD | ESPN]
 https://august.ppvtv.icu/embed.html?match=c1rssctd&server=0
@@ -423,18 +375,6 @@ https://august.ppvtv.icu/embed.html?match=c15g8h41&server=0
 
 #EXTINF:-1 group-title="Basketball – College Basketball",Domani 02:00 - Northern Illinois Huskies at Arizona Wildcats [SD | CBSSN]
 https://august.ppvtv.icu/embed.html?match=c15g8h41&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - Indiana Pacers vs. LA Clippers [HD | Home]
-https://august.ppvtv.icu/embed.html?match=f15szb8z&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - Indiana Pacers vs. LA Clippers [SD | Home]
-https://august.ppvtv.icu/embed.html?match=f15szb8z&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - Indiana Pacers vs. LA Clippers [HD | Away]
-https://august.ppvtv.icu/embed.html?match=f15szb8z&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - Indiana Pacers vs. LA Clippers [SD | Away]
-https://august.ppvtv.icu/embed.html?match=f15szb8z&server=3
 
 #EXTINF:-1 group-title="Basketball – NBA",Domani 03:00 - Indiana Pacers vs. Los Angeles Lakers [HD | NBA TV]
 https://august.ppvtv.icu/embed.html?match=fb4s5uv&server=0
@@ -478,12 +418,6 @@ https://august.ppvtv.icu/embed.html?match=c418ukt&server=0
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 08:00 - 24/7 Family Guy [SD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c418ukt&server=1
 
-#EXTINF:-1 group-title="Basketball – NBL",Domani 08:30 - Tasmania JackJumpers vs. Adelaide 36ers [HD | ESPN]
-https://august.ppvtv.icu/embed.html?match=f1j8xyuc&server=0
-
-#EXTINF:-1 group-title="Basketball – NBL",Domani 08:30 - Tasmania JackJumpers vs. Adelaide 36ers [SD | ESPN]
-https://august.ppvtv.icu/embed.html?match=f1j8xyuc&server=1
-
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 10:28 - 24/7 The Simpsons [HD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c1j7a3d7&server=0
 
@@ -502,18 +436,6 @@ https://august.ppvtv.icu/embed.html?match=c10kdk6z&server=2
 #EXTINF:-1 group-title="American Football – College Football",Domani 16:30 - Louisville Cardinals at Auburn Tigers [SD | SkyCast]
 https://august.ppvtv.icu/embed.html?match=c10kdk6z&server=3
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 18:00 - South Carolina Upstate Spartans at Miami Hurricanes [HD | ACCNX]
-https://august.ppvtv.icu/embed.html?match=c1q8dptw&server=0
-
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 18:00 - South Carolina Upstate Spartans at Miami Hurricanes [SD | ACCNX]
-https://august.ppvtv.icu/embed.html?match=c1q8dptw&server=1
-
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 19:00 - North Florida Ospreys at Texas A&M Aggies [HD | SECN+]
-https://august.ppvtv.icu/embed.html?match=ccnfijb&server=0
-
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 19:00 - North Florida Ospreys at Texas A&M Aggies [SD | SECN+]
-https://august.ppvtv.icu/embed.html?match=ccnfijb&server=1
-
 #EXTINF:-1 group-title="American Football – College Football",Domani 20:00 - Penn State Nittany Lions at Kentucky Wildcats [HD | ESPN]
 https://august.ppvtv.icu/embed.html?match=c2gl80q&server=0
 
@@ -526,17 +448,23 @@ https://august.ppvtv.icu/embed.html?match=c2gl80q&server=2
 #EXTINF:-1 group-title="American Football – College Football",Domani 20:00 - Penn State Nittany Lions at Kentucky Wildcats [SD | SkyCast]
 https://august.ppvtv.icu/embed.html?match=c2gl80q&server=3
 
-#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Athletic Club vs. Real Betis [HD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=fmx3l5i&server=0
+#EXTINF:-1 group-title="American Football – NFL",Passato 21:05 - New York Jets at Arizona Cardinals [HD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1mdphjz&server=0
 
-#EXTINF:-1 group-title="Football – LaLiga",Domani 20:00 - Athletic Club vs. Real Betis [SD | ESPN+]
-https://august.ppvtv.icu/embed.html?match=fmx3l5i&server=1
+#EXTINF:-1 group-title="American Football – NFL",Passato 21:05 - New York Jets at Arizona Cardinals [SD | Fox]
+https://august.ppvtv.icu/embed.html?match=c1mdphjz&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Chelsea vs. Aston Villa [HD | Premier League]
-https://august.ppvtv.icu/embed.html?match=fz5rxjo&server=0
+#EXTINF:-1 group-title="American Football – NFL",Passato 21:25 - Denver Broncos at Las Vegas Raiders [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=c1n7ajbj&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Domani 20:00 - Chelsea vs. Aston Villa [SD | Premier League]
-https://august.ppvtv.icu/embed.html?match=fz5rxjo&server=1
+#EXTINF:-1 group-title="American Football – NFL",Passato 21:25 - Denver Broncos at Las Vegas Raiders [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=c1n7ajbj&server=1
+
+#EXTINF:-1 group-title="American Football – NFL",Passato 21:25 - Dallas Cowboys at Los Angeles Rams [HD | CBS]
+https://august.ppvtv.icu/embed.html?match=cfdgt8q&server=0
+
+#EXTINF:-1 group-title="American Football – NFL",Passato 21:25 - Dallas Cowboys at Los Angeles Rams [SD | CBS]
+https://august.ppvtv.icu/embed.html?match=cfdgt8q&server=1
 
 #EXTINF:-1 group-title="American Football – College Football",Domani 22:00 - Duke Blue Devils at Arizona Wildcats [HD | CW]
 https://august.ppvtv.icu/embed.html?match=c1ntuhwk&server=0
@@ -544,20 +472,38 @@ https://august.ppvtv.icu/embed.html?match=c1ntuhwk&server=0
 #EXTINF:-1 group-title="American Football – College Football",Domani 22:00 - Duke Blue Devils at Arizona Wildcats [SD | CW]
 https://august.ppvtv.icu/embed.html?match=c1ntuhwk&server=1
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 22:00 - Milwaukee Panthers at Vanderbilt Commodores [HD | SECN+]
-https://august.ppvtv.icu/embed.html?match=cghk4dv&server=0
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Utah Jazz vs. Cleveland Cavaliers [HD | Home]
+https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=0
 
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 22:00 - Milwaukee Panthers at Vanderbilt Commodores [SD | SECN+]
-https://august.ppvtv.icu/embed.html?match=cghk4dv&server=1
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Utah Jazz vs. Cleveland Cavaliers [SD | Home]
+https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Utah Jazz vs. Cleveland Cavaliers [HD | Away]
+https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=2
+
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Utah Jazz vs. Cleveland Cavaliers [SD | Away]
+https://august.ppvtv.icu/embed.html?match=f6k8cp5&server=3
+
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Sacramento Kings vs. Miami Heat [HD | Home]
+https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Sacramento Kings vs. Miami Heat [SD | Home]
+https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Sacramento Kings vs. Miami Heat [HD | Away]
+https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=2
+
+#EXTINF:-1 group-title="Basketball – NBA",Passato 23:00 - Sacramento Kings vs. Miami Heat [SD | Away]
+https://august.ppvtv.icu/embed.html?match=f1eeyw98&server=3
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Passato 23:00 - Los Angeles Kings vs. Buffalo Sabres [HD | MSGB]
+https://august.ppvtv.icu/embed.html?match=f1al9m1l&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – NHL",Passato 23:00 - Los Angeles Kings vs. Buffalo Sabres [SD | MSGB]
+https://august.ppvtv.icu/embed.html?match=f1al9m1l&server=1
 
 #EXTINF:-1 group-title="Miscellaneous – PPV",Domani 23:00 - Kill Tony LIVE New Year's Eve 2026 [HD | PPV]
 https://august.ppvtv.icu/embed.html?match=cizna4&server=0
 
 #EXTINF:-1 group-title="Miscellaneous – PPV",Domani 23:00 - Kill Tony LIVE New Year's Eve 2026 [SD | PPV]
 https://august.ppvtv.icu/embed.html?match=cizna4&server=1
-
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 23:30 - Utah State Aggies at George Washington Revolutionaries [HD | CBSSN]
-https://august.ppvtv.icu/embed.html?match=ck768pq&server=0
-
-#EXTINF:-1 group-title="Basketball – College Basketball",Domani 23:30 - Utah State Aggies at George Washington Revolutionaries [SD | CBSSN]
-https://august.ppvtv.icu/embed.html?match=ck768pq&server=1

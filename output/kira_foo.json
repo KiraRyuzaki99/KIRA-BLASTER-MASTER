@@ -12,78 +12,6 @@
     "servers": []
   },
   {
-    "title": "NFL Redzone NFL",
-    "category": "NFL Redzone",
-    "logo": "https://cdn.img4every1.org/league/nfl-streams/logo.webp",
-    "start_iso": "2026-12-20T17:30:00.000Z",
-    "end_iso": "2026-12-21T01:00:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "19:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/nfl-redzone",
-    "servers": []
-  },
-  {
-    "title": "Houston Rockets Toronto Raptors",
-    "category": "Houston Rockets",
-    "logo": "https://cdn.img4every1.org/team/houston-rockets/logo.webp",
-    "start_iso": "2026-12-20T20:30:00.000Z",
-    "end_iso": "2026-12-20T23:05:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "22:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/houston-rockets-vs-toronto-raptors",
-    "servers": []
-  },
-  {
-    "title": "Phoenix Suns Memphis Grizzlies",
-    "category": "Phoenix Suns",
-    "logo": "https://cdn.img4every1.org/team/phoenix-suns/logo.webp",
-    "start_iso": "2026-12-20T21:00:00.000Z",
-    "end_iso": "2026-12-20T23:35:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "23:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/phoenix-suns-vs-memphis-grizzlies",
-    "servers": []
-  },
-  {
-    "title": "New York Jets Arizona Cardinals",
-    "category": "New York Jets",
-    "logo": "https://cdn.img4every1.org/team/new-york-jets/logo.webp",
-    "start_iso": "2026-12-20T21:05:00.000Z",
-    "end_iso": "2026-12-21T00:15:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "23:05",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/new-york-jets-vs-arizona-cardinals",
-    "servers": []
-  },
-  {
-    "title": "Los Angeles Rams Dallas Cowboys",
-    "category": "Los Angeles Rams",
-    "logo": "https://cdn.img4every1.org/team/los-angeles-rams/logo.webp",
-    "start_iso": "2026-12-20T21:25:00.000Z",
-    "end_iso": "2026-12-21T00:35:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "23:25",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/los-angeles-rams-vs-dallas-cowboys",
-    "servers": []
-  },
-  {
-    "title": "Las Vegas Raiders Denver Broncos",
-    "category": "Las Vegas Raiders",
-    "logo": "https://cdn.img4every1.org/team/las-vegas-raiders/logo.webp",
-    "start_iso": "2026-12-20T21:25:00.000Z",
-    "end_iso": "2026-12-21T00:35:00.000Z",
-    "date": "Sunday, 20 December 2026",
-    "time": "23:25",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/las-vegas-raiders-vs-denver-broncos",
-    "servers": []
-  },
-  {
     "title": "Utah Jazz Cleveland Cavaliers",
     "category": "Utah Jazz",
     "logo": "https://cdn.img4every1.org/team/utah-jazz/logo.webp",
@@ -115,7 +43,7 @@
     "end_iso": "2026-12-21T02:35:00.000Z",
     "date": "Monday, 21 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/san-antonio-spurs-vs-new-orleans-pelicans",
     "servers": []
   },
@@ -127,7 +55,7 @@
     "end_iso": "2026-12-21T02:35:00.000Z",
     "date": "Monday, 21 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/atlanta-hawks-vs-oklahoma-city-thunder",
     "servers": []
   },
@@ -139,7 +67,7 @@
     "end_iso": "2026-12-21T03:35:00.000Z",
     "date": "Monday, 21 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/boston-celtics-vs-detroit-pistons",
     "servers": []
   },
@@ -151,7 +79,7 @@
     "end_iso": "2026-12-21T03:35:00.000Z",
     "date": "Monday, 21 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/milwaukee-bucks-vs-golden-state-warriors",
     "servers": []
   },
@@ -264,6 +192,54 @@
     "servers": []
   },
   {
+    "title": "Portland Trail Blazers Brooklyn Nets",
+    "category": "Portland Trail Blazers",
+    "logo": "https://cdn.img4every1.org/team/portland-trail-blazers/logo.webp",
+    "start_iso": "2026-12-22T00:30:00.000Z",
+    "end_iso": "2026-12-22T03:05:00.000Z",
+    "date": "Tuesday, 22 December 2026",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/portland-trail-blazers-vs-brooklyn-nets",
+    "servers": []
+  },
+  {
+    "title": "Miami Heat Chicago Bulls",
+    "category": "Miami Heat",
+    "logo": "https://cdn.img4every1.org/team/miami-heat/logo.webp",
+    "start_iso": "2026-12-22T00:30:00.000Z",
+    "end_iso": "2026-12-22T03:05:00.000Z",
+    "date": "Tuesday, 22 December 2026",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/miami-heat-vs-chicago-bulls",
+    "servers": []
+  },
+  {
+    "title": "Minnesota Timberwolves Phoenix Suns",
+    "category": "Minnesota Timberwolves",
+    "logo": "https://cdn.img4every1.org/team/minnesota-timberwolves/logo.webp",
+    "start_iso": "2026-12-22T01:00:00.000Z",
+    "end_iso": "2026-12-22T03:35:00.000Z",
+    "date": "Tuesday, 22 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/minnesota-timberwolves-vs-phoenix-suns",
+    "servers": []
+  },
+  {
+    "title": "New Orleans Pelicans Memphis Grizzlies",
+    "category": "New Orleans Pelicans",
+    "logo": "https://cdn.img4every1.org/team/new-orleans-pelicans/logo.webp",
+    "start_iso": "2026-12-22T01:00:00.000Z",
+    "end_iso": "2026-12-22T03:35:00.000Z",
+    "date": "Tuesday, 22 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/new-orleans-pelicans-vs-memphis-grizzlies",
+    "servers": []
+  },
+  {
     "title": "Kansas City Chiefs New England Patriots",
     "category": "Kansas City Chiefs",
     "logo": "https://cdn.img4every1.org/team/kansas-city-chiefs/logo.webp",
@@ -273,6 +249,18 @@
     "time": "03:15",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/kansas-city-chiefs-vs-new-england-patriots",
+    "servers": []
+  },
+  {
+    "title": "Inter Milan Lazio",
+    "category": "Inter Milan",
+    "logo": "https://cdn.img4every1.org/team/inter-milan/logo.webp",
+    "start_iso": "2026-12-22T20:00:00.000Z",
+    "end_iso": "2026-12-22T22:30:00.000Z",
+    "date": "Tuesday, 22 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/inter-milan-vs-lazio",
     "servers": []
   }
 ]

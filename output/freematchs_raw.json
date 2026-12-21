@@ -10,16 +10,16 @@
       "strLeagueBadge": "/api/img.php?p=604f7c7da714ce451982da7936b5bb67.png",
       "strHomeTeam": "Maccabi Haifa",
       "strAwayTeam": "Maccabi Tel Aviv",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-21",
       "strTime": "18:30:00",
       "strHomeTeamBadge": "/api/img.php?p=c603ab7e5370cdc636315175bfdcab29.png",
       "strAwayTeamBadge": "/api/img.php?p=4a54f97ecfcb01472aecc8692022df0c.png",
       "strThumb": "/api/img.php?p=acd1762fd509170ad0ad096c74d027bf.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "31",
       "api_time_prev": "2026-12-19T18:00:00",
       "epg_added": [
         "s_1795107830_25d8e0",
@@ -49,7 +49,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2505911",
@@ -209,16 +209,16 @@
       "strLeagueBadge": "/api/img.php?p=7cb61fb41f31551252972858de84a6c4.png",
       "strHomeTeam": "Rio Ave",
       "strAwayTeam": "Benfica",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-21",
       "strTime": "18:45:00",
       "strHomeTeamBadge": "/api/img.php?p=4e719db31f48295b4e3188a87afab113.png",
       "strAwayTeamBadge": "/api/img.php?p=4b5ca6b36e832f827bee898326579224.png",
       "strThumb": "/api/img.php?p=950b514029dea98f1d5d1480039c5ee2.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "15",
       "api_time_prev": "2026-12-20T16:00:00",
       "epg_added": [
         "340",
@@ -249,7 +249,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2514064",
@@ -411,44 +411,6 @@
           "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2539510",
-      "strTimestamp": "2026-12-21T17:00:00",
-      "strEvent": "Wolfsburg Women vs Union Berlin Women",
-      "strSport": "Soccer",
-      "strLeague": "Germany Women Bundesliga",
-      "strLeagueBadge": "/api/img.php?p=013479ced3d52d2a99647b01d96b9e2b.png",
-      "strHomeTeam": "Wolfsburg Women",
-      "strAwayTeam": "Union Berlin Women",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-21",
-      "strTime": "17:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=d88b069629fd1b33e538c2d59937c639.png",
-      "strAwayTeamBadge": "/api/img.php?p=f860d1003facb651092cb371b510525c.png",
-      "strThumb": "",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "api_time_prev": "2026-12-20T13:00:00",
-      "epg_added": [
-        "s_1797524827_63065d"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Sport1 (Germany)",
-          "url": "https://liveon1.li/sonic/index.php?a=1253638153",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -745,16 +707,16 @@
       "strLeagueBadge": "/api/img.php?p=0e1100b64af6a082e295846da9749935.png",
       "strHomeTeam": "Universitatea Craiova",
       "strAwayTeam": "Oțelul Galați",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-21",
       "strTime": "18:00:00",
       "strHomeTeamBadge": "/api/img.php?p=3fbc28eeca0e30725b1fd36e34052bed.png",
       "strAwayTeamBadge": "/api/img.php?p=576f308712916ffc1605593c76aa39ac.png",
       "strThumb": "/api/img.php?p=ee377fefb71fa959f0c76fb7a568dae9.jpg",
-      "strStatus": "NS",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "45+6",
       "epg_added": [
         "312",
         "s_1796530857_fae89d",
@@ -797,7 +759,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2506330",
@@ -1035,167 +997,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2527864",
-      "strTimestamp": "2026-12-21T17:00:00",
-      "strEvent": "Trabzonspor vs Kocaelispor",
-      "strSport": "Soccer",
-      "strLeague": "Turkish Super Lig",
-      "strLeagueBadge": "/api/img.php?p=2d8ac3c382218a1657325ba075c2734b.png",
-      "strHomeTeam": "Trabzonspor",
-      "strAwayTeam": "Kocaelispor",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-21",
-      "strTime": "17:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=21bda77276f91f80e8c00343c4be5806.png",
-      "strAwayTeamBadge": "/api/img.php?p=5ce5270a3833e2b256bb660167289cc3.png",
-      "strThumb": "/api/img.php?p=b6900100d4ee49efe099d63479687136.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "95",
-        "313",
-        "s_1795122996_aefa50",
-        "s_1796530369_77bec2",
-        "333",
-        "s_1797604983_78b0cf",
-        "289",
-        "s_1796498763_85a4c0"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Prima Sport 2",
-          "url": "https://liveon1.li/sonic/index.php?a=1971796275",
-          "language": "RO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Tring Sport 2 Albania",
-          "url": "https://liveon1.li/sonic/index.php?a=1490222351",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Match Futbol 1",
-          "url": "https://liveon1.li/sonic/index.php?a=634525957",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 95,
-          "name": "Bein Sports 3 Australia",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal16_3",
-          "language": "AU",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 103,
-          "name": "Match Sports 1 Rusia",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal2_4",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 289,
-          "name": "Match Futbol 1 Russia",
-          "url": "https://asiria.is/match1.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 289,
-          "name": "Match Futbol 1 Russia",
-          "url": "https://asiria.is/match1.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 313,
-          "name": "PrimaSport 2",
-          "url": "https://asiria.is/primasport2.php",
-          "language": "RO",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 330,
-          "name": "BeinSports USA",
-          "url": "https://asiria.is/bein.php",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 333,
-          "name": "SuperSport 2 Albania",
-          "url": "https://asiria.is/supersport2albania.php",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
       "idEvent": "2573377",
       "strTimestamp": "2026-12-21T17:00:00",
       "strEvent": "Al-Ittihad vs Al-Shabab",
@@ -1204,16 +1005,16 @@
       "strLeagueBadge": "/api/img.php?p=25ef85923818dbbf733667d8ec18cbe7.png",
       "strHomeTeam": "Al-Ittihad",
       "strAwayTeam": "Al-Shabab",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "4",
+      "intAwayScore": "4",
       "dateEvent": "2026-12-21",
       "strTime": "17:00:00",
       "strHomeTeamBadge": "/api/img.php?p=45019cbd74e14977f949604a2d344575.png",
       "strAwayTeamBadge": "/api/img.php?p=c33331bd403f3ddf6cc7ba99918b95f1.png",
       "strThumb": "/api/img.php?p=6a2e4c6c8382f560f24f11f066f1ff09.jpg",
-      "strStatus": "NS",
+      "strStatus": "2H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "90+5",
       "api_time_prev": "2026-12-21T17:30:00",
       "streams": [
         {
@@ -1241,106 +1042,6 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2480810",
-      "strTimestamp": "2026-12-21T16:00:00",
-      "strEvent": "Oceláři Třinec vs Plzen",
-      "strSport": "Ice Hockey",
-      "strLeague": "Czech Extraliga",
-      "strLeagueBadge": "/api/img.php?p=449e37f035b6e52b470d08b472a95635.png",
-      "strHomeTeam": "Oceláři Třinec",
-      "strAwayTeam": "Plzen",
-      "intHomeScore": "1",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-21",
-      "strTime": "16:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=5d37326bf26856f66cb6f7862ece4735.png",
-      "strAwayTeamBadge": "/api/img.php?p=49b68e5806556533a7853ac75745ba8a.png",
-      "strThumb": "",
-      "strStatus": "P2",
-      "featured": false,
-      "strProgress": "6",
-      "epg_added": [
-        "302",
-        "s_1796499741_1e2446"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Viju Sport +",
-          "url": "https://liveon1.li/sonic/index.php?a=1618960990",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "other",
-          "channel_id": 302,
-          "name": "Viju Sport +",
-          "url": "https://asiria.is/vijusportplus.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2506950",
-      "strTimestamp": "2026-12-21T16:10:00",
-      "strEvent": "Dinamo Minsk vs Salavat Yulaev Ufa",
-      "strSport": "Ice Hockey",
-      "strLeague": "Russian KHL",
-      "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
-      "strHomeTeam": "Dinamo Minsk",
-      "strAwayTeam": "Salavat Yulaev Ufa",
-      "intHomeScore": "3",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-21",
-      "strTime": "16:10:00",
-      "strHomeTeamBadge": "/api/img.php?p=5afff0d8ed20b6c197fac2a6d9df9531.png",
-      "strAwayTeamBadge": "/api/img.php?p=403a072db42a8a7323716963e64459ae.png",
-      "strThumb": "/api/img.php?p=7ef9a19623e8ebee84ab6ab963c58434.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "19",
-      "epg_added": [
-        "209",
-        "s_1794961555_2eab02"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Match TV",
-          "url": "https://liveon1.li/sonic/index.php?a=104730497",
-          "language": "ru",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 209,
-          "name": "Match!",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal1_4_2",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -1352,16 +1053,16 @@
       "strLeagueBadge": "/api/img.php?p=bca3225d446e5fa3e7693adec6d1e5ea.png",
       "strHomeTeam": "HC Fribourg-Gottéron",
       "strAwayTeam": "SCL Tigers",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-21",
       "strTime": "18:45:00",
       "strHomeTeamBadge": "/api/img.php?p=18b647f82763ac4e73b0b522e7ceae47.png",
       "strAwayTeamBadge": "/api/img.php?p=5cd4cf23215c82b8fde1edf88c3dd4c4.png",
       "strThumb": "/api/img.php?p=103c81647e8696a375a6bf8e92d9a7fa.jpg",
-      "strStatus": "NS",
+      "strStatus": "P1",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "11",
       "epg_added": [
         "302",
         "s_1796499741_1e2446"
@@ -1391,7 +1092,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2592068",
@@ -4726,14 +4427,14 @@
       "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
       "strHomeTeam": "Middle Tennessee",
       "strAwayTeam": "Appalachian State",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "7",
+      "intAwayScore": "37",
       "dateEvent": "2026-12-21",
       "strTime": "16:00:00",
       "strHomeTeamBadge": "/api/img.php?p=a02b04b325477a90cb6628e62f098ba7.png",
       "strAwayTeamBadge": "/api/img.php?p=03b79cb64e674bf722757b93ae1add8f.png",
       "strThumb": "",
-      "strStatus": "",
+      "strStatus": "Q3",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -5301,6 +5002,16 @@
       "streams": [
         {
           "tier": "owner",
+          "name": "Sport1 (Germany)",
+          "url": "https://liveon1.li/sonic/index.php?a=1253638153",
+          "language": "DE",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
           "channel_id": 201,
           "name": "P13 Sky Main Event",
           "url": "https://freematchs26.blogspot.com/p/zo.html?id=a13",
@@ -5499,5 +5210,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 94
+  "count": 90
 }

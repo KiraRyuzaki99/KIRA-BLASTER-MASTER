@@ -12,54 +12,6 @@
     "servers": []
   },
   {
-    "title": "Utah Jazz Cleveland Cavaliers",
-    "category": "Utah Jazz",
-    "logo": "https://cdn.img4every1.org/team/utah-jazz/logo.webp",
-    "start_iso": "2026-12-20T23:00:00.000Z",
-    "end_iso": "2026-12-21T01:35:00.000Z",
-    "date": "Monday, 21 December 2026",
-    "time": "01:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/utah-jazz-vs-cleveland-cavaliers",
-    "servers": []
-  },
-  {
-    "title": "Miami Heat Sacramento Kings",
-    "category": "Miami Heat",
-    "logo": "https://cdn.img4every1.org/team/miami-heat/logo.webp",
-    "start_iso": "2026-12-20T23:00:00.000Z",
-    "end_iso": "2026-12-21T01:35:00.000Z",
-    "date": "Monday, 21 December 2026",
-    "time": "01:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/miami-heat-vs-sacramento-kings",
-    "servers": []
-  },
-  {
-    "title": "San Antonio Spurs New Orleans Pelicans",
-    "category": "San Antonio Spurs",
-    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
-    "start_iso": "2026-12-21T00:00:00.000Z",
-    "end_iso": "2026-12-21T02:35:00.000Z",
-    "date": "Monday, 21 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/san-antonio-spurs-vs-new-orleans-pelicans",
-    "servers": []
-  },
-  {
-    "title": "Atlanta Hawks Oklahoma City Thunder",
-    "category": "Atlanta Hawks",
-    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
-    "start_iso": "2026-12-21T00:00:00.000Z",
-    "end_iso": "2026-12-21T02:35:00.000Z",
-    "date": "Monday, 21 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/atlanta-hawks-vs-oklahoma-city-thunder",
-    "servers": []
-  },
-  {
     "title": "Boston Celtics Detroit Pistons",
     "category": "Boston Celtics",
     "logo": "https://cdn.img4every1.org/team/boston-celtics/logo.webp",
@@ -91,7 +43,7 @@
     "end_iso": "2026-12-21T04:30:00.000Z",
     "date": "Monday, 21 December 2026",
     "time": "03:20",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/minnesota-vikings-vs-detroit-lions",
     "servers": []
   },
@@ -103,7 +55,7 @@
     "end_iso": "2026-12-21T05:35:00.000Z",
     "date": "Monday, 21 December 2026",
     "time": "05:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/los-angeles-clippers-vs-indiana-pacers",
     "servers": []
   },
@@ -237,6 +189,18 @@
     "time": "03:00",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/new-orleans-pelicans-vs-memphis-grizzlies",
+    "servers": []
+  },
+  {
+    "title": "San Antonio Spurs Milwaukee Bucks",
+    "category": "San Antonio Spurs",
+    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
+    "start_iso": "2026-12-22T01:00:00.000Z",
+    "end_iso": "2026-12-22T03:35:00.000Z",
+    "date": "Tuesday, 22 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/san-antonio-spurs-vs-milwaukee-bucks",
     "servers": []
   },
   {

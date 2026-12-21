@@ -1,44 +1,8 @@
 {
-  "https://sportshaze.link/watch-1541-basketball-utah-jazz-cleveland-cavaliers-1/": {
-    "home": "Cleveland Cavaliers",
-    "away": "Utah Jazz",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1542-basketball-sacramento-kings-miami-heat-1/": {
-    "home": "Miami Heat",
-    "away": "Sacramento Kings",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1543-basketball-oklahoma-city-thunder-atlanta-hawks-1/": {
-    "home": "Atlanta Hawks",
-    "away": "Oklahoma City Thunder",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1544-basketball-san-antonio-spurs-new-orleans-pelicans-1/": {
-    "home": "New Orleans Pelicans",
-    "away": "San Antonio Spurs",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1545-basketball-detroit-pistons-boston-celtics-1/": {
     "home": "Boston Celtics",
     "away": "Detroit Pistons",
-    "league": "Basketball",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -47,7 +11,7 @@
   "https://sportshaze.link/watch-1546-basketball-golden-state-warriors-milwaukee-bucks-1/": {
     "home": "Milwaukee Bucks",
     "away": "Golden State Warriors",
-    "league": "Basketball",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -56,8 +20,17 @@
   "https://sportshaze.link/watch-1547-basketball-indiana-pacers-la-clippers-1/": {
     "home": "LA Clippers",
     "away": "Indiana Pacers",
-    "league": "Basketball",
-    "time": "04:00",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1555-hockey-seattle-kraken-colorado-avalanche-1/": {
+    "home": "Colorado Avalanche",
+    "away": "Seattle Kraken",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -84,6 +57,69 @@
     "home": "Memphis Grizzlies",
     "away": "Phoenix Suns",
     "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1541-basketball-utah-jazz-cleveland-cavaliers-1/": {
+    "home": "Cleveland Cavaliers",
+    "away": "Utah Jazz",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1542-basketball-sacramento-kings-miami-heat-1/": {
+    "home": "Miami Heat",
+    "away": "Sacramento Kings",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1543-basketball-oklahoma-city-thunder-atlanta-hawks-1/": {
+    "home": "Atlanta Hawks",
+    "away": "Oklahoma City Thunder",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1544-basketball-san-antonio-spurs-new-orleans-pelicans-1/": {
+    "home": "New Orleans Pelicans",
+    "away": "San Antonio Spurs",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1548-hockey-ottawa-senators-chicago-blackhawks-1/": {
+    "home": "Chicago Blackhawks",
+    "away": "Ottawa Senators",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1549-hockey-philadelphia-flyers-boston-bruins-1/": {
+    "home": "Boston Bruins",
+    "away": "Philadelphia Flyers",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1550-hockey-tampa-bay-lightning-detroit-red-wings-1/": {
+    "home": "Detroit Red Wings",
+    "away": "Tampa Bay Lightning",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -119,42 +155,6 @@
   "https://sportshaze.link/watch-1554-hockey-anaheim-ducks-edmonton-oilers-1/": {
     "home": "Edmonton Oilers",
     "away": "Anaheim Ducks",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1555-hockey-seattle-kraken-colorado-avalanche-1/": {
-    "home": "Colorado Avalanche",
-    "away": "Seattle Kraken",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1548-hockey-ottawa-senators-chicago-blackhawks-1/": {
-    "home": "Chicago Blackhawks",
-    "away": "Ottawa Senators",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1549-hockey-philadelphia-flyers-boston-bruins-1/": {
-    "home": "Boston Bruins",
-    "away": "Philadelphia Flyers",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1550-hockey-tampa-bay-lightning-detroit-red-wings-1/": {
-    "home": "Detroit Red Wings",
-    "away": "Tampa Bay Lightning",
     "league": "Hockey",
     "time": "",
     "servers": [],
@@ -215,20 +215,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1579-boxing-jarrell-miller-tony-yoka-1/": {
-    "home": "Tony Yoka",
-    "away": "Jarrell Miller",
-    "league": "Boxing",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1572-nfl-detroit-lions-minnesota-vikings-1/": {
     "home": "Minnesota Vikings",
     "away": "Detroit Lions",
     "league": "NFL",
-    "time": "02:20",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -327,6 +318,15 @@
     "home": "Los Angeles Rams",
     "away": "Dallas Cowboys",
     "league": "NFL",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1579-boxing-jarrell-miller-tony-yoka-1/": {
+    "home": "Tony Yoka",
+    "away": "Jarrell Miller",
+    "league": "Boxing",
     "time": "",
     "servers": [],
     "resolved_at": null,

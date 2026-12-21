@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-21T14:20:34.949708+00:00",
+  "generated_at": "2026-12-21T15:02:57.257423+00:00",
   "count": 31,
   "with_servers": 0,
   "events": [
+    {
+      "home": "Al Riyadh",
+      "away": "Al Hilal",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1582-saudi-pro-league-al-hilal-al-riyadh-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
     {
       "home": "Chelsea",
       "away": "Aston Villa",
@@ -34,36 +49,6 @@
       "ready_hint": false
     },
     {
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "time": "21:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "La Liga",
-      "page_url": "https://sportshaze.link/watch-1581-la-liga-real-betis-athletic-club-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Al Riyadh",
-      "away": "Al Hilal",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "time": "15:45",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Saudi Pro League",
-      "page_url": "https://sportshaze.link/watch-1582-saudi-pro-league-al-hilal-al-riyadh-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
       "home": "Al Ittihad",
       "away": "Al Shabab",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
@@ -73,6 +58,21 @@
       "status": "NEXT",
       "league": "Saudi Pro League",
       "page_url": "https://sportshaze.link/watch-1583-saudi-pro-league-al-shabab-al-ittihad-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+      "time": "21:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "La Liga",
+      "page_url": "https://sportshaze.link/watch-1581-la-liga-real-betis-athletic-club-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

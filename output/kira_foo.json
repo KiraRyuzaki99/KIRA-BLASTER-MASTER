@@ -12,90 +12,6 @@
     "servers": []
   },
   {
-    "title": "WWE Monday Night RAW WWE",
-    "category": "WWE Monday Night RAW",
-    "logo": "https://cdn.img4every1.org/league/wwe-live-stream-free/logo.webp",
-    "start_iso": "2026-12-22T00:00:00.000Z",
-    "end_iso": "2026-12-22T04:00:00.000Z",
-    "date": "Tuesday, 22 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/wwe-monday-night-raw",
-    "servers": []
-  },
-  {
-    "title": "Portland Trail Blazers Brooklyn Nets",
-    "category": "Portland Trail Blazers",
-    "logo": "https://cdn.img4every1.org/team/portland-trail-blazers/logo.webp",
-    "start_iso": "2026-12-22T00:30:00.000Z",
-    "end_iso": "2026-12-22T03:05:00.000Z",
-    "date": "Tuesday, 22 December 2026",
-    "time": "02:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/portland-trail-blazers-vs-brooklyn-nets",
-    "servers": []
-  },
-  {
-    "title": "Miami Heat Chicago Bulls",
-    "category": "Miami Heat",
-    "logo": "https://cdn.img4every1.org/team/miami-heat/logo.webp",
-    "start_iso": "2026-12-22T00:30:00.000Z",
-    "end_iso": "2026-12-22T03:05:00.000Z",
-    "date": "Tuesday, 22 December 2026",
-    "time": "02:30",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/miami-heat-vs-chicago-bulls",
-    "servers": []
-  },
-  {
-    "title": "Minnesota Timberwolves Phoenix Suns",
-    "category": "Minnesota Timberwolves",
-    "logo": "https://cdn.img4every1.org/team/minnesota-timberwolves/logo.webp",
-    "start_iso": "2026-12-22T01:00:00.000Z",
-    "end_iso": "2026-12-22T03:35:00.000Z",
-    "date": "Tuesday, 22 December 2026",
-    "time": "03:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/minnesota-timberwolves-vs-phoenix-suns",
-    "servers": []
-  },
-  {
-    "title": "New Orleans Pelicans Memphis Grizzlies",
-    "category": "New Orleans Pelicans",
-    "logo": "https://cdn.img4every1.org/team/new-orleans-pelicans/logo.webp",
-    "start_iso": "2026-12-22T01:00:00.000Z",
-    "end_iso": "2026-12-22T03:35:00.000Z",
-    "date": "Tuesday, 22 December 2026",
-    "time": "03:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/new-orleans-pelicans-vs-memphis-grizzlies",
-    "servers": []
-  },
-  {
-    "title": "San Antonio Spurs Milwaukee Bucks",
-    "category": "San Antonio Spurs",
-    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
-    "start_iso": "2026-12-22T01:00:00.000Z",
-    "end_iso": "2026-12-22T03:35:00.000Z",
-    "date": "Tuesday, 22 December 2026",
-    "time": "03:00",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/san-antonio-spurs-vs-milwaukee-bucks",
-    "servers": []
-  },
-  {
-    "title": "Kansas City Chiefs New England Patriots",
-    "category": "Kansas City Chiefs",
-    "logo": "https://cdn.img4every1.org/team/kansas-city-chiefs/logo.webp",
-    "start_iso": "2026-12-22T01:15:00.000Z",
-    "end_iso": "2026-12-22T04:25:00.000Z",
-    "date": "Tuesday, 22 December 2026",
-    "time": "03:15",
-    "status": "live",
-    "event_url": "https://www.footystreams.pk/events/kansas-city-chiefs-vs-new-england-patriots",
-    "servers": []
-  },
-  {
     "title": "Los Angeles Lakers Indiana Pacers",
     "category": "Los Angeles Lakers",
     "logo": "https://cdn.img4every1.org/team/los-angeles-lakers/logo.webp",
@@ -115,7 +31,7 @@
     "end_iso": "2026-12-22T06:05:00.000Z",
     "date": "Tuesday, 22 December 2026",
     "time": "05:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://www.footystreams.pk/events/los-angeles-clippers-vs-denver-nuggets",
     "servers": []
   },
@@ -285,6 +201,18 @@
     "time": "02:30",
     "status": "next",
     "event_url": "https://www.footystreams.pk/events/boston-celtics-vs-portland-trail-blazers",
+    "servers": []
+  },
+  {
+    "title": "Philadelphia 76ers Houston Rockets",
+    "category": "Philadelphia 76ers",
+    "logo": "https://cdn.img4every1.org/team/philadelphia-76ers/logo.webp",
+    "start_iso": "2026-12-24T00:30:00.000Z",
+    "end_iso": "2026-12-24T03:05:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://www.footystreams.pk/events/philadelphia-76ers-vs-houston-rockets",
     "servers": []
   }
 ]

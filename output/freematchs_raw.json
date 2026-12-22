@@ -10,16 +10,16 @@
       "strLeagueBadge": "/api/img.php?p=7cb61fb41f31551252972858de84a6c4.png",
       "strHomeTeam": "Braga",
       "strAwayTeam": "Académico de Viseu",
-      "intHomeScore": "0",
-      "intAwayScore": "0",
+      "intHomeScore": "1",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-22",
       "strTime": "18:45:00",
       "strHomeTeamBadge": "/api/img.php?p=81f73f320d539bf3bdd95528508a871a.png",
       "strAwayTeamBadge": "/api/img.php?p=04387befdd12d4fb66a4573ec782e7cf.png",
       "strThumb": "/api/img.php?p=007c4b70d831afb1813725dedc0629aa.jpg",
-      "strStatus": "1H",
+      "strStatus": "2H",
       "featured": false,
-      "strProgress": "16",
+      "strProgress": "72",
       "api_time_prev": "2026-12-20T16:00:00",
       "epg_added": [
         "s_1797524012_1060a4",
@@ -190,16 +190,16 @@
       "strLeagueBadge": "/api/img.php?p=59e8107adf16ac877cafdfbb87d434bf.png",
       "strHomeTeam": "Inter Milan",
       "strAwayTeam": "Lazio",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-22",
       "strTime": "20:00:00",
       "strHomeTeamBadge": "/api/img.php?p=3f4e89f1ceb96a4b80744291a9581132.png",
       "strAwayTeamBadge": "/api/img.php?p=1727917785ffee2bde2113efb591f3fa.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "11",
       "epg_added": [
         "87",
         "99",
@@ -367,7 +367,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2565627",
@@ -477,16 +477,16 @@
       "strLeagueBadge": "/api/img.php?p=09961b23a5b4396a334981de4c103b43.png",
       "strHomeTeam": "Lyon-Villeurbanne",
       "strAwayTeam": "FC Barcelona Basquet",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "63",
+      "intAwayScore": "60",
       "dateEvent": "2026-12-22",
       "strTime": "19:00:00",
       "strHomeTeamBadge": "/api/img.php?p=10b16cc7d515a6bb2199457ea730d1d4.png",
       "strAwayTeamBadge": "/api/img.php?p=09c8525244e7c404560a58232526622e.png",
       "strThumb": "/api/img.php?p=4c00dc776efa4e269bd5d7c84d566a42.jpg",
-      "strStatus": "NS",
+      "strStatus": "Q3",
       "featured": false,
-      "strProgress": "0",
+      "strProgress": "7",
       "epg_added": [
         "138",
         "s_1795110083_47eef7"
@@ -539,16 +539,16 @@
       "strLeagueBadge": "/api/img.php?p=09961b23a5b4396a334981de4c103b43.png",
       "strHomeTeam": "Bayern München Basketball",
       "strAwayTeam": "Olympiacos BC",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "45",
+      "intAwayScore": "59",
       "dateEvent": "2026-12-22",
       "strTime": "19:00:00",
       "strHomeTeamBadge": "/api/img.php?p=9caacb3fa51d6f6a6136bcd2052ee671.png",
       "strAwayTeamBadge": "/api/img.php?p=ec30b64e538638f76d2475cc19748e4a.png",
       "strThumb": "/api/img.php?p=6bcb4fb5bbda39a85398094d80d16eee.jpg",
-      "strStatus": "NS",
+      "strStatus": "Q3",
       "featured": false,
-      "strProgress": "0",
+      "strProgress": "8",
       "epg_added": [
         "294",
         "295",
@@ -638,16 +638,16 @@
       "strLeagueBadge": "/api/img.php?p=fbf5dbe4a35e63b311bf6ed313716650.png",
       "strHomeTeam": "BC Roma SPQR",
       "strAwayTeam": "Basquet Manresa",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "13",
+      "intAwayScore": "9",
       "dateEvent": "2026-12-22",
       "strTime": "20:00:00",
       "strHomeTeamBadge": "/api/img.php?p=12b9f7eee58535e4b51075ba4d2111e7.png",
       "strAwayTeamBadge": "/api/img.php?p=204a7ccbaf9a773b172e0e747ec52719.png",
       "strThumb": "/api/img.php?p=1ee02b1d6949281a343fd282341f1316.jpg",
-      "strStatus": "NS",
+      "strStatus": "Q1",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "6",
       "streams": [
         {
           "tier": "owner",
@@ -686,41 +686,6 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2588946",
-      "strTimestamp": "2026-12-22T18:00:00",
-      "strEvent": "Gernika KESB Women vs CD Ibaeta Women",
-      "strSport": "Basketball",
-      "strLeague": "Spanish Liga Femenina de Baloncesto",
-      "strLeagueBadge": "/api/img.php?p=e5a07ff71c999ae5d1744211dd21dafa.png",
-      "strHomeTeam": "Gernika KESB Women",
-      "strAwayTeam": "CD Ibaeta Women",
-      "intHomeScore": "39",
-      "intAwayScore": "34",
-      "dateEvent": "2026-12-22",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=9f6fab53f2f356741c115026e533dfac.png",
-      "strAwayTeamBadge": "/api/img.php?p=56b95819b0fce328a1788eccf451a460.png",
-      "strThumb": "",
-      "strStatus": "Q3",
-      "featured": false,
-      "strProgress": "1",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 252,
-          "name": "P35 Movistar Deportes 2",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a35",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -732,16 +697,16 @@
       "strLeagueBadge": "/api/img.php?p=e5a07ff71c999ae5d1744211dd21dafa.png",
       "strHomeTeam": "Valencia Basket Women",
       "strAwayTeam": "CB Jairis Women",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "17",
+      "intAwayScore": "26",
       "dateEvent": "2026-12-22",
       "strTime": "19:45:00",
       "strHomeTeamBadge": "/api/img.php?p=209a293d4e3c3dec1727a566ff4b285f.png",
       "strAwayTeamBadge": "/api/img.php?p=972c733dd0da8167ce2b3383329007a4.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "Q2",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "5",
       "streams": [
         {
           "tier": "owner",
@@ -768,41 +733,6 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2588948",
-      "strTimestamp": "2026-12-22T18:00:00",
-      "strEvent": "Baloncesto Leganés Women vs CAB Estepona Women",
-      "strSport": "Basketball",
-      "strLeague": "Spanish Liga Femenina de Baloncesto",
-      "strLeagueBadge": "/api/img.php?p=e5a07ff71c999ae5d1744211dd21dafa.png",
-      "strHomeTeam": "Baloncesto Leganés Women",
-      "strAwayTeam": "CAB Estepona Women",
-      "intHomeScore": "50",
-      "intAwayScore": "31",
-      "dateEvent": "2026-12-22",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=1dd6ff398f3ef4f0bfd57bdd35e19ad5.png",
-      "strAwayTeamBadge": "/api/img.php?p=0f4417a059aeff6199a7f9741a45ff71.png",
-      "strThumb": "",
-      "strStatus": "Q3",
-      "featured": false,
-      "strProgress": "1",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 221,
-          "name": "P18 Movistar Deportes 3",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a18",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -814,16 +744,16 @@
       "strLeagueBadge": "/api/img.php?p=e5a07ff71c999ae5d1744211dd21dafa.png",
       "strHomeTeam": "Ensino Lugo CB Women",
       "strAwayTeam": "CB Avenida Women",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "11",
+      "intAwayScore": "18",
       "dateEvent": "2026-12-22",
       "strTime": "20:00:00",
       "strHomeTeamBadge": "/api/img.php?p=45644e19d1ba1d25b3210846511806ac.png",
       "strAwayTeamBadge": "/api/img.php?p=7990160fde550d2f3b2bc2481dc74826.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "Q1",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "7",
       "streams": [
         {
           "tier": "owner",
@@ -838,7 +768,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2588950",
@@ -849,16 +779,16 @@
       "strLeagueBadge": "/api/img.php?p=e5a07ff71c999ae5d1744211dd21dafa.png",
       "strHomeTeam": "Estudiantes Women",
       "strAwayTeam": "Baloncesto Mallorca Women",
-      "intHomeScore": "24",
-      "intAwayScore": "31",
+      "intHomeScore": "65",
+      "intAwayScore": "77",
       "dateEvent": "2026-12-22",
       "strTime": "18:30:00",
       "strHomeTeamBadge": "/api/img.php?p=b59e026c3ac024fd9aa6771e171be22d.png",
       "strAwayTeamBadge": "/api/img.php?p=6d60a0c0df41dab87c8bd66e467539cb.png",
       "strThumb": "",
-      "strStatus": "Q2",
+      "strStatus": "Q4",
       "featured": false,
-      "strProgress": "5",
+      "strProgress": "9",
       "streams": [
         {
           "tier": "owner",
@@ -888,41 +818,6 @@
       "eventState": "live"
     },
     {
-      "idEvent": "2588952",
-      "strTimestamp": "2026-12-22T18:00:00",
-      "strEvent": "Araski AES Women vs Basket Zaragoza Women",
-      "strSport": "Basketball",
-      "strLeague": "Spanish Liga Femenina de Baloncesto",
-      "strLeagueBadge": "/api/img.php?p=e5a07ff71c999ae5d1744211dd21dafa.png",
-      "strHomeTeam": "Araski AES Women",
-      "strAwayTeam": "Basket Zaragoza Women",
-      "intHomeScore": "35",
-      "intAwayScore": "49",
-      "dateEvent": "2026-12-22",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=f2e1e82baa5b723809d05360f07bd374.png",
-      "strAwayTeamBadge": "/api/img.php?p=cc768f11ba0a31237c7326531192eca6.png",
-      "strThumb": "",
-      "strStatus": "HT",
-      "featured": false,
-      "strProgress": "0",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 266,
-          "name": "P50506 M+ Baloncesto 3",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a50506",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2589149",
       "strTimestamp": "2026-12-22T20:00:00",
       "strEvent": "Uni Ferrol Women vs Celta Baloncesto Femenino",
@@ -931,16 +826,16 @@
       "strLeagueBadge": "/api/img.php?p=e5a07ff71c999ae5d1744211dd21dafa.png",
       "strHomeTeam": "Uni Ferrol Women",
       "strAwayTeam": "Celta Baloncesto Femenino",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "17",
+      "intAwayScore": "10",
       "dateEvent": "2026-12-22",
       "strTime": "20:00:00",
       "strHomeTeamBadge": "/api/img.php?p=a7917b177aa4ad8113628f232dcc6540.png",
       "strAwayTeamBadge": "/api/img.php?p=0a8ac86ab4c30d4b659ce6b15e746b77.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "Q1",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "7",
       "streams": [
         {
           "tier": "owner",
@@ -955,36 +850,47 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
-      "idEvent": "2608209",
-      "strTimestamp": "2026-12-22T18:00:00",
-      "strEvent": "BK Patrioti Levice vs Bàsquet Girona",
-      "strSport": "Basketball",
-      "strLeague": "FIBA Europe Cup",
-      "strLeagueBadge": "/api/img.php?p=9e173aae7ca78e4bdf70ad7616e2f534.png",
-      "strHomeTeam": "BK Patrioti Levice",
-      "strAwayTeam": "Bàsquet Girona",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "idEvent": "2480814",
+      "strTimestamp": "2026-12-22T17:00:00",
+      "strEvent": "Dynamo Pardubice vs Energie Karlovy Vary",
+      "strSport": "Ice Hockey",
+      "strLeague": "Czech Extraliga",
+      "strLeagueBadge": "/api/img.php?p=449e37f035b6e52b470d08b472a95635.png",
+      "strHomeTeam": "Dynamo Pardubice",
+      "strAwayTeam": "Energie Karlovy Vary",
+      "intHomeScore": "3",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-22",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=a57799afb7aa6a02d99ab2c95b9a13a2.png",
-      "strAwayTeamBadge": "/api/img.php?p=8b352a9d5c87ef73de7b864b81161788.png",
-      "strThumb": "/api/img.php?p=bf1b3b76b5a168bff5b508980fde3c56.jpg",
-      "strStatus": "NS",
+      "strTime": "17:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=49c559d2e1bf2cff1f3fd2ab3225c7f8.png",
+      "strAwayTeamBadge": "/api/img.php?p=df07bdc962048a314c068e79dea29c36.png",
+      "strThumb": "",
+      "strStatus": "FT",
       "featured": false,
-      "strProgress": "",
-      "manual": true,
-      "manual_origin": "api",
-      "strEndTimestamp": "2026-12-22T20:00:00",
+      "strProgress": "20",
+      "trashed": true,
+      "trashed_at": 1797967639,
       "streams": [
         {
           "tier": "owner",
-          "channel_id": 206,
-          "name": "Esport3",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal52_2",
+          "channel_id": 209,
+          "name": "Match!",
+          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal1_4_2",
+          "language": "RU",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 284,
+          "name": "Z1  ⚽️",
+          "url": "https://freematchs26.blogspot.com/p/z.html?id=65280",
           "language": "ES",
           "geo_note": "",
           "owner_username": "qrufafzs",
@@ -993,57 +899,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2480813",
-      "strTimestamp": "2026-12-22T17:00:00",
-      "strEvent": "Bílí Tygři Liberec vs Rytíři Kladno",
-      "strSport": "Ice Hockey",
-      "strLeague": "Czech Extraliga",
-      "strLeagueBadge": "/api/img.php?p=449e37f035b6e52b470d08b472a95635.png",
-      "strHomeTeam": "Bílí Tygři Liberec",
-      "strAwayTeam": "Rytíři Kladno",
-      "intHomeScore": "2",
-      "intAwayScore": "1",
-      "dateEvent": "2026-12-22",
-      "strTime": "17:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=dd5aa2bc6c3d037aaaf2a81cd411f3a6.png",
-      "strAwayTeamBadge": "/api/img.php?p=63f520a76e1602b19b20526ea292ccea.png",
-      "strThumb": "",
-      "strStatus": "P3",
-      "featured": false,
-      "strProgress": "7",
-      "epg_added": [
-        "302",
-        "s_1796499741_1e2446"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Viju Sport +",
-          "url": "https://liveon1.li/sonic/index.php?a=1618960990",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "other",
-          "channel_id": 302,
-          "name": "Viju Sport +",
-          "url": "https://asiria.is/vijusportplus.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
+      "eventState": "finished"
     },
     {
       "idEvent": "2646412",
@@ -1108,95 +964,6 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2646415",
-      "strTimestamp": "2026-12-22T17:30:00",
-      "strEvent": "Fenerbahçe vs Erzincanspor",
-      "strSport": "Soccer",
-      "strLeague": "Turkish Cup",
-      "strLeagueBadge": "/api/img.php?p=cfb09c434d492226aebd52a7dc61bef3.png",
-      "strHomeTeam": "Fenerbahçe",
-      "strAwayTeam": "Erzincanspor",
-      "intHomeScore": "6",
-      "intAwayScore": "1",
-      "dateEvent": "2026-12-22",
-      "strTime": "17:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=e36c4e5ed5cb8e93aacc9885f1e1b55b.png",
-      "strAwayTeamBadge": "/api/img.php?p=f205095897ad8e7dc6623a2c03cfd01f.png",
-      "strThumb": "",
-      "strStatus": "2H",
-      "featured": false,
-      "strProgress": "69",
-      "api_time_prev": "2026-12-23T16:00:00",
-      "epg_added": [
-        "187",
-        "308",
-        "s_1796499707_e08d30",
-        "300",
-        "s_1796499446_6407b2"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Sportdigital Fussball",
-          "url": "https://liveon1.li/sonic/index.php?a=186985143",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Okko Futbol",
-          "url": "https://liveon1.li/sonic/index.php?a=1664963878",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 187,
-          "name": "SportsDigital Fussball Alemania",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal41",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 300,
-          "name": "OKKO Futbol",
-          "url": "https://asiria.is/okkofutbol.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 308,
-          "name": "SportDigital",
-          "url": "https://asiria.is/sportdigital.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
     },
     {
       "idEvent": "2646416",
@@ -1411,6 +1178,44 @@
           "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2646423",
+      "strTimestamp": "2026-12-24T10:00:00",
+      "strEvent": "Gaziantep vs Balıkesirspor",
+      "strSport": "Soccer",
+      "strLeague": "Turkish Cup",
+      "strLeagueBadge": "/api/img.php?p=cfb09c434d492226aebd52a7dc61bef3.png",
+      "strHomeTeam": "Gaziantep",
+      "strAwayTeam": "Balıkesirspor",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-24",
+      "strTime": "10:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=dc0f2ad11515ef5eb71d2e69b5da2db7.png",
+      "strAwayTeamBadge": "/api/img.php?p=72e3b5b7cb3ad00b2c246cb3cd8d6d10.png",
+      "strThumb": "",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "api_time_prev": "2026-12-23T16:00:00",
+      "epg_added": [
+        "s_1796520031_10b9f1"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "A Spor TR",
+          "url": "https://liveon1.li/sonic/index.php?a=1699618828",
+          "language": "TR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -2784,68 +2589,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2622926",
-      "strTimestamp": "2026-12-22T18:00:00",
-      "strEvent": "BM Torrelavega vs FC Barcelona Handbol",
-      "strSport": "Handball",
-      "strLeague": "Spanish Liga ASOBAL",
-      "strLeagueBadge": "/api/img.php?p=dd35b0aee20e882ab6fcc1ecca3899fc.png",
-      "strHomeTeam": "BM Torrelavega",
-      "strAwayTeam": "FC Barcelona Handbol",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-22",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=8f2c359f92526194e7e57869beadcddf.png",
-      "strAwayTeamBadge": "/api/img.php?p=8cdeb22081a764fcc2b416328396cb1e.png",
-      "strThumb": "",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "manual": true,
-      "manual_origin": "api",
-      "strEndTimestamp": "2026-12-22T20:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 206,
-          "name": "Esport3",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal52_2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 269,
-          "name": "Eurosport 2 ES",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal14_2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 272,
-          "name": "P36 Eurosport 2 ES",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a36",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2602075",
       "strTimestamp": "2026-12-24T00:30:00",
       "strEvent": "Boston Celtics vs Portland Trail Blazers",
@@ -3671,9 +3414,21 @@
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "95"
+        "95",
+        "s_1794943295_b35a56"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "TVP Sport",
+          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
+          "language": "PL",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 95,
@@ -3721,9 +3476,21 @@
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "95"
+        "95",
+        "s_1794943295_b35a56"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "TVP Sport",
+          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
+          "language": "PL",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 95,
@@ -3913,6 +3680,43 @@
           "name": "FloHockey",
           "url": "https://liveon1.li/sonic/index.php?a=1524914506",
           "language": "US",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2592084",
+      "strTimestamp": "2026-12-26T23:00:00",
+      "strEvent": "Florida Panthers vs Tampa Bay Lightning",
+      "strSport": "Ice Hockey",
+      "strLeague": "NHL",
+      "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
+      "strHomeTeam": "Florida Panthers",
+      "strAwayTeam": "Tampa Bay Lightning",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-26",
+      "strTime": "23:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=2eb447952b132e8662de35ecf64e6c7a.png",
+      "strAwayTeamBadge": "/api/img.php?p=5d7afa9286e2f400232f2f90cf5df8c9.png",
+      "strThumb": "/api/img.php?p=d4850dce8621aca88d220c379f907c21.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1794943295_b35a56"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "TVP Sport",
+          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
+          "language": "PL",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -5762,14 +5566,14 @@
       "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
       "strHomeTeam": "Miami (OH)",
       "strAwayTeam": "Delaware",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "7",
+      "intAwayScore": "3",
       "dateEvent": "2026-12-22",
       "strTime": "18:30:00",
       "strHomeTeamBadge": "/api/img.php?p=489e305eed2e25285dabb36f31fcc97d.png",
       "strAwayTeamBadge": "/api/img.php?p=619e3d35389c5df33a3307022ca8d279.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "Q2",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -6261,5 +6065,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 131
+  "count": 127
 }

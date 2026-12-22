@@ -1,31 +1,4 @@
 {
-  "https://sportshaze.link/watch-1584-basketball-philadelphia-76ers-charlotte-hornets-1/": {
-    "home": "Charlotte Hornets",
-    "away": "Philadelphia 76ers",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1585-basketball-new-york-knicks-cleveland-cavaliers-1/": {
-    "home": "Cleveland Cavaliers",
-    "away": "New York Knicks",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1586-basketball-sacramento-kings-orlando-magic-1/": {
-    "home": "Orlando Magic",
-    "away": "Sacramento Kings",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1587-basketball-portland-trail-blazers-brooklyn-nets-1/": {
     "home": "Brooklyn Nets",
     "away": "Portland Trail Blazers",
@@ -38,7 +11,7 @@
   "https://sportshaze.link/watch-1588-basketball-chicago-bulls-miami-heat-1/": {
     "home": "Miami Heat",
     "away": "Chicago Bulls",
-    "league": "Basketball",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -47,7 +20,7 @@
   "https://sportshaze.link/watch-1589-basketball-phoenix-suns-minnesota-timberwolves-1/": {
     "home": "Minnesota Timberwolves",
     "away": "Phoenix Suns",
-    "league": "Basketball",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -56,7 +29,7 @@
   "https://sportshaze.link/watch-1590-basketball-memphis-grizzlies-new-orleans-pelicans-1/": {
     "home": "New Orleans Pelicans",
     "away": "Memphis Grizzlies",
-    "league": "Basketball",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -75,7 +48,7 @@
     "home": "Los Angeles Lakers",
     "away": "Indiana Pacers",
     "league": "Basketball",
-    "time": "04:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -85,6 +58,60 @@
     "away": "Denver Nuggets",
     "league": "Basketball",
     "time": "04:30",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1584-basketball-philadelphia-76ers-charlotte-hornets-1/": {
+    "home": "Charlotte Hornets",
+    "away": "Philadelphia 76ers",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1585-basketball-new-york-knicks-cleveland-cavaliers-1/": {
+    "home": "Cleveland Cavaliers",
+    "away": "New York Knicks",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1586-basketball-sacramento-kings-orlando-magic-1/": {
+    "home": "Orlando Magic",
+    "away": "Sacramento Kings",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1599-hockey-utah-mammoth-vancouver-canucks-1/": {
+    "home": "Vancouver Canucks",
+    "away": "Utah Mammoth",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1600-hockey-carolina-hurricanes-vegas-golden-knights-1/": {
+    "home": "Vegas Golden Knights",
+    "away": "Carolina Hurricanes",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1596-hockey-washington-capitals-toronto-maple-leafs-1/": {
+    "home": "Toronto Maple Leafs",
+    "away": "Washington Capitals",
+    "league": "Hockey",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -107,28 +134,46 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1599-hockey-utah-mammoth-vancouver-canucks-1/": {
-    "home": "Vancouver Canucks",
-    "away": "Utah Mammoth",
-    "league": "Hockey",
-    "time": "03:00",
+  "https://sportshaze.link/watch-1610-nfl-new-england-patriots-kansas-city-chiefs-1/": {
+    "home": "Kansas City Chiefs",
+    "away": "New England Patriots",
+    "league": "NFL",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1600-hockey-carolina-hurricanes-vegas-golden-knights-1/": {
-    "home": "Vegas Golden Knights",
-    "away": "Carolina Hurricanes",
-    "league": "Hockey",
-    "time": "04:00",
+  "https://sportshaze.link/watch-1621-ncaab-northern-illinois-huskies-arizona-wildcats-1/": {
+    "home": "Arizona Wildcats",
+    "away": "Northern Illinois Huskies",
+    "league": "NCAAB",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1596-hockey-washington-capitals-toronto-maple-leafs-1/": {
-    "home": "Toronto Maple Leafs",
-    "away": "Washington Capitals",
-    "league": "Hockey",
+  "https://sportshaze.link/watch-1613-ncaab-south-carolina-upstate-spartans-miami-hurricanes-1/": {
+    "home": "Miami Hurricanes",
+    "away": "South Carolina Upstate Spartans",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1614-ncaab-north-florida-ospreys-texas-a-m-aggies-1/": {
+    "home": "Texas A&M Aggies",
+    "away": "North Florida Ospreys",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1615-ncaab-milwaukee-panthers-vanderbilt-commodores-1/": {
+    "home": "Vanderbilt Commodores",
+    "away": "Milwaukee Panthers",
+    "league": "NCAAB",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -175,51 +220,6 @@
     "away": "Prairie View A&M Panthers",
     "league": "NCAAB",
     "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1621-ncaab-northern-illinois-huskies-arizona-wildcats-1/": {
-    "home": "Arizona Wildcats",
-    "away": "Northern Illinois Huskies",
-    "league": "NCAAB",
-    "time": "03:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1613-ncaab-south-carolina-upstate-spartans-miami-hurricanes-1/": {
-    "home": "Miami Hurricanes",
-    "away": "South Carolina Upstate Spartans",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1614-ncaab-north-florida-ospreys-texas-a-m-aggies-1/": {
-    "home": "Texas A&M Aggies",
-    "away": "North Florida Ospreys",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1615-ncaab-milwaukee-panthers-vanderbilt-commodores-1/": {
-    "home": "Vanderbilt Commodores",
-    "away": "Milwaukee Panthers",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1610-nfl-new-england-patriots-kansas-city-chiefs-1/": {
-    "home": "Kansas City Chiefs",
-    "away": "New England Patriots",
-    "league": "NFL",
-    "time": "02:15",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

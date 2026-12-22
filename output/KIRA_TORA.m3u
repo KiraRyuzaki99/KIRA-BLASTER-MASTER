@@ -1,24 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Cricket",15:30 - India vs Sri Lanka
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",15:30 - India vs Sri Lanka
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Cricket",00:00 - New Zealand Women vs Bangladesh Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F11f7be7b85.m3u8&name=Sky%20Sport%201%20NZ
-
-#EXTINF:-1 group-title="Cricket",00:00 - New Zealand Women vs Bangladesh Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Football",15:30 - Kasımpaşa vs Malatya Yeşilyurtspor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F03e7b03e7c.m3u8&name=A%20Spor%20Turkey
-
-#EXTINF:-1 group-title="Football",15:30 - Kasımpaşa vs Malatya Yeşilyurtspor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
-
 #EXTINF:-1 group-title="Football",17:00 - Asyut Petroleum vs ENPPI
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe3c05f3d87.m3u8&name=ON%20Sport%20Plus%20Egypt
 
@@ -56,7 +38,10 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb7
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a8fb69cb6.m3u8&name=ESPN4%20Brazil
 
 #EXTINF:-1 group-title="Football",21:00 - Barnet vs Leicester City
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
+https://ondemand.st/embed/?id=m401936562
+
+#EXTINF:-1 group-title="Football",21:00 - Barnet vs Leicester City
+https://ondemand.st/embed/?id=efl-trophy%2F2026-12-22%2Fbar-lei_540p
 
 #EXTINF:-1 group-title="Football",21:00 - Luton Town vs Crystal Palace U21
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F065e43a440.m3u8&name=Sky%20Sports%2B
@@ -68,7 +53,16 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1b21d946da.m3u8&name=Sky%20Sports%2B
 
 #EXTINF:-1 group-title="Football",21:45 - Mansfield Town vs Leyton Orient
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1bf0493f3b.m3u8&name=Sky%20Sports%2B
+https://ondemand.st/embed/?id=mm-own-45cacf73cb
+
+#EXTINF:-1 group-title="Football",21:45 - Mansfield Town vs Leyton Orient
+https://ondemand.st/embed/?id=efl-league-one%2F2026-12-22%2Fmnf-ley_540p
+
+#EXTINF:-1 group-title="Football",22:00 - Inter Milan vs Lazio
+https://ondemand.st/embed/?id=tsdb-2612849
+
+#EXTINF:-1 group-title="Football",22:00 - Inter Milan vs Lazio
+https://ondemand.st/embed/?id=italian-supercoppa%2F2026-12-22%2Fint-laz_540p
 
 #EXTINF:-1 group-title="Football",22:45 - Sporting CP vs Estoril
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd43268eb45.m3u8&name=beIN%20SPORTS%20USA
@@ -93,9 +87,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc4
 
 #EXTINF:-1 group-title="Basketball",18:30 - Sluneta Ústí nad Labem vs BK Hradec Králové
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F681c9e8150.m3u8&name=%C4%8CT%20Sport%20CZ
-
-#EXTINF:-1 group-title="Basketball",18:30 - BC Zenit Saint Petersburg vs Dynamo Vladivostok
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F578f7e9951.m3u8&name=Match%20Igra%20Russia
 
 #EXTINF:-1 group-title="Basketball",18:30 - BC Zenit Saint Petersburg vs Dynamo Vladivostok
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff9e5b3bdd3.m3u8&name=Arena%204%20Premium%20Serbia
@@ -307,41 +298,47 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F41
 #EXTINF:-1 group-title="Handball",21:30 - HBC Nantes vs Limoges Handball
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec14aa2419.m3u8&name=beIN%20Sports%201%20France
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
+#EXTINF:-1 group-title="Cricket",00:00 - New Zealand Women vs Bangladesh Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F11f7be7b85.m3u8&name=Sky%20Sport%201%20NZ
+
+#EXTINF:-1 group-title="Cricket",00:00 - New Zealand Women vs Bangladesh Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
+
+#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",18:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",18:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",18:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",18:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",18:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",18:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",18:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

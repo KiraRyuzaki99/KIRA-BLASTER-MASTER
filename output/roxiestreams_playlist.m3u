@@ -1,34 +1,40 @@
 #EXTM3U
 #EXTGRP:Soccer
-#EXTINF:-1 tvg-name="Al Riyadh vs Al Hilal" group-title="Soccer",Al Riyadh vs Al Hilal
+#EXTINF:-1 tvg-name="Barnet vs Leicester City" group-title="Soccer",Barnet vs Leicester City
 https://roxiestreams.biz/soccer-streams-1
-#EXTINF:-1 tvg-name="Al Ittihad vs Al Shabab" group-title="Soccer",Al Ittihad vs Al Shabab
-https://roxiestreams.biz/soccer-streams-1
-#EXTINF:-1 tvg-name="Rio Ave vs Benfica" group-title="Soccer",Rio Ave vs Benfica
+#EXTINF:-1 tvg-name="Mansfield Town vs Leyton Orient" group-title="Soccer",Mansfield Town vs Leyton Orient
+https://roxiestreams.biz/soccer-streams-2
+#EXTINF:-1 tvg-name="Inter Milan vs Lazio" group-title="Soccer",Inter Milan vs Lazio
 https://roxiestreams.biz/soccer-streams-3
-#EXTINF:-1 tvg-name="Chelsea vs Aston Villa" group-title="Soccer",Chelsea vs Aston Villa
+#EXTINF:-1 tvg-name="Sporting CP vs Estoril" group-title="Soccer",Sporting CP vs Estoril
 https://roxiestreams.biz/soccer-streams-4
-#EXTINF:-1 tvg-name="Athletic Club vs Real Betis" group-title="Soccer",Athletic Club vs Real Betis
-https://roxiestreams.biz/soccer-streams-5
-#EXTINF:-1 tvg-name="FamalicÃ£o vs Porto" group-title="Soccer",FamalicÃ£o vs Porto
-https://roxiestreams.biz/soccer-streams-3
 #EXTGRP:NFL
-#EXTINF:-1 tvg-name="New England Patriots vs Kansas City Chiefs" group-title="NFL",New England Patriots vs Kansas City Chiefs
+#EXTINF:-1 tvg-name="Houston Texans vs Philadelphia Eagles" group-title="NFL",Houston Texans vs Philadelphia Eagles
 https://roxiestreams.biz/nfl-streams-1
 #EXTGRP:NHL
-#EXTINF:-1 tvg-name="Washington Capitals vs Toronto Maple Leafs" group-title="NHL",Washington Capitals vs Toronto Maple Leafs
+#EXTINF:-1 tvg-name="St. Louis Blues vs Tampa Bay Lightning" group-title="NHL",St. Louis Blues vs Tampa Bay Lightning
 https://roxiestreams.biz/nhl-streams-1
-#EXTINF:-1 tvg-name="St. Louis Blues vs Florida Panthers" group-title="NHL",St. Louis Blues vs Florida Panthers
+#EXTINF:-1 tvg-name="Boston Bruins vs New York Islanders" group-title="NHL",Boston Bruins vs New York Islanders
 https://roxiestreams.biz/nhl-streams-2
-#EXTINF:-1 tvg-name="Columbus Blue Jackets vs Philadelphia Flyers" group-title="NHL",Columbus Blue Jackets vs Philadelphia Flyers
+#EXTINF:-1 tvg-name="New Jersey Devils vs New York Rangers" group-title="NHL",New Jersey Devils vs New York Rangers
 https://roxiestreams.biz/nhl-streams-3
-#EXTINF:-1 tvg-name="Utah Mammoth vs Vancouver Canucks" group-title="NHL",Utah Mammoth vs Vancouver Canucks
+#EXTINF:-1 tvg-name="Buffalo Sabres vs Pittsburgh Penguins" group-title="NHL",Buffalo Sabres vs Pittsburgh Penguins
 https://roxiestreams.biz/nhl-streams-4
-#EXTINF:-1 tvg-name="Carolina Hurricanes vs Vegas Golden Knights" group-title="NHL",Carolina Hurricanes vs Vegas Golden Knights
+#EXTINF:-1 tvg-name="Montreal Canadiens vs Columbus Blue Jackets" group-title="NHL",Montreal Canadiens vs Columbus Blue Jackets
 https://roxiestreams.biz/nhl-streams-5
+#EXTINF:-1 tvg-name="Toronto Maple Leafs vs Detroit Red Wings" group-title="NHL",Toronto Maple Leafs vs Detroit Red Wings
+https://roxiestreams.biz/nhl-streams-6
+#EXTINF:-1 tvg-name="Winnipeg Jets vs Nashville Predators" group-title="NHL",Winnipeg Jets vs Nashville Predators
+https://roxiestreams.biz/nhl-streams-7
+#EXTINF:-1 tvg-name="Calgary Flames vs Dallas Stars" group-title="NHL",Calgary Flames vs Dallas Stars
+https://roxiestreams.biz/nhl-streams-8
+#EXTINF:-1 tvg-name="Los Angeles Kings vs Minnesota Wild" group-title="NHL",Los Angeles Kings vs Minnesota Wild
+https://roxiestreams.biz/nhl-streams-9
+#EXTINF:-1 tvg-name="Vegas Golden Knights vs Anaheim Ducks" group-title="NHL",Vegas Golden Knights vs Anaheim Ducks
+https://roxiestreams.biz/nhl-streams-10
+#EXTINF:-1 tvg-name="San Jose Sharks vs Seattle Kraken" group-title="NHL",San Jose Sharks vs Seattle Kraken
+https://roxiestreams.biz/nhl-streams-11
 #EXTGRP:Fighting
-#EXTINF:-1 tvg-name="WWE RAW" group-title="Fighting",WWE RAW
-https://roxiestreams.biz/wwe-streams
 #EXTINF:-1 tvg-name="WWE NXT" group-title="Fighting",WWE NXT
 https://roxiestreams.biz/wwe-streams
 #EXTINF:-1 tvg-name="AEW" group-title="Fighting",AEW
@@ -38,6 +44,8 @@ https://roxiestreams.biz/ppv-streams-1
 #EXTINF:-1 tvg-name="TNA" group-title="Fighting",TNA
 https://roxiestreams.biz/ppv-streams-2
 #EXTINF:-1 tvg-name="WWE Smackdown" group-title="Fighting",WWE Smackdown
+https://roxiestreams.biz/wwe-streams
+#EXTINF:-1 tvg-name="WWE RAW" group-title="Fighting",WWE RAW
 https://roxiestreams.biz/wwe-streams
 #EXTGRP:Motorsports
 #EXTINF:-1 tvg-name="Formula 1 - Abu Dhabi Grand Prix" group-title="Motorsports",Formula 1 - Abu Dhabi Grand Prix

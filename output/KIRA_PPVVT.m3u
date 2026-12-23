@@ -1,6 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA PPVTV - Playlist
 
+#EXTINF:-1 group-title="Darts – Darts",Oggi 19:00 - 2026/27 World Championships | Day 13 - Evening Session [HD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1c7h0s0&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Oggi 19:00 - 2026/27 World Championships | Day 13 - Evening Session [SD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1c7h0s0&server=1
+
 #EXTINF:-1 group-title="Basketball – College Basketball",Oggi 20:00 - Georgetown Hoyas at UConn Huskies [HD | NBCSN]
 https://august.ppvtv.icu/embed.html?match=ccr20vv&server=0
 
@@ -96,12 +102,6 @@ https://august.ppvtv.icu/embed.html?match=fmwslpg&server=2
 
 #EXTINF:-1 group-title="Basketball – NBA",Domani 00:00 - Cleveland Cavaliers vs. Washington Wizards [SD | Away]
 https://august.ppvtv.icu/embed.html?match=fmwslpg&server=3
-
-#EXTINF:-1 group-title="Darts – 24/7 channel",Passato 00:00 - Sky Sports Darts [HD | Sky Sports Darts]
-https://august.ppvtv.icu/embed.html?match=c1cy20d1&server=0
-
-#EXTINF:-1 group-title="Darts – 24/7 channel",Passato 00:00 - Sky Sports Darts [SD | Sky Sports Darts]
-https://august.ppvtv.icu/embed.html?match=c1cy20d1&server=1
 
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 00:00 - 24/7 SpongeBob Squarepants [HD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c10yqzo0&server=0
@@ -364,6 +364,24 @@ https://august.ppvtv.icu/embed.html?match=c1j7a3d7&server=0
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 10:28 - 24/7 The Simpsons [SD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c1j7a3d7&server=1
 
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - 2026/27 World Championships | Day 14 - Morning Session [HD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=cksqk6x&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - 2026/27 World Championships | Day 14 - Morning Session [SD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=cksqk6x&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - 2026/27 World Championships | Day 15 - Morning Session [HD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1f28gqm&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - 2026/27 World Championships | Day 15 - Morning Session [SD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1f28gqm&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - 2026/27 World Championships | Day 16 - Morning Session [HD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=ct5hrqf&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 12:30 - 2026/27 World Championships | Day 16 - Morning Session [SD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=ct5hrqf&server=1
+
 #EXTINF:-1 group-title="Football – Premier League",Domani 12:30 - Aston Villa vs. Leeds United [HD | Premier League]
 https://august.ppvtv.icu/embed.html?match=f17ajo8h&server=0
 
@@ -477,6 +495,24 @@ https://august.ppvtv.icu/embed.html?match=cnv3x42&server=0
 
 #EXTINF:-1 group-title="American Football – NFL",Domani 18:00 - Cleveland Browns at Baltimore Ravens [SD | CBS]
 https://august.ppvtv.icu/embed.html?match=cnv3x42&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - 2026/27 World Championships | Day 14 - Evening Session [HD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1ua300x&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - 2026/27 World Championships | Day 14 - Evening Session [SD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1ua300x&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - 2026/27 World Championships | Day 15 - Evening Session [HD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1gjvagi&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - 2026/27 World Championships | Day 15 - Evening Session [SD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c1gjvagi&server=1
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - 2026/27 World Championships | Day 16 - Evening Session [HD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c6c3u37&server=0
+
+#EXTINF:-1 group-title="Darts – Darts",Domani 19:00 - 2026/27 World Championships | Day 16 - Evening Session [SD | PDC TV]
+https://august.ppvtv.icu/embed.html?match=c6c3u37&server=1
 
 #EXTINF:-1 group-title="Football – Premier League",Domani 19:00 - Crystal Palace vs. Arsenal [HD | Premier League]
 https://august.ppvtv.icu/embed.html?match=fwwxfbq&server=0

@@ -12,18 +12,6 @@
     "servers": []
   },
   {
-    "title": "Toledo Rockets Georgia Southern Eagles",
-    "category": "Toledo Rockets",
-    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
-    "start_iso": "2026-12-22T22:00:00.000Z",
-    "end_iso": "2026-12-23T01:10:00.000Z",
-    "date": "Wednesday, 23 December 2026",
-    "time": "00:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/toledo-rockets-at-georgia-southern-eagles",
-    "servers": []
-  },
-  {
     "title": "Washington Wizards Toronto Raptors",
     "category": "Washington Wizards",
     "logo": "https://cdn.img4every1.org/team/washington-wizards/logo.webp",
@@ -55,7 +43,7 @@
     "end_iso": "2026-12-23T04:40:00.000Z",
     "date": "Wednesday, 23 December 2026",
     "time": "03:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/arizona-state-sun-devils-at-washington-huskies",
     "servers": []
   },
@@ -141,6 +129,18 @@
     "time": "02:30",
     "status": "next",
     "event_url": "https://footystreams.st/events/brooklyn-nets-vs-san-antonio-spurs",
+    "servers": []
+  },
+  {
+    "title": "Chicago Bulls Miami Heat",
+    "category": "Chicago Bulls",
+    "logo": "https://cdn.img4every1.org/team/chicago-bulls/logo.webp",
+    "start_iso": "2026-12-24T00:30:00.000Z",
+    "end_iso": "2026-12-24T03:05:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/bulls-vs-heat",
     "servers": []
   }
 ]

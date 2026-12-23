@@ -12,30 +12,6 @@
     "servers": []
   },
   {
-    "title": "Oklahoma City Thunder Detroit Pistons",
-    "category": "Oklahoma City Thunder",
-    "logo": "https://cdn.img4every1.org/team/oklahoma-city-thunder/logo.webp",
-    "start_iso": "2026-12-23T01:00:00.000Z",
-    "end_iso": "2026-12-23T03:35:00.000Z",
-    "date": "Wednesday, 23 December 2026",
-    "time": "03:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/oklahoma-city-thunder-vs-detroit-pistons",
-    "servers": []
-  },
-  {
-    "title": "Arizona State Sun Devils Washington Huskies",
-    "category": "Arizona State Sun Devils",
-    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
-    "start_iso": "2026-12-23T01:30:00.000Z",
-    "end_iso": "2026-12-23T04:40:00.000Z",
-    "date": "Wednesday, 23 December 2026",
-    "time": "03:30",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/arizona-state-sun-devils-at-washington-huskies",
-    "servers": []
-  },
-  {
     "title": "Golden State Warriors Dallas Mavericks",
     "category": "Golden State Warriors",
     "logo": "https://cdn.img4every1.org/team/golden-state-warriors/logo.webp",
@@ -43,7 +19,7 @@
     "end_iso": "2026-12-23T06:05:00.000Z",
     "date": "Wednesday, 23 December 2026",
     "time": "05:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/golden-state-warriors-vs-dallas-mavericks",
     "servers": []
   },
@@ -129,6 +105,18 @@
     "time": "02:30",
     "status": "next",
     "event_url": "https://footystreams.st/events/bulls-vs-heat",
+    "servers": []
+  },
+  {
+    "title": "New York Knicks Utah Jazz",
+    "category": "New York Knicks",
+    "logo": "https://cdn.img4every1.org/team/new-york-knicks/logo.webp",
+    "start_iso": "2026-12-24T00:30:00.000Z",
+    "end_iso": "2026-12-24T03:05:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/new-york-knicks-vs-utah-jazz",
     "servers": []
   }
 ]

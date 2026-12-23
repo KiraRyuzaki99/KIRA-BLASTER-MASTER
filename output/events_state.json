@@ -1,144 +1,9 @@
 {
-  "https://sportshaze.link/watch-1650-basketball-detroit-pistons-atlanta-hawks-1/": {
-    "home": "Atlanta Hawks",
-    "away": "Detroit Pistons",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1651-basketball-charlotte-hornets-orlando-magic-1/": {
-    "home": "Orlando Magic",
-    "away": "Charlotte Hornets",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1652-basketball-cleveland-cavaliers-washington-wizards-1/": {
-    "home": "Washington Wizards",
-    "away": "Cleveland Cavaliers",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1653-basketball-portland-trail-blazers-boston-celtics-1/": {
-    "home": "Boston Celtics",
-    "away": "Portland Trail Blazers",
-    "league": "Basketball",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1654-basketball-san-antonio-spurs-brooklyn-nets-1/": {
-    "home": "Brooklyn Nets",
-    "away": "San Antonio Spurs",
-    "league": "Basketball",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1655-basketball-chicago-bulls-miami-heat-1/": {
-    "home": "Miami Heat",
-    "away": "Chicago Bulls",
-    "league": "Basketball",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1656-basketball-utah-jazz-new-york-knicks-1/": {
-    "home": "New York Knicks",
-    "away": "Utah Jazz",
-    "league": "Basketball",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1657-basketball-houston-rockets-philadelphia-76ers-1/": {
-    "home": "Philadelphia 76ers",
-    "away": "Houston Rockets",
-    "league": "Basketball",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1658-basketball-toronto-raptors-memphis-grizzlies-1/": {
-    "home": "Memphis Grizzlies",
-    "away": "Toronto Raptors",
-    "league": "Basketball",
-    "time": "02:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1659-basketball-minnesota-timberwolves-milwaukee-bucks-1/": {
-    "home": "Milwaukee Bucks",
-    "away": "Minnesota Timberwolves",
-    "league": "Basketball",
-    "time": "02:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1660-basketball-oklahoma-city-thunder-new-orleans-pelicans-1/": {
-    "home": "New Orleans Pelicans",
-    "away": "Oklahoma City Thunder",
-    "league": "Basketball",
-    "time": "02:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1661-basketball-indiana-pacers-phoenix-suns-1/": {
-    "home": "Phoenix Suns",
-    "away": "Indiana Pacers",
-    "league": "Basketball",
-    "time": "03:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1662-basketball-denver-nuggets-los-angeles-lakers-1/": {
-    "home": "Los Angeles Lakers",
-    "away": "Denver Nuggets",
-    "league": "Basketball",
-    "time": "04:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1663-basketball-dallas-mavericks-sacramento-kings-1/": {
-    "home": "Sacramento Kings",
-    "away": "Dallas Mavericks",
-    "league": "Basketball",
-    "time": "04:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1664-basketball-golden-state-warriors-la-clippers-1/": {
-    "home": "LA Clippers",
-    "away": "Golden State Warriors",
-    "league": "Basketball",
-    "time": "04:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1665-ncaab-louisiana-ragin-cajuns-jacksonville-state-gamecocks-1/": {
     "home": "Jacksonville State Gamecocks",
     "away": "Louisiana Ragin' Cajuns",
-    "league": "CFB",
-    "time": "20:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -170,6 +35,216 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1650-basketball-detroit-pistons-atlanta-hawks-1/": {
+    "home": "Atlanta Hawks",
+    "away": "Detroit Pistons",
+    "league": "Basketball",
+    "time": "01:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657342+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1651-basketball-charlotte-hornets-orlando-magic-1/": {
+    "home": "Orlando Magic",
+    "away": "Charlotte Hornets",
+    "league": "Basketball",
+    "time": "01:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch2.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657364+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1652-basketball-cleveland-cavaliers-washington-wizards-1/": {
+    "home": "Washington Wizards",
+    "away": "Cleveland Cavaliers",
+    "league": "Basketball",
+    "time": "01:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch3.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657368+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1653-basketball-portland-trail-blazers-boston-celtics-1/": {
+    "home": "Boston Celtics",
+    "away": "Portland Trail Blazers",
+    "league": "Basketball",
+    "time": "01:30",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch4.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657371+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1654-basketball-san-antonio-spurs-brooklyn-nets-1/": {
+    "home": "Brooklyn Nets",
+    "away": "San Antonio Spurs",
+    "league": "Basketball",
+    "time": "01:30",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch5.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657374+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1655-basketball-chicago-bulls-miami-heat-1/": {
+    "home": "Miami Heat",
+    "away": "Chicago Bulls",
+    "league": "Basketball",
+    "time": "01:30",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch6.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657376+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1656-basketball-utah-jazz-new-york-knicks-1/": {
+    "home": "New York Knicks",
+    "away": "Utah Jazz",
+    "league": "Basketball",
+    "time": "01:30",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch7.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657378+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1657-basketball-houston-rockets-philadelphia-76ers-1/": {
+    "home": "Philadelphia 76ers",
+    "away": "Houston Rockets",
+    "league": "Basketball",
+    "time": "01:30",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch8.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657381+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1658-basketball-toronto-raptors-memphis-grizzlies-1/": {
+    "home": "Memphis Grizzlies",
+    "away": "Toronto Raptors",
+    "league": "Basketball",
+    "time": "02:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch9.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657383+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1659-basketball-minnesota-timberwolves-milwaukee-bucks-1/": {
+    "home": "Milwaukee Bucks",
+    "away": "Minnesota Timberwolves",
+    "league": "Basketball",
+    "time": "02:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch10.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657385+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1660-basketball-oklahoma-city-thunder-new-orleans-pelicans-1/": {
+    "home": "New Orleans Pelicans",
+    "away": "Oklahoma City Thunder",
+    "league": "Basketball",
+    "time": "02:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch11.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657387+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1661-basketball-indiana-pacers-phoenix-suns-1/": {
+    "home": "Phoenix Suns",
+    "away": "Indiana Pacers",
+    "league": "Basketball",
+    "time": "03:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch12.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657389+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1662-basketball-denver-nuggets-los-angeles-lakers-1/": {
+    "home": "Los Angeles Lakers",
+    "away": "Denver Nuggets",
+    "league": "Basketball",
+    "time": "04:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch14.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657391+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1663-basketball-dallas-mavericks-sacramento-kings-1/": {
+    "home": "Sacramento Kings",
+    "away": "Dallas Mavericks",
+    "league": "Basketball",
+    "time": "04:00",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch15.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657394+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1664-basketball-golden-state-warriors-la-clippers-1/": {
+    "home": "LA Clippers",
+    "away": "Golden State Warriors",
+    "league": "Basketball",
+    "time": "04:30",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch17.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657396+00:00",
+    "ready_hint": true
+  },
   "https://sportshaze.link/watch-1669-ncaab-georgetown-hoyas-uconn-huskies-1/": {
     "home": "UConn Huskies",
     "away": "Georgetown Hoyas",
@@ -184,8 +259,13 @@
     "away": "St. John's Red Storm",
     "league": "NCAAB",
     "time": "02:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch18.html"
+      }
+    ],
+    "resolved_at": "2026-12-23T19:03:05.657399+00:00",
+    "ready_hint": true
   }
 }

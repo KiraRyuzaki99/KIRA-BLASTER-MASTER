@@ -1,148 +1,8 @@
 {
-  "generated_at": "2026-12-24T03:04:07.917621+00:00",
+  "generated_at": "2026-12-24T04:59:09.866624+00:00",
   "count": 21,
-  "with_servers": 11,
+  "with_servers": 3,
   "events": [
-    {
-      "home": "Boston Celtics",
-      "away": "Portland Trail Blazers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1653-basketball-portland-trail-blazers-boston-celtics-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch4.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Brooklyn Nets",
-      "away": "San Antonio Spurs",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1654-basketball-san-antonio-spurs-brooklyn-nets-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch5.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Philadelphia 76ers",
-      "away": "Houston Rockets",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1657-basketball-houston-rockets-philadelphia-76ers-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch8.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Memphis Grizzlies",
-      "away": "Toronto Raptors",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1658-basketball-toronto-raptors-memphis-grizzlies-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch9.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Milwaukee Bucks",
-      "away": "Minnesota Timberwolves",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1659-basketball-minnesota-timberwolves-milwaukee-bucks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch10.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "New Orleans Pelicans",
-      "away": "Oklahoma City Thunder",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1660-basketball-oklahoma-city-thunder-new-orleans-pelicans-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch11.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Phoenix Suns",
-      "away": "Indiana Pacers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1661-basketball-indiana-pacers-phoenix-suns-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch12.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
     {
       "home": "Los Angeles Lakers",
       "away": "Denver Nuggets",
@@ -151,7 +11,7 @@
       "time": "",
       "next_day": false,
       "status": "LIVE",
-      "league": "Basketball",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1662-basketball-denver-nuggets-los-angeles-lakers-1/",
       "source_category": "ALL",
       "servers": [
@@ -171,7 +31,7 @@
       "time": "",
       "next_day": false,
       "status": "LIVE",
-      "league": "Basketball",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1663-basketball-dallas-mavericks-sacramento-kings-1/",
       "source_category": "ALL",
       "servers": [
@@ -188,10 +48,10 @@
       "away": "Golden State Warriors",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "time": "04:30",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1664-basketball-golden-state-warriors-la-clippers-1/",
       "source_category": "ALL",
       "servers": [
@@ -202,6 +62,21 @@
       ],
       "resolved_at": null,
       "ready_hint": true
+    },
+    {
+      "home": "New Mexico Lobos",
+      "away": "Liberty Flames",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1668-ncaab-liberty-flames-new-mexico-lobos-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
     },
     {
       "home": "Atlanta Hawks",
@@ -249,6 +124,36 @@
       "ready_hint": false
     },
     {
+      "home": "Boston Celtics",
+      "away": "Portland Trail Blazers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1653-basketball-portland-trail-blazers-boston-celtics-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Brooklyn Nets",
+      "away": "San Antonio Spurs",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1654-basketball-san-antonio-spurs-brooklyn-nets-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Miami Heat",
       "away": "Chicago Bulls",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
@@ -279,30 +184,75 @@
       "ready_hint": false
     },
     {
-      "home": "Oregon State Beavers",
-      "away": "Stanford Cardinal",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+      "home": "Philadelphia 76ers",
+      "away": "Houston Rockets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1667-ncaab-stanford-cardinal-oregon-state-beavers-1/",
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1657-basketball-houston-rockets-philadelphia-76ers-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
       "ready_hint": false
     },
     {
-      "home": "New Mexico Lobos",
-      "away": "Liberty Flames",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+      "home": "Memphis Grizzlies",
+      "away": "Toronto Raptors",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1668-ncaab-liberty-flames-new-mexico-lobos-1/",
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1658-basketball-toronto-raptors-memphis-grizzlies-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Milwaukee Bucks",
+      "away": "Minnesota Timberwolves",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1659-basketball-minnesota-timberwolves-milwaukee-bucks-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1660-basketball-oklahoma-city-thunder-new-orleans-pelicans-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Phoenix Suns",
+      "away": "Indiana Pacers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1661-basketball-indiana-pacers-phoenix-suns-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
@@ -339,24 +289,19 @@
       "ready_hint": false
     },
     {
-      "home": "Seton Hall Pirates",
-      "away": "St. John's Red Storm",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+      "home": "Oregon State Beavers",
+      "away": "Stanford Cardinal",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
-      "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1670-ncaab-st-john-s-red-storm-seton-hall-pirates-1/",
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1667-ncaab-stanford-cardinal-oregon-state-beavers-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch18.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
       "home": "UConn Huskies",
@@ -368,6 +313,21 @@
       "status": "DONE",
       "league": "NCAAB",
       "page_url": "https://sportshaze.link/watch-1669-ncaab-georgetown-hoyas-uconn-huskies-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Seton Hall Pirates",
+      "away": "St. John's Red Storm",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "NCAAB",
+      "page_url": "https://sportshaze.link/watch-1670-ncaab-st-john-s-red-storm-seton-hall-pirates-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

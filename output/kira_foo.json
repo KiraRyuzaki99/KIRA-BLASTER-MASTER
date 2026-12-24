@@ -19,7 +19,7 @@
     "end_iso": "2026-12-24T02:35:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/atlanta-hawks-vs-detroit-pistons",
     "servers": []
   },
@@ -31,7 +31,7 @@
     "end_iso": "2026-12-24T02:35:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/orlando-magic-vs-charlotte-hornets",
     "servers": []
   },
@@ -43,7 +43,7 @@
     "end_iso": "2026-12-24T02:35:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/washington-wizards-vs-cleveland-cavaliers",
     "servers": []
   },
@@ -55,7 +55,7 @@
     "end_iso": "2026-12-24T03:05:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/boston-celtics-vs-portland-trail-blazers",
     "servers": []
   },
@@ -67,7 +67,7 @@
     "end_iso": "2026-12-24T03:05:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/philadelphia-76ers-vs-houston-rockets",
     "servers": []
   },
@@ -79,7 +79,7 @@
     "end_iso": "2026-12-24T03:05:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/brooklyn-nets-vs-san-antonio-spurs",
     "servers": []
   },
@@ -91,7 +91,7 @@
     "end_iso": "2026-12-24T03:05:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/bulls-vs-heat",
     "servers": []
   },
@@ -103,8 +103,92 @@
     "end_iso": "2026-12-24T03:05:00.000Z",
     "date": "Thursday, 24 December 2026",
     "time": "02:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/new-york-knicks-vs-utah-jazz",
+    "servers": []
+  },
+  {
+    "title": "Memphis Grizzlies Toronto Raptors",
+    "category": "Memphis Grizzlies",
+    "logo": "https://cdn.img4every1.org/team/memphis-grizzlies/logo.webp",
+    "start_iso": "2026-12-24T01:00:00.000Z",
+    "end_iso": "2026-12-24T03:35:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "03:00",
+    "status": "live",
+    "event_url": "https://footystreams.st/events/memphis-grizzlies-vs-toronto-raptors",
+    "servers": []
+  },
+  {
+    "title": "Milwaukee Bucks Minnesota Timberwolves",
+    "category": "Milwaukee Bucks",
+    "logo": "https://cdn.img4every1.org/team/milwaukee-bucks/logo.webp",
+    "start_iso": "2026-12-24T01:00:00.000Z",
+    "end_iso": "2026-12-24T03:35:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "03:00",
+    "status": "live",
+    "event_url": "https://footystreams.st/events/milwaukee-bucks-vs-minnesota-timberwolves",
+    "servers": []
+  },
+  {
+    "title": "New Orleans Pelicans Oklahoma City Thunder",
+    "category": "New Orleans Pelicans",
+    "logo": "https://cdn.img4every1.org/team/new-orleans-pelicans/logo.webp",
+    "start_iso": "2026-12-24T01:00:00.000Z",
+    "end_iso": "2026-12-24T03:35:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "03:00",
+    "status": "live",
+    "event_url": "https://footystreams.st/events/new-orleans-pelicans-vs-oklahoma-city-thunder",
+    "servers": []
+  },
+  {
+    "title": "Phoenix Suns Indiana Pacers",
+    "category": "Phoenix Suns",
+    "logo": "https://cdn.img4every1.org/team/phoenix-suns/logo.webp",
+    "start_iso": "2026-12-24T02:00:00.000Z",
+    "end_iso": "2026-12-24T04:35:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "04:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/phoenix-suns-vs-indiana-pacers",
+    "servers": []
+  },
+  {
+    "title": "Los Angeles Lakers Denver Nuggets",
+    "category": "Los Angeles Lakers",
+    "logo": "https://cdn.img4every1.org/team/los-angeles-lakers/logo.webp",
+    "start_iso": "2026-12-24T03:00:00.000Z",
+    "end_iso": "2026-12-24T05:35:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "05:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-denver-nuggets",
+    "servers": []
+  },
+  {
+    "title": "Sacramento Kings Dallas Mavericks",
+    "category": "Sacramento Kings",
+    "logo": "https://cdn.img4every1.org/team/sacramento-kings/logo.webp",
+    "start_iso": "2026-12-24T03:00:00.000Z",
+    "end_iso": "2026-12-24T05:35:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "05:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/sacramento-kings-vs-dallas-mavericks",
+    "servers": []
+  },
+  {
+    "title": "LA Clippers Golden State Warriors",
+    "category": "LA Clippers",
+    "logo": "https://cdn.img4every1.org/team/la-clippers/logo.webp",
+    "start_iso": "2026-12-24T03:30:00.000Z",
+    "end_iso": "2026-12-24T06:05:00.000Z",
+    "date": "Thursday, 24 December 2026",
+    "time": "05:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/la-clippers-v-golden-state-warriors",
     "servers": []
   },
   {
@@ -120,6 +204,18 @@
     "servers": []
   },
   {
+    "title": "San Antonio Spurs New York Knicks",
+    "category": "San Antonio Spurs",
+    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
+    "start_iso": "2026-12-25T17:00:00.000Z",
+    "end_iso": "2026-12-25T19:35:00.000Z",
+    "date": "Friday, 25 December 2026",
+    "time": "19:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-new-york-knicks",
+    "servers": []
+  },
+  {
     "title": "Chicago Bears Green Bay Packers",
     "category": "Chicago Bears",
     "logo": "https://cdn.img4every1.org/team/chicago-bears/logo.webp",
@@ -132,6 +228,18 @@
     "servers": []
   },
   {
+    "title": "Boston Celtics Miami Heat",
+    "category": "Boston Celtics",
+    "logo": "https://cdn.img4every1.org/team/boston-celtics/logo.webp",
+    "start_iso": "2026-12-25T19:30:00.000Z",
+    "end_iso": "2026-12-25T22:05:00.000Z",
+    "date": "Friday, 25 December 2026",
+    "time": "21:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/boston-celtics-vs-miami-heat",
+    "servers": []
+  },
+  {
     "title": "Buffalo Bills Denver Broncos",
     "category": "Buffalo Bills",
     "logo": "https://cdn.img4every1.org/team/buffalo-bills/logo.webp",
@@ -141,6 +249,30 @@
     "time": "23:30",
     "status": "next",
     "event_url": "https://footystreams.st/events/buffalo-bills-vs-denver-broncos",
+    "servers": []
+  },
+  {
+    "title": "Los Angeles Lakers Philadelphia 76ers",
+    "category": "Los Angeles Lakers",
+    "logo": "https://cdn.img4every1.org/team/los-angeles-lakers/logo.webp",
+    "start_iso": "2026-12-25T22:00:00.000Z",
+    "end_iso": "2026-12-26T00:35:00.000Z",
+    "date": "Saturday, 26 December 2026",
+    "time": "00:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-philadelphia-76ers",
+    "servers": []
+  },
+  {
+    "title": "Minnesota Timberwolves Oklahoma City Thunder",
+    "category": "Minnesota Timberwolves",
+    "logo": "https://cdn.img4every1.org/team/minnesota-timberwolves/logo.webp",
+    "start_iso": "2026-12-26T01:00:00.000Z",
+    "end_iso": "2026-12-26T03:35:00.000Z",
+    "date": "Saturday, 26 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/minnesota-timberwolves-vs-oklahoma-city-thunder",
     "servers": []
   },
   {

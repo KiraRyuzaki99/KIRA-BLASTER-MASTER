@@ -1,32 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Football",19:30 - Beşiktaş vs Eskişehirspor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F29cfe8f873.m3u8&name=atv%20Turkey
-
-#EXTINF:-1 group-title="Football",19:30 - Beşiktaş vs Eskişehirspor
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd57e44e3ad.m3u8&name=Arena%202%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Football",20:00 - Ceramica Cleopatra vs Al Ahly
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F625fd7adc5.m3u8&name=ON%20Sport%201%20Egypt
-
-#EXTINF:-1 group-title="Football",20:00 - Raja Casablanca vs Wydad Casablanca
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff9e5b3bdd3.m3u8&name=Arryadia
-
-#EXTINF:-1 group-title="Football",20:00 - Raja Casablanca vs Wydad Casablanca
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7085ceb3a7.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Basketball",21:00 - KK Vojvodina vs KK Mornar Bar
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f3e6622b5.m3u8&name=Arena%20Sport%209%20Serbia
-
-#EXTINF:-1 group-title="Basketball",21:00 - KK Vojvodina vs KK Mornar Bar
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb1e8c5e3d9.m3u8&name=Arena%20Sport%201%20Croatia
-
 #EXTINF:-1 group-title="Fight",21:00 - Jake Paul vs. Doumbe
 https://ondemand.st/embed/?id=mm-fight-ppv-34180
 
 #EXTINF:-1 group-title="Fight",21:00 - Jake Paul vs. Doumbe
 https://ondemand.st/embed/?id=jake-paul-vs-doumbe-34180_540p
+
+#EXTINF:-1 group-title="Fight",21:00 - Jake Paul vs. Doumbe
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98916a4ffd.m3u8&name=DAZN%20PPV
 
 #EXTINF:-1 group-title="American-football",21:30 - Tulane Green Wave vs Wyoming Cowboys
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c1c199431.m3u8&name=ESPN%20USA
@@ -37,41 +19,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2
 #EXTINF:-1 group-title="American-football",21:30 - Tulane Green Wave vs Wyoming Cowboys
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb8e5c6f84d.m3u8&name=ESPN%20Deportes
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",22:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",22:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",22:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Willow
+#EXTINF:-1 group-title="24/7-streams",22:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",22:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",22:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Fox League
+#EXTINF:-1 group-title="24/7-streams",22:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - South Park
+#EXTINF:-1 group-title="24/7-streams",22:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",22:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",22:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",22:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",22:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",21:44 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",22:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

@@ -1,59 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA PPVTV - Playlist
 
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 02:00 - Indiana Pacers vs. Phoenix Suns [HD | Home]
-https://august.ppvtv.icu/embed.html?match=f1colg5g&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 02:00 - Indiana Pacers vs. Phoenix Suns [SD | Home]
-https://august.ppvtv.icu/embed.html?match=f1colg5g&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 02:00 - Indiana Pacers vs. Phoenix Suns [HD | Away]
-https://august.ppvtv.icu/embed.html?match=f1colg5g&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 02:00 - Indiana Pacers vs. Phoenix Suns [SD | Away]
-https://august.ppvtv.icu/embed.html?match=f1colg5g&server=3
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Denver Nuggets vs. Los Angeles Lakers [HD | Prime Video]
-https://august.ppvtv.icu/embed.html?match=f1lua5v8&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Denver Nuggets vs. Los Angeles Lakers [SD | Prime Video]
-https://august.ppvtv.icu/embed.html?match=f1lua5v8&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Denver Nuggets vs. Los Angeles Lakers [HD | Home]
-https://august.ppvtv.icu/embed.html?match=f1lua5v8&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Denver Nuggets vs. Los Angeles Lakers [SD | Home]
-https://august.ppvtv.icu/embed.html?match=f1lua5v8&server=3
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Dallas Mavericks vs. Sacramento Kings [HD | Home]
-https://august.ppvtv.icu/embed.html?match=f14dxwp3&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Dallas Mavericks vs. Sacramento Kings [SD | Home]
-https://august.ppvtv.icu/embed.html?match=f14dxwp3&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Dallas Mavericks vs. Sacramento Kings [HD | Away]
-https://august.ppvtv.icu/embed.html?match=f14dxwp3&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:00 - Dallas Mavericks vs. Sacramento Kings [SD | Away]
-https://august.ppvtv.icu/embed.html?match=f14dxwp3&server=3
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:30 - Golden State Warriors vs. LA Clippers [HD | Home]
-https://august.ppvtv.icu/embed.html?match=f3sb2s0&server=0
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:30 - Golden State Warriors vs. LA Clippers [SD | Home]
-https://august.ppvtv.icu/embed.html?match=f3sb2s0&server=1
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:30 - Golden State Warriors vs. LA Clippers [HD | Away]
-https://august.ppvtv.icu/embed.html?match=f3sb2s0&server=2
-
-#EXTINF:-1 group-title="Basketball – NBA",Oggi 03:30 - Golden State Warriors vs. LA Clippers [SD | Away]
-https://august.ppvtv.icu/embed.html?match=f3sb2s0&server=3
-
 #EXTINF:-1 group-title="Basketball – NBL",Oggi 08:00 - Adelaide 36ers vs. Perth Wildcats [HD | ESPN]
 https://august.ppvtv.icu/embed.html?match=f8jj9ax&server=0
 
 #EXTINF:-1 group-title="Basketball – NBL",Oggi 08:00 - Adelaide 36ers vs. Perth Wildcats [SD | ESPN]
 https://august.ppvtv.icu/embed.html?match=f8jj9ax&server=1
+
+#EXTINF:-1 group-title="Combat Sports – Boxing",Oggi 19:00 - Jake Paul vs. Doumbe [HD | DAZN]
+https://august.ppvtv.icu/embed.html?match=f1kerquf&server=0
+
+#EXTINF:-1 group-title="Combat Sports – Boxing",Oggi 19:00 - Jake Paul vs. Doumbe [SD | DAZN]
+https://august.ppvtv.icu/embed.html?match=f1kerquf&server=1
 
 #EXTINF:-1 group-title="American Football – 24/7 channel",Oggi N/A - NFL Network [HD | NFL Network (ESPN)]
 https://august.ppvtv.icu/embed.html?match=c15q87wa&server=0
@@ -142,6 +100,12 @@ https://august.ppvtv.icu/embed.html?match=cqdm1ev&server=0
 #EXTINF:-1 group-title="American Football – NFL",Domani 01:00 - Washington Commanders at Minnesota Vikings [SD | NFL Network]
 https://august.ppvtv.icu/embed.html?match=cqdm1ev&server=1
 
+#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Oklahoma City Thunder vs. Minnesota Timberwolves [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=fywl3i0&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 01:00 - Oklahoma City Thunder vs. Minnesota Timberwolves [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=fywl3i0&server=1
+
 #EXTINF:-1 group-title="Wrestling – Wrestling",Domani 01:00 - WWE Friday Night Smackdown [HD | USA]
 https://august.ppvtv.icu/embed.html?match=c1auumh5&server=0
 
@@ -196,6 +160,12 @@ https://august.ppvtv.icu/embed.html?match=c1se54xr&server=0
 #EXTINF:-1 group-title="Wrestling – Wrestling",Domani 02:00 - TNA Impact [SD | AMC]
 https://august.ppvtv.icu/embed.html?match=c1se54xr&server=1
 
+#EXTINF:-1 group-title="Basketball – NBA",Domani 03:30 - Denver Nuggets vs. Golden State Warriors [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=fs2bsse&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 03:30 - Denver Nuggets vs. Golden State Warriors [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=fs2bsse&server=1
+
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 05:00 - 24/7 COWS [HD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c1dc895w&server=0
 
@@ -207,6 +177,12 @@ https://august.ppvtv.icu/embed.html?match=c418ukt&server=0
 
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 08:00 - 24/7 Family Guy [SD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c418ukt&server=1
+
+#EXTINF:-1 group-title="Basketball – NBL",Domani 08:30 - Sydney Kings vs. Illawarra Hawks [HD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fbh58ca&server=0
+
+#EXTINF:-1 group-title="Basketball – NBL",Domani 08:30 - Sydney Kings vs. Illawarra Hawks [SD | ESPN]
+https://august.ppvtv.icu/embed.html?match=fbh58ca&server=1
 
 #EXTINF:-1 group-title="24/7 Streams – 24/7 channel",Passato 10:28 - 24/7 The Simpsons [HD | 24/7 channel]
 https://august.ppvtv.icu/embed.html?match=c1j7a3d7&server=0
@@ -298,6 +274,12 @@ https://august.ppvtv.icu/embed.html?match=fel49sh&server=0
 #EXTINF:-1 group-title="Football – Premier League",Domani 16:30 - Manchester United vs. Nottingham Forest [SD | Premier League]
 https://august.ppvtv.icu/embed.html?match=fel49sh&server=1
 
+#EXTINF:-1 group-title="Basketball – NBA",Domani 17:00 - San Antonio Spurs vs. New York Knicks [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=f1hkec6f&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 17:00 - San Antonio Spurs vs. New York Knicks [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=f1hkec6f&server=1
+
 #EXTINF:-1 group-title="Football – Premier League",Domani 17:30 - Hull City vs. Liverpool [HD | Premier League]
 https://august.ppvtv.icu/embed.html?match=fngotmc&server=0
 
@@ -370,6 +352,12 @@ https://august.ppvtv.icu/embed.html?match=fwwxfbq&server=0
 #EXTINF:-1 group-title="Football – Premier League",Domani 19:00 - Crystal Palace vs. Arsenal [SD | Premier League]
 https://august.ppvtv.icu/embed.html?match=fwwxfbq&server=1
 
+#EXTINF:-1 group-title="Basketball – NBA",Domani 19:30 - Miami Heat vs. Boston Celtics [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=f105xiil&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 19:30 - Miami Heat vs. Boston Celtics [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=f105xiil&server=1
+
 #EXTINF:-1 group-title="American Football – College Football",Domani 20:00 - Penn State Nittany Lions at Kentucky Wildcats [HD | ESPN]
 https://august.ppvtv.icu/embed.html?match=c2gl80q&server=0
 
@@ -417,6 +405,12 @@ https://august.ppvtv.icu/embed.html?match=c1ntuhwk&server=0
 
 #EXTINF:-1 group-title="American Football – College Football",Domani 22:00 - Duke Blue Devils at Arizona Wildcats [SD | CW]
 https://august.ppvtv.icu/embed.html?match=c1ntuhwk&server=1
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 22:00 - Philadelphia 76ers vs. Los Angeles Lakers [HD | ABC]
+https://august.ppvtv.icu/embed.html?match=f1danwq1&server=0
+
+#EXTINF:-1 group-title="Basketball – NBA",Domani 22:00 - Philadelphia 76ers vs. Los Angeles Lakers [SD | ABC]
+https://august.ppvtv.icu/embed.html?match=f1danwq1&server=1
 
 #EXTINF:-1 group-title="Miscellaneous – PPV",Domani 23:00 - Kill Tony LIVE New Year's Eve 2026 [HD | PPV]
 https://august.ppvtv.icu/embed.html?match=cizna4&server=0

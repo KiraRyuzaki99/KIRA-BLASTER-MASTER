@@ -30,12 +30,19 @@
 | **PPVVT** | `kira_ppvvt.html` | Multi |
 | **StreamX** | `kira_ultra.html` | Multi |
 | **MamaHD** | `kira_mam.html` | Multi |
-| **GolXu** | `kira_xust.html` | Multi |
 | **Sportsonline** | `kira_spo.html` | Multi |
 | **Icastresana** | `kira_Ica.html` | Multi |
 | **Sportora** | `kira_tora.html` | Multi |
 | **Footystream** | `kira_foo.html` | Multi |
 | **Asiria** | `kira_asi.html` | Multi |
+| **Shaze** | `kira_shaze.html` | Multi |
+| **Rocky** | `kira_rocky.html` | Multi |
+| **Bite** | `kira_bite.html` | Multi |
+| **Golxu** | `kira_golxu.html` | Multi |
+| **Roxiestreams** | `kira_roxie.html` | Multi |
+| **XuperAce** | `kira_xuperace.html` | Multi |
+| **Freematch** | `kira_free.html` | Multi |
+| **Sportsguru** | `kira_maguru.html` | Multi |
 | **Palinsesto Sportivo** | `Eventi_della_Settimana.html` | Multi |
 
 ---

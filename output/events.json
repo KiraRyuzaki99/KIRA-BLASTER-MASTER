@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T15:02:47.792409+00:00",
+  "generated_at": "2026-12-25T17:02:53.934689+00:00",
   "count": 8,
-  "with_servers": 0,
+  "with_servers": 4,
   "events": [
     {
       "home": "Chicago Bears",
@@ -53,15 +53,20 @@
       "away": "San Antonio Spurs",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "time": "18:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1675-basketball-san-antonio-spurs-new-york-knicks-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Boston Celtics",
@@ -74,9 +79,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1676-basketball-miami-heat-boston-celtics-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch2.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Los Angeles Lakers",
@@ -89,9 +99,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1677-basketball-philadelphia-76ers-los-angeles-lakers-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch3.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Minnesota Timberwolves",
@@ -104,9 +119,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1678-basketball-oklahoma-city-thunder-minnesota-timberwolves-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch4.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Golden State Warriors",

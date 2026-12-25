@@ -1,20 +1,29 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Football",14:50 - Al Jazira vs Al Dhafra
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F040eb25460.m3u8&name=Abu%20Dhabi%20Sports%201
+#EXTINF:-1 group-title="Football",17:00 - Manama Club vs Al-Najma
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8686ecb13d.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",17:00 - Al-Ittifaq vs A'Ali
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F788a666eba.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",17:35 - Shabab Al-Ahli Dubai vs Al Wahda
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F040eb25460.m3u8&name=Abu%20Dhabi%20Sports%201
 
+#EXTINF:-1 group-title="Football",17:35 - Shabab Al-Ahli Dubai vs Al Wahda
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a65ab9a28.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",18:00 - Kawkab Marrakech vs FUS Rabat
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2429f0b2ba.m3u8&name=Arryadia
+
+#EXTINF:-1 group-title="Football",18:00 - Kawkab Marrakech vs FUS Rabat
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F68873e0660.m3u8&name=Server%201
+
 #EXTINF:-1 group-title="Football",19:00 - USM Alger vs MC Alger
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=TV%206%20Algeria
 
-#EXTINF:-1 group-title="Football",22:00 - Kawkab Marrakech vs FUS Rabat
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2429f0b2ba.m3u8&name=Arryadia
-
-#EXTINF:-1 group-title="Basketball",16:30 - Parma Basket vs PBC MBA Moscow
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb964da3ec0.m3u8&name=%D0%9C%D0%90%D0%A2%D0%A7!%20Igra%20Russia
+#EXTINF:-1 group-title="Football",19:00 - USM Alger vs MC Alger
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F886e1beec6.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Basketball",17:30 - Dubai Basketball vs KK Bosna Royal
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd57e44e3ad.m3u8&name=Arena%202%20Premium%20Serbia
@@ -91,41 +100,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26
 #EXTINF:-1 group-title="American-football",23:30 - Denver Broncos vs Buffalo Bills
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",18:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",18:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",18:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",18:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",18:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",18:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",18:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",18:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",16:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",18:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

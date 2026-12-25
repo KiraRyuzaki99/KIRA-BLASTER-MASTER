@@ -30,37 +30,57 @@
     "home": "New York Knicks",
     "away": "San Antonio Spurs",
     "league": "Basketball",
-    "time": "18:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "time": "",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+      }
+    ],
+    "resolved_at": "2026-12-25T17:02:53.933969+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1676-basketball-miami-heat-boston-celtics-1/": {
     "home": "Boston Celtics",
     "away": "Miami Heat",
     "league": "Basketball",
     "time": "20:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch2.html"
+      }
+    ],
+    "resolved_at": "2026-12-25T17:02:53.933992+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1677-basketball-philadelphia-76ers-los-angeles-lakers-1/": {
     "home": "Los Angeles Lakers",
     "away": "Philadelphia 76ers",
     "league": "Basketball",
     "time": "23:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch3.html"
+      }
+    ],
+    "resolved_at": "2026-12-25T17:02:53.933996+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1678-basketball-oklahoma-city-thunder-minnesota-timberwolves-1/": {
     "home": "Minnesota Timberwolves",
     "away": "Oklahoma City Thunder",
     "league": "Basketball",
     "time": "02:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch4.html"
+      }
+    ],
+    "resolved_at": "2026-12-25T17:02:53.934000+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1679-basketball-denver-nuggets-golden-state-warriors-1/": {
     "home": "Golden State Warriors",

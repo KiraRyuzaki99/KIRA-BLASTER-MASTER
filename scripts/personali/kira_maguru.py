@@ -54,7 +54,7 @@ def now_rome():
 
 API_URL = "https://sportsguru.st/api/schedule"
 OUTPUT_HTML = "kira_guru.html"
-OUTPUT_M3U = "SportsGuru_playlist.m3u"
+OUTPUT_M3U = "kira_guru.m3u"
 
 HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0',

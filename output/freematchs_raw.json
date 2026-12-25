@@ -767,81 +767,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2506965",
-      "strTimestamp": "2026-12-25T09:00:00",
-      "strEvent": "Amur Khabarovsk vs Admiral Vladivostok",
-      "strSport": "Ice Hockey",
-      "strLeague": "Russian KHL",
-      "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
-      "strHomeTeam": "Amur Khabarovsk",
-      "strAwayTeam": "Admiral Vladivostok",
-      "intHomeScore": "2",
-      "intAwayScore": "1",
-      "dateEvent": "2026-12-25",
-      "strTime": "09:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=ca7e46c8ce59c840e2c053bcbd6eb455.png",
-      "strAwayTeamBadge": "/api/img.php?p=d29af9853fcf5afd367a602798d00c0b.png",
-      "strThumb": "/api/img.php?p=67bb49f631e69a06c0fe643c66ef6ffb.jpg",
-      "strStatus": "P3",
-      "featured": false,
-      "strProgress": "13",
-      "epg_added": [
-        "303",
-        "304",
-        "s_1794962690_f8556b",
-        "s_1794962738_aa615d"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "KHL TV Prime",
-          "url": "https://liveon1.li/sonic/index.php?a=292320014",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "KHL TV",
-          "url": "https://liveon1.li/sonic/index.php?a=1848576425",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "other",
-          "channel_id": 303,
-          "name": "KHL",
-          "url": "https://asiria.is/khl.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 304,
-          "name": "KHL Prime",
-          "url": "https://asiria.is/khlprime.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2506966",
       "strTimestamp": "2026-12-25T14:00:00",
       "strEvent": "Metallurg Magnitogorsk vs Avangard Omsk",
@@ -3034,6 +2959,57 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2506968",
+      "strTimestamp": "2026-12-26T13:30:00",
+      "strEvent": "Lokomotiv Yaroslavl vs Spartak Moscow",
+      "strSport": "Ice Hockey",
+      "strLeague": "Russian KHL",
+      "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
+      "strHomeTeam": "Lokomotiv Yaroslavl",
+      "strAwayTeam": "Spartak Moscow",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-26",
+      "strTime": "13:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=80758bbd9444d318ae9e37a0f75bba1b.png",
+      "strAwayTeamBadge": "/api/img.php?p=ef787cb42f4665b50e787ad5770457c1.png",
+      "strThumb": "/api/img.php?p=b90136d55d4c9e45aa193d7d2ad09c63.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "api_time_prev": "2026-12-26T14:00:00",
+      "epg_added": [
+        "209",
+        "s_1794961555_2eab02"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "Match TV",
+          "url": "https://liveon1.li/sonic/index.php?a=104730497",
+          "language": "ru",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 209,
+          "name": "Match!",
+          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal1_4_2",
+          "language": "RU",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2506969",
       "strTimestamp": "2026-12-26T11:30:00",
       "strEvent": "Salavat Yulaev Ufa vs Avtomobilist Yekaterinburg",
@@ -3055,13 +3031,25 @@
       "epg_added": [
         "303",
         "304",
-        "s_1794962690_f8556b"
+        "s_1794962690_f8556b",
+        "s_1794962738_aa615d"
       ],
       "streams": [
         {
           "tier": "admin",
           "name": "KHL TV Prime",
           "url": "https://liveon1.li/sonic/index.php?a=292320014",
+          "language": "RU",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "KHL TV",
+          "url": "https://liveon1.li/sonic/index.php?a=1848576425",
           "language": "RU",
           "geo_note": "",
           "owner_username": "TipoEdge",
@@ -3118,13 +3106,25 @@
       "epg_added": [
         "303",
         "304",
-        "s_1794962690_f8556b"
+        "s_1794962690_f8556b",
+        "s_1794962738_aa615d"
       ],
       "streams": [
         {
           "tier": "admin",
           "name": "KHL TV Prime",
           "url": "https://liveon1.li/sonic/index.php?a=292320014",
+          "language": "RU",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "KHL TV",
+          "url": "https://liveon1.li/sonic/index.php?a=1848576425",
           "language": "RU",
           "geo_note": "",
           "owner_username": "TipoEdge",
@@ -9308,7 +9308,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "m_1798108862_bc94d573",

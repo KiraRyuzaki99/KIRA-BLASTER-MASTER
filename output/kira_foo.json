@@ -12,30 +12,6 @@
     "servers": []
   },
   {
-    "title": "Chicago Bears Green Bay Packers",
-    "category": "Chicago Bears",
-    "logo": "https://cdn.img4every1.org/team/chicago-bears/logo.webp",
-    "start_iso": "2026-12-25T18:00:00.000Z",
-    "end_iso": "2026-12-25T21:10:00.000Z",
-    "date": "Friday, 25 December 2026",
-    "time": "20:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/chicago-bears-vs-green-bay-packers",
-    "servers": []
-  },
-  {
-    "title": "Boston Celtics Miami Heat",
-    "category": "Boston Celtics",
-    "logo": "https://cdn.img4every1.org/team/boston-celtics/logo.webp",
-    "start_iso": "2026-12-25T19:30:00.000Z",
-    "end_iso": "2026-12-25T22:05:00.000Z",
-    "date": "Friday, 25 December 2026",
-    "time": "21:30",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/boston-celtics-vs-miami-heat",
-    "servers": []
-  },
-  {
     "title": "Buffalo Bills Denver Broncos",
     "category": "Buffalo Bills",
     "logo": "https://cdn.img4every1.org/team/buffalo-bills/logo.webp",
@@ -43,7 +19,7 @@
     "end_iso": "2026-12-26T00:40:00.000Z",
     "date": "Friday, 25 December 2026",
     "time": "23:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/buffalo-bills-vs-denver-broncos",
     "servers": []
   },
@@ -55,7 +31,7 @@
     "end_iso": "2026-12-26T00:35:00.000Z",
     "date": "Saturday, 26 December 2026",
     "time": "00:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-philadelphia-76ers",
     "servers": []
   },
@@ -252,6 +228,18 @@
     "servers": []
   },
   {
+    "title": "Chicago Bulls Detroit Pistons",
+    "category": "Chicago Bulls",
+    "logo": "https://cdn.img4every1.org/team/chicago-bulls/logo.webp",
+    "start_iso": "2026-12-27T01:00:00.000Z",
+    "end_iso": "2026-12-27T03:35:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/chicago-bulls-vs-detroit-pistons",
+    "servers": []
+  },
+  {
     "title": "Minnesota Vikings Washington Commanders",
     "category": "Minnesota Vikings",
     "logo": "https://cdn.img4every1.org/team/minnesota-vikings/logo.webp",
@@ -333,6 +321,18 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/new-orleans-saints-vs-arizona-cardinals",
+    "servers": []
+  },
+  {
+    "title": "Carolina Panthers Pittsburgh Steelers",
+    "category": "Carolina Panthers",
+    "logo": "https://cdn.img4every1.org/team/carolina-panthers/logo.webp",
+    "start_iso": "2026-12-27T18:00:00.000Z",
+    "end_iso": "2026-12-27T21:10:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/carolina-panthers-vs-pittsburgh-steelers",
     "servers": []
   }
 ]

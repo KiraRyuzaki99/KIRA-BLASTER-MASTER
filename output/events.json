@@ -1,43 +1,23 @@
 {
-  "generated_at": "2026-12-25T21:02:46.835197+00:00",
+  "generated_at": "2026-12-25T23:02:49.784034+00:00",
   "count": 8,
-  "with_servers": 7,
+  "with_servers": 5,
   "events": [
     {
-      "home": "Boston Celtics",
-      "away": "Miami Heat",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
       "time": "",
       "next_day": false,
       "status": "LIVE",
       "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1676-basketball-miami-heat-boston-celtics-1/",
+      "page_url": "https://sportshaze.link/watch-1677-basketball-philadelphia-76ers-los-angeles-lakers-1/",
       "source_category": "ALL",
       "servers": [
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch2.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Chicago Bears",
-      "away": "Green Bay Packers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1680-nfl-green-bay-packers-chicago-bears-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch6.html"
+          "url": "https://streamixsports.blogspot.com/p/ch3.html"
         }
       ],
       "resolved_at": null,
@@ -50,7 +30,7 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1681-nfl-buffalo-bills-denver-broncos-1/",
       "source_category": "ALL",
@@ -84,24 +64,19 @@
       "ready_hint": true
     },
     {
-      "home": "Los Angeles Lakers",
-      "away": "Philadelphia 76ers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "time": "23:00",
+      "home": "Chicago Bears",
+      "away": "Green Bay Packers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1677-basketball-philadelphia-76ers-los-angeles-lakers-1/",
+      "status": "DONE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1680-nfl-green-bay-packers-chicago-bears-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch3.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
       "home": "Minnesota Timberwolves",
@@ -153,6 +128,21 @@
       "status": "DONE",
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1675-basketball-san-antonio-spurs-new-york-knicks-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1676-basketball-miami-heat-boston-celtics-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

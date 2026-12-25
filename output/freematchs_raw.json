@@ -775,16 +775,16 @@
       "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
       "strHomeTeam": "Amur Khabarovsk",
       "strAwayTeam": "Admiral Vladivostok",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "2",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-25",
       "strTime": "09:00:00",
       "strHomeTeamBadge": "/api/img.php?p=ca7e46c8ce59c840e2c053bcbd6eb455.png",
       "strAwayTeamBadge": "/api/img.php?p=d29af9853fcf5afd367a602798d00c0b.png",
       "strThumb": "/api/img.php?p=67bb49f631e69a06c0fe643c66ef6ffb.jpg",
-      "strStatus": "NS",
+      "strStatus": "P3",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "13",
       "epg_added": [
         "303",
         "304",
@@ -839,7 +839,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2506966",

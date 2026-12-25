@@ -1,38 +1,8 @@
 {
-  "generated_at": "2026-12-25T03:02:39.616153+00:00",
+  "generated_at": "2026-12-25T04:45:24.106921+00:00",
   "count": 4,
   "with_servers": 0,
   "events": [
-    {
-      "home": "UNLV Rebels",
-      "away": "San Diego State Aztecs",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1672-ncaab-san-diego-state-aztecs-unlv-rebels-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Philadelphia Eagles",
-      "away": "Houston Texans",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1673-nfl-houston-texans-philadelphia-eagles-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
     {
       "home": "Cedric Doumbe",
       "away": "Jake Paul",
@@ -49,6 +19,21 @@
       "ready_hint": false
     },
     {
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1673-nfl-houston-texans-philadelphia-eagles-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Tulane Green Wave",
       "away": "Wyoming Cowboys",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
@@ -58,6 +43,21 @@
       "status": "DONE",
       "league": "CFB",
       "page_url": "https://sportshaze.link/watch-1671-ncaab-wyoming-cowboys-tulane-green-wave-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "UNLV Rebels",
+      "away": "San Diego State Aztecs",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1672-ncaab-san-diego-state-aztecs-unlv-rebels-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

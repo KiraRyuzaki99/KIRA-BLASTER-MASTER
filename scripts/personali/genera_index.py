@@ -18,6 +18,11 @@ FILE_DA_MOSTRARE = [
     "kira_shaze.html",
     "kira_free.html",
     "kira_guru.html",
+    "kira_ica.html",
+    "kira_bite.html",
+    "kira_rocky.html",
+    "kira_xuperace.html",
+    "kira_golxu.html",
 ]
 
 OUTPUT_DIR = "output"

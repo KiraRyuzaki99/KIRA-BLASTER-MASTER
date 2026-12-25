@@ -12,18 +12,6 @@
     "servers": []
   },
   {
-    "title": "San Antonio Spurs New York Knicks",
-    "category": "San Antonio Spurs",
-    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
-    "start_iso": "2026-12-25T17:00:00.000Z",
-    "end_iso": "2026-12-25T19:35:00.000Z",
-    "date": "Friday, 25 December 2026",
-    "time": "19:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-new-york-knicks",
-    "servers": []
-  },
-  {
     "title": "Chicago Bears Green Bay Packers",
     "category": "Chicago Bears",
     "logo": "https://cdn.img4every1.org/team/chicago-bears/logo.webp",
@@ -43,7 +31,7 @@
     "end_iso": "2026-12-25T22:05:00.000Z",
     "date": "Friday, 25 December 2026",
     "time": "21:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/boston-celtics-vs-miami-heat",
     "servers": []
   },
@@ -249,6 +237,18 @@
     "time": "01:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/brooklyn-nets-vs-new-orleans-pelicans",
+    "servers": []
+  },
+  {
+    "title": "Orlando Magic Toronto Raptors",
+    "category": "Orlando Magic",
+    "logo": "https://cdn.img4every1.org/team/orlando-magic/logo.webp",
+    "start_iso": "2026-12-27T00:00:00.000Z",
+    "end_iso": "2026-12-27T02:35:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/orlando-magic-vs-toronto-raptors",
     "servers": []
   },
   {

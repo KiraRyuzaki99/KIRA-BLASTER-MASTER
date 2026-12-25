@@ -31,7 +31,7 @@
     "end_iso": "2026-12-25T21:10:00.000Z",
     "date": "Friday, 25 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/chicago-bears-vs-green-bay-packers",
     "servers": []
   },
@@ -321,6 +321,18 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/los-angeles-chargers-vs-miami-dolphins",
+    "servers": []
+  },
+  {
+    "title": "New Orleans Saints Arizona Cardinals",
+    "category": "New Orleans Saints",
+    "logo": "https://cdn.img4every1.org/team/new-orleans-saints/logo.webp",
+    "start_iso": "2026-12-27T18:00:00.000Z",
+    "end_iso": "2026-12-27T21:10:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/new-orleans-saints-vs-arizona-cardinals",
     "servers": []
   }
 ]

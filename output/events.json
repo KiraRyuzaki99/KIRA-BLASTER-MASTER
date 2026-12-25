@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-25T17:02:53.934689+00:00",
+  "generated_at": "2026-12-25T19:02:48.842226+00:00",
   "count": 8,
-  "with_servers": 4,
+  "with_servers": 8,
   "events": [
+    {
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1675-basketball-san-antonio-spurs-new-york-knicks-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
     {
       "home": "Chicago Bears",
       "away": "Green Bay Packers",
@@ -10,13 +30,18 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1680-nfl-green-bay-packers-chicago-bears-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch6.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Denver Broncos",
@@ -29,9 +54,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1681-nfl-buffalo-bills-denver-broncos-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch7.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Seattle Seahawks",
@@ -44,25 +74,10 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1682-nfl-los-angeles-rams-seattle-seahawks-1/",
       "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "New York Knicks",
-      "away": "San Antonio Spurs",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1675-basketball-san-antonio-spurs-new-york-knicks-1/",
-      "source_category": "ALL",
       "servers": [
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+          "url": "https://streamixsports.blogspot.com/p/ch8.html"
         }
       ],
       "resolved_at": null,
@@ -139,9 +154,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1679-basketball-denver-nuggets-golden-state-warriors-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch5.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     }
   ]
 }

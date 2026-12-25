@@ -23,6 +23,8 @@ FILE_DA_MOSTRARE = [
     "kira_rocky.html",
     "kira_xuperace.html",
     "kira_golxu.html",
+    "kira_mam.html",
+    "kira_ppvvt.html",
 ]
 
 OUTPUT_DIR = "output"

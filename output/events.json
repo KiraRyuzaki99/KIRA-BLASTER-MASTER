@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:02:36.940538+00:00",
+  "generated_at": "2026-12-25T03:02:39.616153+00:00",
   "count": 4,
   "with_servers": 0,
   "events": [
@@ -19,6 +19,21 @@
       "ready_hint": false
     },
     {
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1673-nfl-houston-texans-philadelphia-eagles-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Cedric Doumbe",
       "away": "Jake Paul",
       "home_logo": "",
@@ -28,21 +43,6 @@
       "status": "LIVE",
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1674-boxing-jake-paul-cedric-doumbe-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Philadelphia Eagles",
-      "away": "Houston Texans",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-      "time": "",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1673-nfl-houston-texans-philadelphia-eagles-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

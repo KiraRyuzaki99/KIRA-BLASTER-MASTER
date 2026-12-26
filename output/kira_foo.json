@@ -12,30 +12,6 @@
     "servers": []
   },
   {
-    "title": "Buffalo Bills Denver Broncos",
-    "category": "Buffalo Bills",
-    "logo": "https://cdn.img4every1.org/team/buffalo-bills/logo.webp",
-    "start_iso": "2026-12-25T21:30:00.000Z",
-    "end_iso": "2026-12-26T00:40:00.000Z",
-    "date": "Friday, 25 December 2026",
-    "time": "23:30",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/buffalo-bills-vs-denver-broncos",
-    "servers": []
-  },
-  {
-    "title": "Los Angeles Lakers Philadelphia 76ers",
-    "category": "Los Angeles Lakers",
-    "logo": "https://cdn.img4every1.org/team/los-angeles-lakers/logo.webp",
-    "start_iso": "2026-12-25T22:00:00.000Z",
-    "end_iso": "2026-12-26T00:35:00.000Z",
-    "date": "Saturday, 26 December 2026",
-    "time": "00:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-philadelphia-76ers",
-    "servers": []
-  },
-  {
     "title": "Minnesota Timberwolves Oklahoma City Thunder",
     "category": "Minnesota Timberwolves",
     "logo": "https://cdn.img4every1.org/team/minnesota-timberwolves/logo.webp",
@@ -43,7 +19,7 @@
     "end_iso": "2026-12-26T03:35:00.000Z",
     "date": "Saturday, 26 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/minnesota-timberwolves-vs-oklahoma-city-thunder",
     "servers": []
   },
@@ -228,6 +204,18 @@
     "servers": []
   },
   {
+    "title": "Minnesota Vikings Washington Commanders",
+    "category": "Minnesota Vikings",
+    "logo": "https://cdn.img4every1.org/team/minnesota-vikings/logo.webp",
+    "start_iso": "2026-12-27T01:00:00.000Z",
+    "end_iso": "2026-12-27T04:10:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/minnesota-vikings-vs-washington-commanders",
+    "servers": []
+  },
+  {
     "title": "Chicago Bulls Detroit Pistons",
     "category": "Chicago Bulls",
     "logo": "https://cdn.img4every1.org/team/chicago-bulls/logo.webp",
@@ -240,15 +228,15 @@
     "servers": []
   },
   {
-    "title": "Minnesota Vikings Washington Commanders",
-    "category": "Minnesota Vikings",
-    "logo": "https://cdn.img4every1.org/team/minnesota-vikings/logo.webp",
+    "title": "Dallas Mavericks Phoenix Suns",
+    "category": "Dallas Mavericks",
+    "logo": "https://cdn.img4every1.org/team/dallas-mavericks/logo.webp",
     "start_iso": "2026-12-27T01:00:00.000Z",
-    "end_iso": "2026-12-27T04:10:00.000Z",
+    "end_iso": "2026-12-27T03:35:00.000Z",
     "date": "Sunday, 27 December 2026",
     "time": "03:00",
     "status": "next",
-    "event_url": "https://footystreams.st/events/minnesota-vikings-vs-washington-commanders",
+    "event_url": "https://footystreams.st/events/dallas-mavericks-vs-phoenix-suns",
     "servers": []
   },
   {

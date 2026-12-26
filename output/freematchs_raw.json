@@ -327,16 +327,16 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Fulham",
       "strAwayTeam": "Brighton and Hove Albion",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-26",
       "strTime": "15:00:00",
       "strHomeTeamBadge": "/api/img.php?p=fee12fefb5871b45e2b260f1da085ec8.png",
       "strAwayTeamBadge": "/api/img.php?p=3b954414e8fd29ac7a91e69f8893ccd5.png",
       "strThumb": "/api/img.php?p=fbbbb6e8d98d08647cec66d4fe2305bd.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "2",
       "epg_added": [
         "163",
         "309",
@@ -488,7 +488,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2494163",
@@ -499,16 +499,16 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Everton",
       "strAwayTeam": "Sunderland",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-26",
       "strTime": "15:00:00",
       "strHomeTeamBadge": "/api/img.php?p=0a9b8fb4b7c64f7c37185ccbced9a9d2.png",
       "strAwayTeamBadge": "/api/img.php?p=4c7a51ae8580bd0ddf8cd8b458a2bd67.png",
       "strThumb": "/api/img.php?p=6dcaf15359b7736922660ac3e1f65654.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "2",
       "epg_added": [
         "118",
         "307",
@@ -636,7 +636,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2494164",
@@ -647,16 +647,16 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Tottenham Hotspur",
       "strAwayTeam": "Bournemouth",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-26",
       "strTime": "15:00:00",
       "strHomeTeamBadge": "/api/img.php?p=73d283f37f34726647122f9707ec6e9a.png",
       "strAwayTeamBadge": "/api/img.php?p=6ee50a182c52b6393789659744a89d2b.png",
       "strThumb": "/api/img.php?p=69a850ce83adf7ad5f1aaeaf58d163d1.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "1",
       "epg_added": [
         "89",
         "99"
@@ -755,7 +755,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2494166",
@@ -766,16 +766,16 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Ipswich Town",
       "strAwayTeam": "Brentford",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-26",
       "strTime": "15:00:00",
       "strHomeTeamBadge": "/api/img.php?p=71ec87c6ab995e84c6e38cf6e1f70f80.png",
       "strAwayTeamBadge": "/api/img.php?p=97097e29927b2a9eeead974de0f6271e.png",
       "strThumb": "/api/img.php?p=2568451e5b1b50b0202fd9ae75ed1759.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "2",
       "epg_added": [
         "s_1797524012_1060a4",
         "101"
@@ -861,7 +861,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2494167",
@@ -1124,265 +1124,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2494168",
-      "strTimestamp": "2026-12-26T12:30:00",
-      "strEvent": "Aston Villa vs Leeds United",
-      "strSport": "Soccer",
-      "strLeague": "English Premier League",
-      "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
-      "strHomeTeam": "Aston Villa",
-      "strAwayTeam": "Leeds United",
-      "intHomeScore": "2",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-26",
-      "strTime": "12:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=bd259c02d348f5e5abfb9fd9bd415cfc.png",
-      "strAwayTeamBadge": "/api/img.php?p=a72859d9e84264d8e7a9d5b120c531a5.png",
-      "strThumb": "/api/img.php?p=27796bf95c4f5f4e3a077aea136d6c9d.jpg",
-      "strStatus": "1H",
-      "featured": false,
-      "strProgress": "31",
-      "epg_added": [
-        "89",
-        "118",
-        "108",
-        "116",
-        "310",
-        "311",
-        "s_1796499628_51a288",
-        "s_1796499661_f4d204",
-        "s_1797524447_0c91aa",
-        "338",
-        "s_1795058645_30447d",
-        "s_1797523889_d98b4f",
-        "99",
-        "s_1795130220_beb6ad"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Top Event",
-          "url": "https://liveon1.li/sonic/index.php?a=1694005054",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1875155023",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Chile",
-          "url": "https://liveon1.li/sonic/index.php?a=1753413272",
-          "language": "CL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "name": "Super Sport 2 HD (Albania)",
-          "url": "https://liveon1.li/sonic/index.php?a=165389007",
-          "language": "AL",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 89,
-          "name": "Bein Sports MENA 1",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal99",
-          "language": "MO",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 99,
-          "name": "Arena Sports 1 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal4_1",
-          "language": "HR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 108,
-          "name": "Sky Sports 1 Austria",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal29",
-          "language": "AT",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 116,
-          "name": "Sky Sports Premier League Alemania",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal27_3",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 118,
-          "name": "ESPN 1 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=1",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 120,
-          "name": "DAZN 1 España",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=978",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 132,
-          "name": "TNT Sports 1 UK",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal19",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 190,
-          "name": "P2 DAZN 1 España",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 310,
-          "name": "Sky Sport Top Event",
-          "url": "https://asiria.is/skytopeventde.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 311,
-          "name": "Sky Sport Premier League",
-          "url": "https://asiria.is/skypremierleaguede.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 326,
-          "name": "TNT Sports 1 UK",
-          "url": "https://asiria.is/maxtnt1.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 338,
-          "name": "Sky Sport Uno Italy",
-          "url": "https://asiria.is/skyuno.php",
-          "language": "IT",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2494525",
       "strTimestamp": "2026-12-26T17:45:00",
       "strEvent": "Kilmarnock vs Rangers",
@@ -1505,16 +1246,16 @@
       "strLeagueBadge": "/api/img.php?p=ca447354f2db85516cb617cc6f22b0bd.png",
       "strHomeTeam": "Peterborough United",
       "strAwayTeam": "Wycombe Wanderers",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-26",
       "strTime": "15:00:00",
       "strHomeTeamBadge": "/api/img.php?p=68cdf29866443c7e52dc44af478b4be6.png",
       "strAwayTeamBadge": "/api/img.php?p=2b0ac2666a28fe5b77b557436b623371.png",
       "strThumb": "/api/img.php?p=4f8be9668f32ccf27c41b79ccf6ac71c.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "3",
       "epg_added": [
         "173",
         "323"
@@ -1545,130 +1286,6 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2501517",
-      "strTimestamp": "2026-12-26T12:30:00",
-      "strEvent": "Sheffield United vs Middlesbrough",
-      "strSport": "Soccer",
-      "strLeague": "English League Championship",
-      "strLeagueBadge": "/api/img.php?p=d5b4338a3383eddc2041c19e95b215d6.png",
-      "strHomeTeam": "Sheffield United",
-      "strAwayTeam": "Middlesbrough",
-      "intHomeScore": "1",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-26",
-      "strTime": "12:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=8a5eba10bfe3fe6b744828e2f0133ca2.png",
-      "strAwayTeamBadge": "/api/img.php?p=7f3c75507174bc843507512afb278ec4.png",
-      "strThumb": "/api/img.php?p=3f886475a3d4c91f1efe9a16071a8171.jpg",
-      "strStatus": "1H",
-      "featured": false,
-      "strProgress": "32",
-      "epg_added": [
-        "95",
-        "s_1794943295_b35a56",
-        "324",
-        "s_1795122996_aefa50",
-        "s_1797524012_1060a4",
-        "s_1794795126_ad29ff",
-        "100"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "TVP Sport",
-          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
-          "language": "PL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 4 Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=1244386503",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Mexico",
-          "url": "https://liveon1.li/sonic/index.php?a=1881181403",
-          "language": "MX",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 95,
-          "name": "Bein Sports 3 Australia",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal16_3",
-          "language": "AU",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 100,
-          "name": "Arena Sports 2 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal4_2",
-          "language": "HR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 323,
-          "name": "Sky Sports Football",
-          "url": "https://asiria.is/skyfootball.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 324,
-          "name": "Sky Sports Main Event",
-          "url": "https://asiria.is/skymain.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -1680,16 +1297,16 @@
       "strLeagueBadge": "/api/img.php?p=d5b4338a3383eddc2041c19e95b215d6.png",
       "strHomeTeam": "Blackburn Rovers",
       "strAwayTeam": "Birmingham City",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-26",
       "strTime": "15:00:00",
       "strHomeTeamBadge": "/api/img.php?p=487fd2e5be0123975d3aaae0c33ad4e8.png",
       "strAwayTeamBadge": "/api/img.php?p=470283d22fe2becb48e68fcd7f58e2af.png",
       "strThumb": "/api/img.php?p=c3b325b50a7bfb4b49c8d7e0cf0c031f.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "1",
       "epg_added": [
         "95",
         "s_1794943295_b35a56",
@@ -1767,7 +1384,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602092",
@@ -2035,16 +1652,16 @@
       "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
       "strHomeTeam": "Lokomotiv Yaroslavl",
       "strAwayTeam": "Spartak Moscow",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-26",
       "strTime": "13:30:00",
       "strHomeTeamBadge": "/api/img.php?p=80758bbd9444d318ae9e37a0f75bba1b.png",
       "strAwayTeamBadge": "/api/img.php?p=ef787cb42f4665b50e787ad5770457c1.png",
       "strThumb": "/api/img.php?p=b90136d55d4c9e45aa193d7d2ad09c63.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "api_time_prev": "2026-12-26T14:00:00",
       "epg_added": [
         "209",
@@ -2075,27 +1692,27 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
-      "idEvent": "2506969",
-      "strTimestamp": "2026-12-26T11:30:00",
-      "strEvent": "Salavat Yulaev Ufa vs Avtomobilist Yekaterinburg",
+      "idEvent": "2506971",
+      "strTimestamp": "2026-12-26T14:00:00",
+      "strEvent": "Severstal Cherepovets vs CSKA Moscow",
       "strSport": "Ice Hockey",
       "strLeague": "Russian KHL",
       "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
-      "strHomeTeam": "Salavat Yulaev Ufa",
-      "strAwayTeam": "Avtomobilist Yekaterinburg",
+      "strHomeTeam": "Severstal Cherepovets",
+      "strAwayTeam": "CSKA Moscow",
       "intHomeScore": "1",
       "intAwayScore": "1",
       "dateEvent": "2026-12-26",
-      "strTime": "11:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=403a072db42a8a7323716963e64459ae.png",
-      "strAwayTeamBadge": "/api/img.php?p=0f8410f8aa296c4617905d748866663d.png",
-      "strThumb": "/api/img.php?p=9d1740a0a1a9ec1e62b4b4981a7cfa3d.jpg",
-      "strStatus": "BT",
+      "strTime": "14:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=2a3de64792c6acdec27462559168f9d7.png",
+      "strAwayTeamBadge": "/api/img.php?p=e461fe4f38900be78d44536b722d1dfe.png",
+      "strThumb": "/api/img.php?p=c7e9335a0dae5483241eea585380ec47.jpg",
+      "strStatus": "P2",
       "featured": false,
-      "strProgress": "18",
+      "strProgress": "9",
       "epg_added": [
         "303",
         "304",
@@ -2151,81 +1768,6 @@
         }
       ],
       "eventState": "live"
-    },
-    {
-      "idEvent": "2506971",
-      "strTimestamp": "2026-12-26T14:00:00",
-      "strEvent": "Severstal Cherepovets vs CSKA Moscow",
-      "strSport": "Ice Hockey",
-      "strLeague": "Russian KHL",
-      "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
-      "strHomeTeam": "Severstal Cherepovets",
-      "strAwayTeam": "CSKA Moscow",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-26",
-      "strTime": "14:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=2a3de64792c6acdec27462559168f9d7.png",
-      "strAwayTeamBadge": "/api/img.php?p=e461fe4f38900be78d44536b722d1dfe.png",
-      "strThumb": "/api/img.php?p=c7e9335a0dae5483241eea585380ec47.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "303",
-        "304",
-        "s_1794962690_f8556b",
-        "s_1794962738_aa615d"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "KHL TV Prime",
-          "url": "https://liveon1.li/sonic/index.php?a=292320014",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "KHL TV",
-          "url": "https://liveon1.li/sonic/index.php?a=1848576425",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "other",
-          "channel_id": 303,
-          "name": "KHL",
-          "url": "https://asiria.is/khl.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 304,
-          "name": "KHL Prime",
-          "url": "https://asiria.is/khlprime.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
     },
     {
       "idEvent": "2516191",
@@ -2593,7 +2135,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2554000",
@@ -3453,6 +2995,9 @@
       "featured": false,
       "strProgress": "",
       "api_time_prev": "2026-12-27T16:00:00",
+      "epg_added": [
+        "339"
+      ],
       "streams": [
         {
           "tier": "other",
@@ -3460,6 +3005,18 @@
           "name": "BeinSports USA",
           "url": "https://asiria.is/bein.php",
           "language": "US",
+          "geo_note": "",
+          "owner_username": "antenasport2",
+          "owner_display_name": "Antena",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "other",
+          "channel_id": 339,
+          "name": "Ziggo Sport 1",
+          "url": "https://asiria.is/ziggosport1.php",
+          "language": "NL",
           "geo_note": "",
           "owner_username": "antenasport2",
           "owner_display_name": "Antena",
@@ -7370,9 +6927,21 @@
       "strProgress": "",
       "epg_added": [
         "89",
-        "118"
+        "118",
+        "s_1797523889_d98b4f"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 89,
@@ -7499,9 +7068,21 @@
         "95",
         "178",
         "180",
-        "324"
+        "324",
+        "s_1797523889_d98b4f"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 95,
@@ -7691,7 +7272,8 @@
         "s_1797523951_5ba1d3",
         "117",
         "s_1793915953_dd6791",
-        "s_1794795126_ad29ff"
+        "s_1794795126_ad29ff",
+        "s_1795109701_2d5fbe"
       ],
       "streams": [
         {
@@ -7721,6 +7303,17 @@
           "name": "ESPN Mexico",
           "url": "https://liveon1.li/sonic/index.php?a=1881181403",
           "language": "MX",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Live IL",
+          "url": "https://liveon1.li/sonic/index.php?a=925904115",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -9687,55 +9280,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1798108957_ec8d8646",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Carrera femenina",
-      "strLeague": "Copa del Mundo Ciclocross - Gavere (Bélgica)",
-      "strSport": "Cycling",
-      "dateEvent": "2026-12-26",
-      "strTime": "12:30:00",
-      "strTimestamp": "2026-12-26T12:30:00",
-      "strEndTimestamp": "2026-12-26T14:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 268,
-          "name": "Eurosport 1 ES",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal14",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 271,
-          "name": "P23 Eurosport 1 ES",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a23",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798108987_f865c238",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -9782,7 +9326,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "m_1798109045_3ab9fc34",
@@ -9951,5 +9495,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 181
+  "count": 177
 }

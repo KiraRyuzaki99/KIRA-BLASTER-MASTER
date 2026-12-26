@@ -55,7 +55,7 @@
     "end_iso": "2026-12-26T22:10:00.000Z",
     "date": "Saturday, 26 December 2026",
     "time": "21:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/james-madison-dukes-at-pittsburgh-panthers",
     "servers": []
   },
@@ -72,18 +72,6 @@
     "servers": []
   },
   {
-    "title": "Illinois Fighting Illini North Carolina Tar Heels",
-    "category": "Illinois Fighting Illini",
-    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
-    "start_iso": "2026-12-26T20:30:00.000Z",
-    "end_iso": "2026-12-26T23:40:00.000Z",
-    "date": "Saturday, 26 December 2026",
-    "time": "22:30",
-    "status": "next",
-    "event_url": "https://footystreams.st/events/illinois-fighting-illini-at-north-carolina-tar-heels",
-    "servers": []
-  },
-  {
     "title": "Atlanta Hawks Charlotte Hornets",
     "category": "Atlanta Hawks",
     "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
@@ -93,6 +81,18 @@
     "time": "22:30",
     "status": "next",
     "event_url": "https://footystreams.st/events/atlanta-hawks-vs-charlotte-hornets",
+    "servers": []
+  },
+  {
+    "title": "Illinois Fighting Illini North Carolina Tar Heels",
+    "category": "Illinois Fighting Illini",
+    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
+    "start_iso": "2026-12-26T20:30:00.000Z",
+    "end_iso": "2026-12-26T23:40:00.000Z",
+    "date": "Saturday, 26 December 2026",
+    "time": "22:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/illinois-fighting-illini-at-north-carolina-tar-heels",
     "servers": []
   },
   {

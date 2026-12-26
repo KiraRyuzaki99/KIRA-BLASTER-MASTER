@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:40:42.727661+00:00",
+  "generated_at": "2026-12-26T19:03:58.100321+00:00",
   "count": 49,
   "with_servers": 30,
   "events": [
@@ -64,20 +64,20 @@
       "ready_hint": true
     },
     {
-      "home": "Sale Sharks",
-      "away": "Gloucester Rugby",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25908.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
+      "home": "Pittsburgh Panthers",
+      "away": "James Madison Dukes",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
       "time": "",
       "next_day": false,
       "status": "LIVE",
       "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1729-rugby-sale-sharks-gloucester-rugby-1/",
+      "page_url": "https://sportshaze.link/watch-1711-ncaab-james-madison-dukes-pittsburgh-panthers-1/",
       "source_category": "ALL",
       "servers": [
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch47.html"
+          "url": "https://streamixsports.blogspot.com/p/ch29.html"
         }
       ],
       "resolved_at": null,
@@ -319,26 +319,6 @@
       "ready_hint": true
     },
     {
-      "home": "Pittsburgh Panthers",
-      "away": "James Madison Dukes",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-      "time": "20:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1711-ncaab-james-madison-dukes-pittsburgh-panthers-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch29.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
       "home": "North Carolina Tar Heels",
       "away": "Illinois Fighting Illini",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
@@ -393,6 +373,26 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch32.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Sale Sharks",
+      "away": "Gloucester Rugby",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25908.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Rugby",
+      "page_url": "https://sportshaze.link/watch-1729-rugby-sale-sharks-gloucester-rugby-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch47.html"
         }
       ],
       "resolved_at": null,

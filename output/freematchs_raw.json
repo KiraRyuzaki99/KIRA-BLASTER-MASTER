@@ -236,7 +236,7 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Hull City",
       "strAwayTeam": "Liverpool",
-      "intHomeScore": "0",
+      "intHomeScore": "1",
       "intAwayScore": "1",
       "dateEvent": "2026-12-26",
       "strTime": "17:30:00",
@@ -245,7 +245,7 @@
       "strThumb": "/api/img.php?p=bf52148d80d1729447c6bfe465b9a14f.jpg",
       "strStatus": "2H",
       "featured": false,
-      "strProgress": "50",
+      "strProgress": "74",
       "epg_added": [
         "89",
         "118",
@@ -438,30 +438,6 @@
         },
         {
           "tier": "other",
-          "channel_id": 310,
-          "name": "Sky Sport Top Event",
-          "url": "https://asiria.is/skytopeventde.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 311,
-          "name": "Sky Sport Premier League",
-          "url": "https://asiria.is/skypremierleaguede.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 322,
           "name": "Sky Sports Premier League",
           "url": "https://asiria.is/skypremier.php",
@@ -497,15 +473,15 @@
       "strHomeTeam": "Kilmarnock",
       "strAwayTeam": "Rangers",
       "intHomeScore": "0",
-      "intAwayScore": "2",
+      "intAwayScore": "3",
       "dateEvent": "2026-12-26",
       "strTime": "17:45:00",
       "strHomeTeamBadge": "/api/img.php?p=d6b44b56b5c73d5750710db467f73139.png",
       "strAwayTeamBadge": "/api/img.php?p=b9222568d7059ef5008ce5516aff16c5.png",
       "strThumb": "/api/img.php?p=a90e0eb18bf719702ba23f0a607a67ee.jpg",
-      "strStatus": "HT",
+      "strStatus": "2H",
       "featured": false,
-      "strProgress": "45",
+      "strProgress": "58",
       "epg_added": [
         "95",
         "187",
@@ -576,18 +552,6 @@
         },
         {
           "tier": "other",
-          "channel_id": 308,
-          "name": "SportDigital",
-          "url": "https://asiria.is/sportdigital.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 333,
           "name": "SuperSport 2 Albania",
           "url": "https://asiria.is/supersport2albania.php",
@@ -610,16 +574,16 @@
       "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
       "strHomeTeam": "Washington Wizards",
       "strAwayTeam": "Portland Trail Blazers",
-      "intHomeScore": "33",
-      "intAwayScore": "22",
+      "intHomeScore": "49",
+      "intAwayScore": "43",
       "dateEvent": "2026-12-26",
       "strTime": "18:00:00",
       "strHomeTeamBadge": "/api/img.php?p=9897191014776ec57880de2974311ef3.png",
       "strAwayTeamBadge": "/api/img.php?p=cd9ad69ffc2ab5a9b0a300bf7968a015.png",
       "strThumb": "/api/img.php?p=5b4b4f14cc08d87034e2a3686bc56dc0.jpg",
-      "strStatus": "Q1",
+      "strStatus": "Q2",
       "featured": false,
-      "strProgress": "12",
+      "strProgress": "7",
       "epg_added": [
         "176",
         "s_1795109939_dc88a5"
@@ -972,14 +936,14 @@
       "strLeagueBadge": "/api/img.php?p=d8981a68d04697c246fccb297fe3d355.png",
       "strHomeTeam": "Ospreys",
       "strAwayTeam": "Scarlets",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "38",
+      "intAwayScore": "10",
       "dateEvent": "2026-12-26",
       "strTime": "17:30:00",
       "strHomeTeamBadge": "/api/img.php?p=3c49b849e88eed7c4839d6bd0072cdef.png",
       "strAwayTeamBadge": "/api/img.php?p=36f92f0ecd50a57e102c3049cb923cef.png",
       "strThumb": "/api/img.php?p=41bbb9aff9c12a8139b2d3a7ab6cb71b.jpg",
-      "strStatus": "NS",
+      "strStatus": "2H",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -1061,14 +1025,14 @@
       "strLeagueBadge": "/api/img.php?p=4ff186df218c9d49c717149c90a2c466.png",
       "strHomeTeam": "Sale Sharks",
       "strAwayTeam": "Gloucester",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "14",
+      "intAwayScore": "12",
       "dateEvent": "2026-12-26",
       "strTime": "17:30:00",
       "strHomeTeamBadge": "/api/img.php?p=29ece97f1d480e5718936d460ccc7848.png",
       "strAwayTeamBadge": "/api/img.php?p=7bd6f5018ef663879f5161b5a2af560f.png",
       "strThumb": "/api/img.php?p=e40d712143559e7562909a1d8c56a6b2.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -1387,30 +1351,6 @@
         },
         {
           "tier": "other",
-          "channel_id": 310,
-          "name": "Sky Sport Top Event",
-          "url": "https://asiria.is/skytopeventde.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 311,
-          "name": "Sky Sport Premier League",
-          "url": "https://asiria.is/skypremierleaguede.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 322,
           "name": "Sky Sports Premier League",
           "url": "https://asiria.is/skypremier.php",
@@ -1602,18 +1542,6 @@
         },
         {
           "tier": "other",
-          "channel_id": 311,
-          "name": "Sky Sport Premier League",
-          "url": "https://asiria.is/skypremierleaguede.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 322,
           "name": "Sky Sports Premier League",
           "url": "https://asiria.is/skypremier.php",
@@ -1630,18 +1558,6 @@
           "name": "Sky Sports Main Event",
           "url": "https://asiria.is/skymain.php",
           "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 338,
-          "name": "Sky Sport Uno Italy",
-          "url": "https://asiria.is/skyuno.php",
-          "language": "IT",
           "geo_note": "",
           "owner_username": "antenasport2",
           "owner_display_name": "Antena",
@@ -1816,30 +1732,6 @@
         },
         {
           "tier": "other",
-          "channel_id": 310,
-          "name": "Sky Sport Top Event",
-          "url": "https://asiria.is/skytopeventde.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 311,
-          "name": "Sky Sport Premier League",
-          "url": "https://asiria.is/skypremierleaguede.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 322,
           "name": "Sky Sports Premier League",
           "url": "https://asiria.is/skypremier.php",
@@ -1916,73 +1808,10 @@
         },
         {
           "tier": "other",
-          "channel_id": 308,
-          "name": "SportDigital",
-          "url": "https://asiria.is/sportdigital.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 324,
           "name": "Sky Sports Main Event",
           "url": "https://asiria.is/skymain.php",
           "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2514069",
-      "strTimestamp": "2026-12-29T20:45:00",
-      "strEvent": "Benfica vs Sporting CP",
-      "strSport": "Soccer",
-      "strLeague": "Portuguese Primeira Liga",
-      "strLeagueBadge": "/api/img.php?p=7cb61fb41f31551252972858de84a6c4.png",
-      "strHomeTeam": "Benfica",
-      "strAwayTeam": "Sporting CP",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-29",
-      "strTime": "20:45:00",
-      "strHomeTeamBadge": "/api/img.php?p=4b5ca6b36e832f827bee898326579224.png",
-      "strAwayTeamBadge": "/api/img.php?p=ea69bc83bbd6deb3dbfa994578e30b25.png",
-      "strThumb": "/api/img.php?p=dffb19ac6c5574c79f99a4935db734f8.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "api_time_prev": "2026-12-27T16:00:00",
-      "epg_added": [
-        "339"
-      ],
-      "streams": [
-        {
-          "tier": "other",
-          "channel_id": 330,
-          "name": "BeinSports USA",
-          "url": "https://asiria.is/bein.php",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 339,
-          "name": "Ziggo Sport 1",
-          "url": "https://asiria.is/ziggosport1.php",
-          "language": "NL",
           "geo_note": "",
           "owner_username": "antenasport2",
           "owner_display_name": "Antena",
@@ -2052,30 +1881,6 @@
           "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 308,
-          "name": "SportDigital",
-          "url": "https://asiria.is/sportdigital.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 330,
-          "name": "BeinSports USA",
-          "url": "https://asiria.is/bein.php",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
         }
       ],
       "eventState": "scheduled"
@@ -2126,18 +1931,6 @@
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 308,
-          "name": "SportDigital",
-          "url": "https://asiria.is/sportdigital.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         }
@@ -5119,18 +4912,6 @@
         },
         {
           "tier": "other",
-          "channel_id": 308,
-          "name": "SportDigital",
-          "url": "https://asiria.is/sportdigital.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 326,
           "name": "TNT Sports 1 UK",
           "url": "https://asiria.is/maxtnt1.php",
@@ -6157,18 +5938,6 @@
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 338,
-          "name": "Sky Sport Uno Italy",
-          "url": "https://asiria.is/skyuno.php",
-          "language": "IT",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         }
@@ -8383,34 +8152,10 @@
           "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 339,
-          "name": "Ziggo Sport 1",
-          "url": "https://asiria.is/ziggosport1.php",
-          "language": "NL",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 344,
-          "name": "Ziggo Sport 6",
-          "url": "https://asiria.is/ziggosport6.php",
-          "language": "NL",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
         }
       ],
       "eventState": "scheduled"
     }
   ],
-  "count": 165
+  "count": 164
 }

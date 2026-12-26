@@ -1,63 +1,43 @@
 {
-  "generated_at": "2026-12-26T21:03:42.139251+00:00",
+  "generated_at": "2026-12-26T23:03:59.207718+00:00",
   "count": 49,
-  "with_servers": 25,
+  "with_servers": 22,
   "events": [
     {
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "home": "Utah Jazz",
+      "away": "Indiana Pacers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
       "time": "",
       "next_day": false,
       "status": "LIVE",
       "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1689-premier-league-manchester-city-newcastle-united-1/",
+      "page_url": "https://sportshaze.link/watch-1704-basketball-indiana-pacers-utah-jazz-1/",
       "source_category": "ALL",
       "servers": [
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch7.html"
+          "url": "https://streamixsports.blogspot.com/p/ch23.html"
         }
       ],
       "resolved_at": null,
       "ready_hint": true
     },
     {
-      "home": "Atlanta Hawks",
-      "away": "Charlotte Hornets",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
       "time": "",
       "next_day": false,
       "status": "LIVE",
       "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1703-basketball-charlotte-hornets-atlanta-hawks-1/",
+      "page_url": "https://sportshaze.link/watch-1705-basketball-new-orleans-pelicans-brooklyn-nets-1/",
       "source_category": "ALL",
       "servers": [
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch22.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Pittsburgh Panthers",
-      "away": "James Madison Dukes",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1711-ncaab-james-madison-dukes-pittsburgh-panthers-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch29.html"
+          "url": "https://streamixsports.blogspot.com/p/ch25.html"
         }
       ],
       "resolved_at": null,
@@ -84,130 +64,20 @@
       "ready_hint": true
     },
     {
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "home": "Central Michigan Chippewas",
+      "away": "Marshall Thundering Herd",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
       "time": "",
       "next_day": false,
-      "status": "DONE",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1683-premier-league-leeds-united-aston-villa-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Everton",
-      "away": "Sunderland",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1684-premier-league-sunderland-everton-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Fulham",
-      "away": "Brighton & Hove Albion",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1685-premier-league-brighton-hove-albion-fulham-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1686-premier-league-brentford-ipswich-town-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Tottenham Hotspur",
-      "away": "AFC Bournemouth",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1687-premier-league-afc-bournemouth-tottenham-hotspur-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Hull City",
-      "away": "Liverpool",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1688-premier-league-liverpool-hull-city-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Utah Jazz",
-      "away": "Indiana Pacers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "time": "23:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1704-basketball-indiana-pacers-utah-jazz-1/",
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1713-ncaab-marshall-thundering-herd-central-michigan-chippewas-1/",
       "source_category": "ALL",
       "servers": [
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch23.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Brooklyn Nets",
-      "away": "New Orleans Pelicans",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "time": "00:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1705-basketball-new-orleans-pelicans-brooklyn-nets-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch25.html"
+          "url": "https://streamixsports.blogspot.com/p/ch31.html"
         }
       ],
       "resolved_at": null,
@@ -309,24 +179,19 @@
       "ready_hint": false
     },
     {
-      "home": "Central Michigan Chippewas",
-      "away": "Marshall Thundering Herd",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-      "time": "23:30",
+      "home": "Atlanta Hawks",
+      "away": "Charlotte Hornets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1713-ncaab-marshall-thundering-herd-central-michigan-chippewas-1/",
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1703-basketball-charlotte-hornets-atlanta-hawks-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch31.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
       "home": "UCF Knights",
@@ -364,13 +229,28 @@
       "ready_hint": false
     },
     {
+      "home": "Pittsburgh Panthers",
+      "away": "James Madison Dukes",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1711-ncaab-james-madison-dukes-pittsburgh-panthers-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Florida Panthers",
       "away": "Tampa Bay Lightning",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-      "time": "00:00",
-      "next_day": true,
-      "status": "NEXT",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1715-hockey-tampa-bay-lightning-florida-panthers-1/",
       "source_category": "ALL",
@@ -588,9 +468,9 @@
       "away": "Cincinnati Bengals",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-      "time": "22:30",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "NFL",
       "page_url": "https://sportshaze.link/watch-1726-nfl-cincinnati-bengals-indianapolis-colts-1/",
       "source_category": "ALL",
@@ -622,6 +502,111 @@
       ],
       "resolved_at": null,
       "ready_hint": true
+    },
+    {
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1683-premier-league-leeds-united-aston-villa-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Everton",
+      "away": "Sunderland",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1684-premier-league-sunderland-everton-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1685-premier-league-brighton-hove-albion-fulham-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1686-premier-league-brentford-ipswich-town-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1687-premier-league-afc-bournemouth-tottenham-hotspur-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Hull City",
+      "away": "Liverpool",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1688-premier-league-liverpool-hull-city-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1689-premier-league-manchester-city-newcastle-united-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
     },
     {
       "home": "Bolton Wanderers",

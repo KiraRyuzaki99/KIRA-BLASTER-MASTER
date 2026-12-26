@@ -12,54 +12,6 @@
     "servers": []
   },
   {
-    "title": "Fulham Brighton & Hove Albion",
-    "category": "Fulham",
-    "logo": "https://cdn.img4every1.org/team/fulham/logo.webp",
-    "start_iso": "2026-12-26T15:00:00.000Z",
-    "end_iso": "2026-12-26T17:10:00.000Z",
-    "date": "Saturday, 26 December 2026",
-    "time": "17:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/fulham-vs-brighton",
-    "servers": []
-  },
-  {
-    "title": "Brentford Ipswich Town",
-    "category": "Brentford",
-    "logo": "https://cdn.img4every1.org/team/brentford/logo.webp",
-    "start_iso": "2026-12-26T15:00:00.000Z",
-    "end_iso": "2026-12-26T17:10:00.000Z",
-    "date": "Saturday, 26 December 2026",
-    "time": "17:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/brentford-vs-ipswich-town",
-    "servers": []
-  },
-  {
-    "title": "Everton Sunderland",
-    "category": "Everton",
-    "logo": "https://cdn.img4every1.org/team/everton/logo.webp",
-    "start_iso": "2026-12-26T15:00:00.000Z",
-    "end_iso": "2026-12-26T17:10:00.000Z",
-    "date": "Saturday, 26 December 2026",
-    "time": "17:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/everton-vs-sunderland",
-    "servers": []
-  },
-  {
-    "title": "Tottenham Hotspur AFC Bournemouth",
-    "category": "Tottenham Hotspur",
-    "logo": "https://cdn.img4every1.org/team/tottenham-hotspur/logo.webp",
-    "start_iso": "2026-12-26T15:00:00.000Z",
-    "end_iso": "2026-12-26T17:10:00.000Z",
-    "date": "Saturday, 26 December 2026",
-    "time": "17:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/tottenham-hotspur-vs-bournemouth",
-    "servers": []
-  },
-  {
     "title": "Virginia Cavaliers Northwestern Wildcats",
     "category": "Virginia Cavaliers",
     "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
@@ -79,7 +31,7 @@
     "end_iso": "2026-12-26T19:40:00.000Z",
     "date": "Saturday, 26 December 2026",
     "time": "19:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/hull-city-vs-liverpool",
     "servers": []
   },
@@ -91,7 +43,7 @@
     "end_iso": "2026-12-26T20:35:00.000Z",
     "date": "Saturday, 26 December 2026",
     "time": "20:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/washington-wizards-vs-portland-trail-blazers",
     "servers": []
   },
@@ -120,18 +72,6 @@
     "servers": []
   },
   {
-    "title": "Atlanta Hawks Charlotte Hornets",
-    "category": "Atlanta Hawks",
-    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
-    "start_iso": "2026-12-26T20:30:00.000Z",
-    "end_iso": "2026-12-26T23:05:00.000Z",
-    "date": "Saturday, 26 December 2026",
-    "time": "22:30",
-    "status": "next",
-    "event_url": "https://footystreams.st/events/atlanta-hawks-vs-charlotte-hornets",
-    "servers": []
-  },
-  {
     "title": "Illinois Fighting Illini North Carolina Tar Heels",
     "category": "Illinois Fighting Illini",
     "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
@@ -141,6 +81,18 @@
     "time": "22:30",
     "status": "next",
     "event_url": "https://footystreams.st/events/illinois-fighting-illini-at-north-carolina-tar-heels",
+    "servers": []
+  },
+  {
+    "title": "Atlanta Hawks Charlotte Hornets",
+    "category": "Atlanta Hawks",
+    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
+    "start_iso": "2026-12-26T20:30:00.000Z",
+    "end_iso": "2026-12-26T23:05:00.000Z",
+    "date": "Saturday, 26 December 2026",
+    "time": "22:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/atlanta-hawks-vs-charlotte-hornets",
     "servers": []
   },
   {
@@ -381,6 +333,18 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/arsenal-vs-crystal-palace",
+    "servers": []
+  },
+  {
+    "title": "Houston Rockets Oklahoma City Thunder",
+    "category": "Houston Rockets",
+    "logo": "https://cdn.img4every1.org/team/houston-rockets/logo.webp",
+    "start_iso": "2026-12-27T20:30:00.000Z",
+    "end_iso": "2026-12-27T23:05:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "22:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/houston-rockets-vs-oklahoma-city-thunder",
     "servers": []
   },
   {

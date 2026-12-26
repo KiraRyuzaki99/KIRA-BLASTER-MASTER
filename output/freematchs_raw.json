@@ -18,7 +18,7 @@
       "strAwayTeamBadge": "/api/img.php?p=605bbc8af46f86341f2751dbd4bd6370.png",
       "strThumb": "/api/img.php?p=98f2e9bdec460ac9a68e9e69e7e567cc.jpg",
       "strStatus": "NS",
-      "featured": false,
+      "featured": true,
       "strProgress": "",
       "epg_added": [
         "89",
@@ -37,39 +37,6 @@
         "s_1795130220_beb6ad"
       ],
       "streams": [
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Top Event",
-          "url": "https://liveon1.li/sonic/index.php?a=1694005054",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
         {
           "tier": "admin",
           "name": "ESPN Colombia",
@@ -102,16 +69,6 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "name": "Super Sport 2 HD (Albania)",
-          "url": "https://liveon1.li/sonic/index.php?a=165389007",
-          "language": "AL",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
         },
         {
           "tier": "owner",
@@ -153,18 +110,6 @@
           "name": "Sky Sports 1 Austria",
           "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal29",
           "language": "AT",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 116,
-          "name": "Sky Sports Premier League Alemania",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal27_3",
-          "language": "DE",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -257,30 +202,6 @@
         },
         {
           "tier": "other",
-          "channel_id": 310,
-          "name": "Sky Sport Top Event",
-          "url": "https://asiria.is/skytopeventde.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 311,
-          "name": "Sky Sport Premier League",
-          "url": "https://asiria.is/skypremierleaguede.php",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
           "channel_id": 322,
           "name": "Sky Sports Premier League",
           "url": "https://asiria.is/skypremier.php",
@@ -302,18 +223,6 @@
           "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 333,
-          "name": "SuperSport 2 Albania",
-          "url": "https://asiria.is/supersport2albania.php",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
         }
       ],
       "eventState": "scheduled"
@@ -327,16 +236,16 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Hull City",
       "strAwayTeam": "Liverpool",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-26",
       "strTime": "17:30:00",
       "strHomeTeamBadge": "/api/img.php?p=a8074f6d476e944ce8a18ecf1e76d70d.png",
       "strAwayTeamBadge": "/api/img.php?p=ad65bef2468e67fa62607525f9d42980.png",
       "strThumb": "/api/img.php?p=bf52148d80d1729447c6bfe465b9a14f.jpg",
-      "strStatus": "NS",
+      "strStatus": "2H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "50",
       "epg_added": [
         "89",
         "118",
@@ -576,7 +485,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2494525",
@@ -587,16 +496,16 @@
       "strLeagueBadge": "/api/img.php?p=3922e2e684182b590260a2d110279468.png",
       "strHomeTeam": "Kilmarnock",
       "strAwayTeam": "Rangers",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-26",
       "strTime": "17:45:00",
       "strHomeTeamBadge": "/api/img.php?p=d6b44b56b5c73d5750710db467f73139.png",
       "strAwayTeamBadge": "/api/img.php?p=b9222568d7059ef5008ce5516aff16c5.png",
       "strThumb": "/api/img.php?p=a90e0eb18bf719702ba23f0a607a67ee.jpg",
-      "strStatus": "NS",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "45",
       "epg_added": [
         "95",
         "187",
@@ -690,7 +599,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602092",
@@ -701,16 +610,16 @@
       "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
       "strHomeTeam": "Washington Wizards",
       "strAwayTeam": "Portland Trail Blazers",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "33",
+      "intAwayScore": "22",
       "dateEvent": "2026-12-26",
       "strTime": "18:00:00",
       "strHomeTeamBadge": "/api/img.php?p=9897191014776ec57880de2974311ef3.png",
       "strAwayTeamBadge": "/api/img.php?p=cd9ad69ffc2ab5a9b0a300bf7968a015.png",
       "strThumb": "/api/img.php?p=5b4b4f14cc08d87034e2a3686bc56dc0.jpg",
-      "strStatus": "NS",
+      "strStatus": "Q1",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "12",
       "epg_added": [
         "176",
         "s_1795109939_dc88a5"
@@ -752,7 +661,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602093",
@@ -1055,44 +964,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2550150",
-      "strTimestamp": "2026-12-26T15:00:00",
-      "strEvent": "Dragons vs Cardiff Rugby",
-      "strSport": "Rugby",
-      "strLeague": "United Rugby Championship",
-      "strLeagueBadge": "/api/img.php?p=d8981a68d04697c246fccb297fe3d355.png",
-      "strHomeTeam": "Dragons",
-      "strAwayTeam": "Cardiff Rugby",
-      "intHomeScore": "15",
-      "intAwayScore": "19",
-      "dateEvent": "2026-12-26",
-      "strTime": "15:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=c6689abd96780779a41641891e5b47c9.png",
-      "strAwayTeamBadge": "/api/img.php?p=2bdc68172bdb1683c1f16dc43831eea7.png",
-      "strThumb": "/api/img.php?p=1474a13917b5ec15221b0726ede31e15.jpg",
-      "strStatus": "2H",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "174"
-      ],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 174,
-          "name": "Premier Sports 2 Irlanda",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal1_3_2",
-          "language": "IE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2550151",
       "strTimestamp": "2026-12-26T17:30:00",
       "strEvent": "Ospreys vs Scarlets",
@@ -1128,7 +999,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2553417",
@@ -1139,14 +1010,14 @@
       "strLeagueBadge": "/api/img.php?p=4ff186df218c9d49c717149c90a2c466.png",
       "strHomeTeam": "Bristol Bears",
       "strAwayTeam": "Newcastle Red Bulls",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "36",
+      "intAwayScore": "14",
       "dateEvent": "2026-12-26",
       "strTime": "15:05:00",
       "strHomeTeamBadge": "/api/img.php?p=9d3978a3f081340594744c2786b8ab5a.png",
       "strAwayTeamBadge": "/api/img.php?p=fd6c93a5ff5bafc31cefdf05297d8cbd.png",
       "strThumb": "/api/img.php?p=f1110612bbb14de363d90695cc8c0917.jpg",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -1179,7 +1050,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "live"
+      "eventState": "finished"
     },
     {
       "idEvent": "2553419",
@@ -1230,7 +1101,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2554000",
@@ -1277,7 +1148,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2554002",
@@ -8541,5 +8412,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 166
+  "count": 165
 }

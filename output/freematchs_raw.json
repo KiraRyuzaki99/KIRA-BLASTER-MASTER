@@ -1578,34 +1578,32 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2602090",
-      "strTimestamp": "2026-12-26T01:00:00",
-      "strEvent": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "idEvent": "2602091",
+      "strTimestamp": "2026-12-26T03:30:00",
+      "strEvent": "Golden State Warriors vs Denver Nuggets",
       "strSport": "Basketball",
       "strLeague": "NBA",
       "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Minnesota Timberwolves",
-      "strAwayTeam": "Oklahoma City Thunder",
-      "intHomeScore": "84",
-      "intAwayScore": "82",
+      "strHomeTeam": "Golden State Warriors",
+      "strAwayTeam": "Denver Nuggets",
+      "intHomeScore": "56",
+      "intAwayScore": "50",
       "dateEvent": "2026-12-26",
-      "strTime": "01:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=9fc11d09c30b8de4a194c0035937970e.png",
-      "strAwayTeamBadge": "/api/img.php?p=39663556e4c5724936fe4703c4d43567.png",
-      "strThumb": "/api/img.php?p=de2bdaf7d7859d5a4f86ead1b41e3637.jpg",
-      "strStatus": "Q4",
+      "strTime": "03:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=d2f9740b66c186ad85694ef99c0a87a2.png",
+      "strAwayTeamBadge": "/api/img.php?p=f068aff3a98c86eac08580b4f4ad09a7.png",
+      "strThumb": "/api/img.php?p=04c12510ece7b7ffaeb849b6044f958a.jpg",
+      "strStatus": "Q2",
       "featured": false,
-      "strProgress": "2",
+      "strProgress": "11",
       "epg_added": [
-        "89",
-        "338",
         "347",
         "s_1797523951_5ba1d3",
         "117",
         "s_1793915953_dd6791",
         "s_1794795126_ad29ff",
-        "s_1795109701_2d5fbe",
         "293",
+        "338",
         "s_1795150758_1e4bf6",
         "s_1796499371_9942d0",
         "332",
@@ -1647,17 +1645,6 @@
         },
         {
           "tier": "admin",
-          "name": "5Live IL",
-          "url": "https://liveon1.li/sonic/index.php?a=925904115",
-          "language": "il",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
           "name": "ESPN 2 Colombia",
           "url": "https://liveon1.li/sonic/index.php?a=183317839",
           "language": "CO",
@@ -1688,18 +1675,6 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 89,
-          "name": "Bein Sports MENA 1",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal99",
-          "language": "MO",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
         },
         {
           "tier": "owner",
@@ -1763,168 +1738,6 @@
         }
       ],
       "eventState": "live"
-    },
-    {
-      "idEvent": "2602091",
-      "strTimestamp": "2026-12-26T03:30:00",
-      "strEvent": "Golden State Warriors vs Denver Nuggets",
-      "strSport": "Basketball",
-      "strLeague": "NBA",
-      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Golden State Warriors",
-      "strAwayTeam": "Denver Nuggets",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-26",
-      "strTime": "03:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=d2f9740b66c186ad85694ef99c0a87a2.png",
-      "strAwayTeamBadge": "/api/img.php?p=f068aff3a98c86eac08580b4f4ad09a7.png",
-      "strThumb": "/api/img.php?p=04c12510ece7b7ffaeb849b6044f958a.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "347",
-        "s_1797523951_5ba1d3",
-        "117",
-        "s_1793915953_dd6791",
-        "s_1794795126_ad29ff",
-        "293",
-        "338",
-        "s_1795150758_1e4bf6",
-        "s_1796499371_9942d0",
-        "332",
-        "s_1797604959_22bc46"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 2 Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=448648869",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 2 Argentina",
-          "url": "https://liveon1.li/sonic/index.php?a=1295610453",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Mexico",
-          "url": "https://liveon1.li/sonic/index.php?a=1881181403",
-          "language": "MX",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 2 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=183317839",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Setanta Sport 1",
-          "url": "https://liveon1.li/sonic/index.php?a=570274147",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Tring Sport 1 Albania",
-          "url": "https://liveon1.li/sonic/index.php?a=326851625",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 117,
-          "name": "ESPN 2 Argentina",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=2",
-          "language": "AR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 293,
-          "name": "Setanta Sport 1",
-          "url": "https://asiria.is/setantasport1.php",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 332,
-          "name": "SuperSport 1 Albania",
-          "url": "https://asiria.is/supersport1albania.php",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 338,
-          "name": "Sky Sport Uno Italy",
-          "url": "https://asiria.is/skyuno.php",
-          "language": "IT",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 347,
-          "name": "ESPN USA",
-          "url": "https://asiria.is/espn.php",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
     },
     {
       "idEvent": "2602092",
@@ -2099,95 +1912,6 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2475601",
-      "strTimestamp": "2026-12-26T01:15:00",
-      "strEvent": "Seattle Seahawks vs Los Angeles Rams",
-      "strSport": "American Football",
-      "strLeague": "NFL",
-      "strLeagueBadge": "/api/img.php?p=d0e54930bb48179e66d3e6758d956646.png",
-      "strHomeTeam": "Seattle Seahawks",
-      "strAwayTeam": "Los Angeles Rams",
-      "intHomeScore": "10",
-      "intAwayScore": "10",
-      "dateEvent": "2026-12-26",
-      "strTime": "01:15:00",
-      "strHomeTeamBadge": "/api/img.php?p=c7245fcdc6b1ea45db7f533d6c34ef8e.png",
-      "strAwayTeamBadge": "/api/img.php?p=bb900c075e751227f6e22398c9126863.png",
-      "strThumb": "/api/img.php?p=b16ff9fcd488e8912716f425da056be0.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "13:01 - 3rd",
-      "epg_added": [
-        "178",
-        "180",
-        "181",
-        "182",
-        "s_1795122996_aefa50"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 178,
-          "name": "TSN 1 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal26",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 180,
-          "name": "TSN 3 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal26_3",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 181,
-          "name": "TSN 4 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal26_4",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 182,
-          "name": "TSN 5 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal26_5",
-          "language": "CA",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
     },
     {
       "idEvent": "2506968",
@@ -9700,5 +9424,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 179
+  "count": 177
 }

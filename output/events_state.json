@@ -1,30 +1,16 @@
 {
-  "https://sportshaze.link/watch-1678-basketball-oklahoma-city-thunder-minnesota-timberwolves-1/": {
-    "home": "Minnesota Timberwolves",
-    "away": "Oklahoma City Thunder",
+  "https://sportshaze.link/watch-1679-basketball-denver-nuggets-golden-state-warriors-1/": {
+    "home": "Golden State Warriors",
+    "away": "Denver Nuggets",
     "league": "Unknown",
     "time": "",
     "servers": [
       {
         "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch4.html"
+        "url": "https://streamixsports.blogspot.com/p/ch5.html"
       }
     ],
-    "resolved_at": "2026-12-26T03:03:06.051733+00:00",
-    "ready_hint": true
-  },
-  "https://sportshaze.link/watch-1682-nfl-los-angeles-rams-seattle-seahawks-1/": {
-    "home": "Seattle Seahawks",
-    "away": "Los Angeles Rams",
-    "league": "Unknown",
-    "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch8.html"
-      }
-    ],
-    "resolved_at": "2026-12-26T03:03:06.051769+00:00",
+    "resolved_at": "2026-12-26T04:43:03.413812+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1680-nfl-green-bay-packers-chicago-bears-1/": {
@@ -45,19 +31,14 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1679-basketball-denver-nuggets-golden-state-warriors-1/": {
-    "home": "Golden State Warriors",
-    "away": "Denver Nuggets",
-    "league": "Basketball",
-    "time": "04:30",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch5.html"
-      }
-    ],
-    "resolved_at": "2026-12-26T03:03:06.051777+00:00",
-    "ready_hint": true
+  "https://sportshaze.link/watch-1682-nfl-los-angeles-rams-seattle-seahawks-1/": {
+    "home": "Seattle Seahawks",
+    "away": "Los Angeles Rams",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
   },
   "https://sportshaze.link/watch-1675-basketball-san-antonio-spurs-new-york-knicks-1/": {
     "home": "New York Knicks",
@@ -80,6 +61,15 @@
   "https://sportshaze.link/watch-1677-basketball-philadelphia-76ers-los-angeles-lakers-1/": {
     "home": "Los Angeles Lakers",
     "away": "Philadelphia 76ers",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1678-basketball-oklahoma-city-thunder-minnesota-timberwolves-1/": {
+    "home": "Minnesota Timberwolves",
+    "away": "Oklahoma City Thunder",
     "league": "Basketball",
     "time": "",
     "servers": [],

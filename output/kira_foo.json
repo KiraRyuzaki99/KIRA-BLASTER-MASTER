@@ -31,7 +31,7 @@
     "end_iso": "2026-12-26T04:25:00.000Z",
     "date": "Saturday, 26 December 2026",
     "time": "03:15",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/los-angeles-rams-vs-seattle-seahawks",
     "servers": []
   },
@@ -204,18 +204,6 @@
     "servers": []
   },
   {
-    "title": "Minnesota Vikings Washington Commanders",
-    "category": "Minnesota Vikings",
-    "logo": "https://cdn.img4every1.org/team/minnesota-vikings/logo.webp",
-    "start_iso": "2026-12-27T01:00:00.000Z",
-    "end_iso": "2026-12-27T04:10:00.000Z",
-    "date": "Sunday, 27 December 2026",
-    "time": "03:00",
-    "status": "next",
-    "event_url": "https://footystreams.st/events/minnesota-vikings-vs-washington-commanders",
-    "servers": []
-  },
-  {
     "title": "Chicago Bulls Detroit Pistons",
     "category": "Chicago Bulls",
     "logo": "https://cdn.img4every1.org/team/chicago-bulls/logo.webp",
@@ -237,6 +225,18 @@
     "time": "03:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/dallas-mavericks-vs-phoenix-suns",
+    "servers": []
+  },
+  {
+    "title": "Minnesota Vikings Washington Commanders",
+    "category": "Minnesota Vikings",
+    "logo": "https://cdn.img4every1.org/team/minnesota-vikings/logo.webp",
+    "start_iso": "2026-12-27T01:00:00.000Z",
+    "end_iso": "2026-12-27T04:10:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/minnesota-vikings-vs-washington-commanders",
     "servers": []
   },
   {
@@ -321,6 +321,18 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/carolina-panthers-vs-pittsburgh-steelers",
+    "servers": []
+  },
+  {
+    "title": "Atlanta Falcons Tampa Bay Buccaneers",
+    "category": "Atlanta Falcons",
+    "logo": "https://cdn.img4every1.org/team/atlanta-falcons/logo.webp",
+    "start_iso": "2026-12-27T18:00:00.000Z",
+    "end_iso": "2026-12-27T21:10:00.000Z",
+    "date": "Sunday, 27 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/atlanta-falcons-vs-tampa-bay-buccaneers",
     "servers": []
   }
 ]

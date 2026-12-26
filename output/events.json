@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T09:03:24.426523+00:00",
+  "generated_at": "2026-12-26T11:03:44.137892+00:00",
   "count": 49,
-  "with_servers": 0,
+  "with_servers": 9,
   "events": [
     {
       "home": "Aston Villa",
@@ -14,9 +14,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1683-premier-league-leeds-united-aston-villa-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Everton",
@@ -29,9 +34,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1684-premier-league-sunderland-everton-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch2.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Fulham",
@@ -44,9 +54,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1685-premier-league-brighton-hove-albion-fulham-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch3.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Ipswich Town",
@@ -59,9 +74,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1686-premier-league-brentford-ipswich-town-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch4.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Tottenham Hotspur",
@@ -74,9 +94,14 @@
       "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1687-premier-league-afc-bournemouth-tottenham-hotspur-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch5.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Hull City",
@@ -89,9 +114,14 @@
       "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1688-premier-league-liverpool-hull-city-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch6.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Newcastle United",
@@ -104,9 +134,14 @@
       "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1689-premier-league-manchester-city-newcastle-united-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch7.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Bolton Wanderers",
@@ -119,9 +154,14 @@
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1690-efl-championship-burnley-bolton-wanderers-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch8.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Sheffield United",
@@ -134,9 +174,14 @@
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1691-efl-championship-middlesbrough-sheffield-united-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch9.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Blackburn Rovers",

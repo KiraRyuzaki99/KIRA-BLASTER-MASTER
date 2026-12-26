@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Cricket",09:05 - Sydney Sixers vs Brisbane Heat
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F91a93f700c.m3u8&name=Willow%202%20Cricket
-
-#EXTINF:-1 group-title="Cricket",09:05 - Sydney Sixers vs Brisbane Heat
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F11f7be7b85.m3u8&name=Sky%20Sport%201%20NZ
-
 #EXTINF:-1 group-title="Cricket",10:00 - South Africa vs England
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
 
@@ -131,22 +125,49 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fff
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
 
 #EXTINF:-1 group-title="Football",10:40 - Western Sydney Wanderers FC vs Newcastle Jets
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
 
 #EXTINF:-1 group-title="Football",10:40 - Western Sydney Wanderers FC vs Newcastle Jets
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F87cad238ba.m3u8&name=Sky%20Sport%202%20NZ
+https://ondemand.st/player/hls/?v=540&url=%2Fc%2F87cad238ba.m3u8&name=Sky%20Sport%202%20NZ
 
 #EXTINF:-1 group-title="Football",10:40 - Western Sydney Wanderers FC vs Newcastle Jets
 https://ondemand.st/player/hls/?v=540&url=%2Fc%2F50140755e1.m3u8&name=Sportdigital%20FUSSBALL
 
+#EXTINF:-1 group-title="Football",13:30 - Prachuap vs Ayutthaya United
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F788a666eba.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:00 - Port vs Uthai Thani
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F886e1beec6.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:00 - PSS Sleman vs Persija Jakarta
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a65ab9a28.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:00 - Persijap Jepara vs PSM Makassar
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F68873e0660.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:00 - Garudayaksa vs Isenmulang Kalteng
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2ea8fc41ec.m3u8&name=Server%201
+
 #EXTINF:-1 group-title="Football",14:30 - Club Brugge vs Royal Charleroi SC
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98916a4ffd.m3u8&name=DAZN%20Belgium
+
+#EXTINF:-1 group-title="Football",14:30 - Club Brugge vs Royal Charleroi SC
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7085ceb3a7.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",14:30 - Aldershot Town vs Woking
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb88948de88.m3u8&name=DAZN%20USA
 
+#EXTINF:-1 group-title="Football",14:30 - Aldershot Town vs Woking
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Faa34b9a933.m3u8&name=Server%201
+
 #EXTINF:-1 group-title="Football",14:30 - Eastleigh vs Worthing
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffa485fdb14.m3u8&name=DAZN%20USA
+
+#EXTINF:-1 group-title="Football",14:30 - Eastleigh vs Worthing
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec6b763d93.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:30 - Chiangrai United vs Rayong
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fee8cab1ce0.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",14:30 - Aston Villa vs Leeds United
 https://ondemand.st/embed/?id=mm-own-44d536a435
@@ -158,7 +179,7 @@ https://ondemand.st/embed/?id=pl%2F2026-12-26%2Favl-lee_540p
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0ff8b6a8e2.m3u8&name=USA%20Network
 
 #EXTINF:-1 group-title="Football",14:30 - Aston Villa vs Leeds United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffc64ae2be3.m3u8&name=Sky%20Sport%208%20NZ
 
 #EXTINF:-1 group-title="Football",14:30 - Aston Villa vs Leeds United
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd187434677.m3u8&name=NBC%20UNIVERSO
@@ -472,9 +493,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28
 #EXTINF:-1 group-title="Volleyball",13:00 - Ziraat Bankası vs İstanbul GSK
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fffa8cbfdc3.m3u8&name=TRT%20Spor%20Turkey
 
-#EXTINF:-1 group-title="Volleyball",13:00 - Ziraat Bankası vs İstanbul GSK
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb964da3ec0.m3u8&name=Arena%205%20Premium%20Serbia
-
 #EXTINF:-1 group-title="Volleyball",15:00 - Altekma vs Fenerbahçe Volleyball
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7c3ad136a7.m3u8&name=tabii%20Spor%20Turkey
 
@@ -547,41 +565,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F78
 #EXTINF:-1 group-title="Hockey",21:00 - Montréal Victoire vs Ottawa Charge
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc787d5e115.m3u8&name=CBC%20CA
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",12:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",12:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",12:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",12:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",12:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",12:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",12:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",12:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",12:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

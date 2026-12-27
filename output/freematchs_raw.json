@@ -881,9 +881,9 @@
       "strHomeTeamBadge": "/api/img.php?p=5cfeeb8ca1e3e7c7621611609938cf41.png",
       "strAwayTeamBadge": "/api/img.php?p=b294ac00dc4111fa41e1ad4beacbfdac.png",
       "strThumb": "/api/img.php?p=e1c4f81d6f5ba582b99ee0495fcd2672.jpg",
-      "strStatus": "1H",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "42",
+      "strProgress": "45",
       "epg_added": [
         "324",
         "187",
@@ -1113,7 +1113,7 @@
       "strThumb": "/api/img.php?p=99b2c1218e28ed6a853aed32ee1f3e20.jpg",
       "strStatus": "2H",
       "featured": false,
-      "strProgress": "53",
+      "strProgress": "73",
       "epg_added": [
         "s_1795109701_2d5fbe"
       ],
@@ -1133,76 +1133,6 @@
       "eventState": "live"
     },
     {
-      "idEvent": "2571842",
-      "strTimestamp": "2026-12-27T11:00:00",
-      "strEvent": "Baskonia vs CB Breogan",
-      "strSport": "Basketball",
-      "strLeague": "Spanish Liga ACB",
-      "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
-      "strHomeTeam": "Baskonia",
-      "strAwayTeam": "CB Breogan",
-      "intHomeScore": "88",
-      "intAwayScore": "74",
-      "dateEvent": "2026-12-27",
-      "strTime": "11:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=d0f05f0148b9aae5c5cb81d30b6323e1.png",
-      "strAwayTeamBadge": "/api/img.php?p=a461cb8030d286a0938ee835878b8f21.png",
-      "strThumb": "/api/img.php?p=6769bab0c9205eaa8ffba88b937c9598.jpg",
-      "strStatus": "Q4",
-      "featured": false,
-      "strProgress": "7",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 224,
-          "name": "PDAZN Baloncesto 1",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a42898",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2571843",
-      "strTimestamp": "2026-12-27T11:00:00",
-      "strEvent": "Joventut Badalona vs Basquet Manresa",
-      "strSport": "Basketball",
-      "strLeague": "Spanish Liga ACB",
-      "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
-      "strHomeTeam": "Joventut Badalona",
-      "strAwayTeam": "Basquet Manresa",
-      "intHomeScore": "73",
-      "intAwayScore": "62",
-      "dateEvent": "2026-12-27",
-      "strTime": "11:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=90b58a0b476cb1a4642c2bdc1ba1eda4.png",
-      "strAwayTeamBadge": "/api/img.php?p=204a7ccbaf9a773b172e0e747ec52719.png",
-      "strThumb": "/api/img.php?p=b4fff4546b1f64475e1f65c806674ae8.jpg",
-      "strStatus": "Q4",
-      "featured": false,
-      "strProgress": "7",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 281,
-          "name": "PDAZN Baloncesto 3",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a43195",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2571844",
       "strTimestamp": "2026-12-27T12:00:00",
       "strEvent": "CB 1939 Canarias vs Bilbao Basket",
@@ -1211,16 +1141,16 @@
       "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
       "strHomeTeam": "CB 1939 Canarias",
       "strAwayTeam": "Bilbao Basket",
-      "intHomeScore": "43",
-      "intAwayScore": "43",
+      "intHomeScore": "51",
+      "intAwayScore": "49",
       "dateEvent": "2026-12-27",
       "strTime": "12:00:00",
       "strHomeTeamBadge": "/api/img.php?p=23c684d4741bc19a1f28f86982e7bd71.png",
       "strAwayTeamBadge": "/api/img.php?p=156726c4bd4ed980ed8c19c795e73f6a.png",
       "strThumb": "/api/img.php?p=1be291ee4e9e770a4c029802b4d18162.jpg",
-      "strStatus": "Q2",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "8",
+      "strProgress": "0",
       "streams": [
         {
           "tier": "owner",
@@ -2067,9 +1997,9 @@
       "strHomeTeamBadge": "/api/img.php?p=78eb0be5fb9d65d6f5353e55e7151089.png",
       "strAwayTeamBadge": "/api/img.php?p=16ad2c3842217df00f34cf5806f1464b.png",
       "strThumb": "/api/img.php?p=11a26b734b4e9bf7d364eb30d9a32b04.jpg",
-      "strStatus": "BT",
+      "strStatus": "P3",
       "featured": false,
-      "strProgress": "16",
+      "strProgress": "6",
       "epg_added": [
         "304",
         "s_1794962690_f8556b",
@@ -3324,41 +3254,6 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2603271",
-      "strTimestamp": "2026-12-27T05:30:00",
-      "strEvent": "Mitsubishi Sagamihara DynaBoars vs Toshiba Brave Lupus Tokyo",
-      "strSport": "Rugby",
-      "strLeague": "Japan Rugby League One",
-      "strLeagueBadge": "/api/img.php?p=56bb5428a0db15c4e3ad07ab2f40c376.png",
-      "strHomeTeam": "Mitsubishi Sagamihara DynaBoars",
-      "strAwayTeam": "Toshiba Brave Lupus Tokyo",
-      "intHomeScore": "15",
-      "intAwayScore": "20",
-      "dateEvent": "2026-12-27",
-      "strTime": "05:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=11b5d8f573af24421f0b54ed168c81ab.png",
-      "strAwayTeamBadge": "/api/img.php?p=02856235989c7bbc05918ffa3a053986.png",
-      "strThumb": "/api/img.php?p=302bde573d20a933654598d732df43e2.jpg",
-      "strStatus": "FT",
-      "featured": false,
-      "strProgress": "",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 87,
-          "name": "Premier Sports 1",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal7",
-          "language": "IE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "finished"
     },
     {
       "idEvent": "2647297",
@@ -8010,5 +7905,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 160
+  "count": 157
 }

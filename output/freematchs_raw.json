@@ -10,16 +10,16 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Crystal Palace",
       "strAwayTeam": "Arsenal",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-27",
       "strTime": "19:00:00",
       "strHomeTeamBadge": "/api/img.php?p=b45a5d3d1fe55608bbe619706e226a8a.png",
       "strAwayTeamBadge": "/api/img.php?p=b84dd6c0277c7ce98bff27b42011b0cb.png",
       "strThumb": "/api/img.php?p=0e158b0b842f54bf1b9ab446d60ee396.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "2",
       "epg_added": [
         "89",
         "118",
@@ -278,7 +278,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2514071",
@@ -362,7 +362,7 @@
       "strThumb": "/api/img.php?p=c59e5f18710b034c911fbb12077b0d40.jpg",
       "strStatus": "1H",
       "featured": false,
-      "strProgress": "12",
+      "strProgress": "30",
       "epg_added": [
         "138",
         "s_1795110083_47eef7"
@@ -403,16 +403,16 @@
       "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
       "strHomeTeam": "Obradoiro CAB",
       "strAwayTeam": "CB Murcia",
-      "intHomeScore": "43",
-      "intAwayScore": "26",
+      "intHomeScore": "45",
+      "intAwayScore": "29",
       "dateEvent": "2026-12-27",
       "strTime": "18:00:00",
       "strHomeTeamBadge": "/api/img.php?p=b9e70bca14fea5389246dc0450fe0bb3.png",
       "strAwayTeamBadge": "/api/img.php?p=fd36fd0f6400d86e9e7e36f3b9163099.png",
       "strThumb": "/api/img.php?p=1f3d91cc56079c1322feee380282b242.jpg",
-      "strStatus": "Q2",
+      "strStatus": "Q3",
       "featured": false,
-      "strProgress": "10",
+      "strProgress": "2",
       "streams": [
         {
           "tier": "owner",
@@ -438,16 +438,16 @@
       "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
       "strHomeTeam": "Bàsquet Girona",
       "strAwayTeam": "Valencia Basket",
-      "intHomeScore": "39",
-      "intAwayScore": "46",
+      "intHomeScore": "43",
+      "intAwayScore": "49",
       "dateEvent": "2026-12-27",
       "strTime": "18:00:00",
       "strHomeTeamBadge": "/api/img.php?p=8b352a9d5c87ef73de7b864b81161788.png",
       "strAwayTeamBadge": "/api/img.php?p=94f880644686f837a974481c8db81090.png",
       "strThumb": "/api/img.php?p=5e85e4ae02e1f868cc0b971b61eb0b59.jpg",
-      "strStatus": "Q2",
+      "strStatus": "Q3",
       "featured": false,
-      "strProgress": "10",
+      "strProgress": "1",
       "streams": [
         {
           "tier": "owner",
@@ -971,7 +971,7 @@
       "strThumb": "/api/img.php?p=141eb9c4d178d79ee0ad16607b302b28.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "10:14 - 2nd",
+      "strProgress": "4:53 - 2nd",
       "epg_added": [
         "277",
         "s_1795123387_5b0a90"
@@ -1012,7 +1012,7 @@
       "strLeagueBadge": "/api/img.php?p=d0e54930bb48179e66d3e6758d956646.png",
       "strHomeTeam": "Baltimore Ravens",
       "strAwayTeam": "Cleveland Browns",
-      "intHomeScore": "7",
+      "intHomeScore": "10",
       "intAwayScore": "6",
       "dateEvent": "2026-12-27",
       "strTime": "18:00:00",
@@ -1021,7 +1021,7 @@
       "strThumb": "/api/img.php?p=f2f445683a6394a7474f6b513abe7037.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "14:10 - 2nd",
+      "strProgress": "7:41 - 2nd",
       "epg_added": [
         "180",
         "s_1797523951_5ba1d3"
@@ -1201,7 +1201,7 @@
       "strHomeTeam": "Pittsburgh Steelers",
       "strAwayTeam": "Carolina Panthers",
       "intHomeScore": "0",
-      "intAwayScore": "0",
+      "intAwayScore": "7",
       "dateEvent": "2026-12-27",
       "strTime": "18:00:00",
       "strHomeTeamBadge": "/api/img.php?p=96049ec77443278ffb4514769f83689f.png",
@@ -1209,7 +1209,7 @@
       "strThumb": "/api/img.php?p=2e8cb1d2699f3fda708b5a1f905b4c09.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "15:00 - 2nd",
+      "strProgress": "8:01 - 2nd",
       "api_time_prev": "2026-12-27T00:00:00",
       "epg_added": [
         "100",
@@ -1569,16 +1569,16 @@
       "strLeagueBadge": "/api/img.php?p=bbb69bf86926b0ca6612a704aa446b40.png",
       "strHomeTeam": "Löwen Frankfurt",
       "strAwayTeam": "Kölner Haie",
-      "intHomeScore": "0",
+      "intHomeScore": "2",
       "intAwayScore": "0",
       "dateEvent": "2026-12-27",
       "strTime": "18:00:00",
       "strHomeTeamBadge": "/api/img.php?p=c17801b9b2ea5811f6f5ecfebf4d8270.png",
       "strAwayTeamBadge": "/api/img.php?p=ff4c6fca5ebd7a52ab1cd86bdc5ac571.png",
       "strThumb": "/api/img.php?p=274fc31d3e682a5e34fe3ca61e9e793c.jpg",
-      "strStatus": "BT",
+      "strStatus": "P2",
       "featured": false,
-      "strProgress": "20",
+      "strProgress": "7",
       "epg_added": [
         "302",
         "s_1796499741_1e2446"
@@ -2069,14 +2069,14 @@
       "strLeagueBadge": "/api/img.php?p=d8981a68d04697c246fccb297fe3d355.png",
       "strHomeTeam": "Ulster",
       "strAwayTeam": "Connacht",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "10",
+      "intAwayScore": "12",
       "dateEvent": "2026-12-27",
       "strTime": "17:30:00",
       "strHomeTeamBadge": "/api/img.php?p=63e48c173cfeff136fbf2f00863a6b82.png",
       "strAwayTeamBadge": "/api/img.php?p=363b5d0bd695e714160f566233824c0c.png",
       "strThumb": "/api/img.php?p=8cdff58d6c75576b2d07474e415d8f3a.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
       "strProgress": "",
       "streams": [
@@ -6881,7 +6881,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "m_1798367266_5bf6399b",
@@ -7162,7 +7162,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "m_1798391287_48f08355",

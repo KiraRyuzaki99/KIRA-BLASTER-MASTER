@@ -1,98 +1,83 @@
 {
-  "generated_at": "2026-12-27T03:03:40.423389+00:00",
+  "generated_at": "2026-12-27T04:30:10.744639+00:00",
   "count": 49,
-  "with_servers": 9,
+  "with_servers": 4,
   "events": [
-    {
-      "home": "Chicago Bulls",
-      "away": "Detroit Pistons",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1707-basketball-detroit-pistons-chicago-bulls-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch26.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Dallas Mavericks",
-      "away": "Phoenix Suns",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1708-basketball-phoenix-suns-dallas-mavericks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch27.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "UCF Knights",
-      "away": "Minnesota Golden Gophers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1714-ncaab-minnesota-golden-gophers-ucf-knights-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch32.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Montreal Canadiens",
-      "away": "Toronto Maple Leafs",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1718-hockey-toronto-maple-leafs-montreal-canadiens-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
     {
       "home": "LA Clippers",
       "away": "Memphis Grizzlies",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-      "time": "04:30",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1709-basketball-memphis-grizzlies-la-clippers-1/",
       "source_category": "ALL",
       "servers": [
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch28.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Calgary Flames",
+      "away": "Vancouver Canucks",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1723-hockey-vancouver-canucks-calgary-flames-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch41.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Los Angeles Kings",
+      "away": "Utah Mammoth",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1724-hockey-utah-mammoth-los-angeles-kings-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch42.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "San Jose Sharks",
+      "away": "Vegas Golden Knights",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1725-hockey-vegas-golden-knights-san-jose-sharks-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch43.html"
         }
       ],
       "resolved_at": null,
@@ -174,144 +159,34 @@
       "ready_hint": false
     },
     {
-      "home": "Northwestern Wildcats",
-      "away": "Virginia Cavaliers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+      "home": "Chicago Bulls",
+      "away": "Detroit Pistons",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
       "time": "",
       "next_day": false,
       "status": "DONE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1710-ncaab-virginia-cavaliers-northwestern-wildcats-1/",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1707-basketball-detroit-pistons-chicago-bulls-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
       "ready_hint": false
     },
     {
-      "home": "Pittsburgh Panthers",
-      "away": "James Madison Dukes",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+      "home": "Dallas Mavericks",
+      "away": "Phoenix Suns",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "time": "",
       "next_day": false,
       "status": "DONE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1711-ncaab-james-madison-dukes-pittsburgh-panthers-1/",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1708-basketball-phoenix-suns-dallas-mavericks-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
       "ready_hint": false
-    },
-    {
-      "home": "North Carolina Tar Heels",
-      "away": "Illinois Fighting Illini",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1712-ncaab-illinois-fighting-illini-north-carolina-tar-heels-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Central Michigan Chippewas",
-      "away": "Marshall Thundering Herd",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1713-ncaab-marshall-thundering-herd-central-michigan-chippewas-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Washington Capitals",
-      "away": "Columbus Blue Jackets",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1722-hockey-columbus-blue-jackets-washington-capitals-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch40.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Calgary Flames",
-      "away": "Vancouver Canucks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1723-hockey-vancouver-canucks-calgary-flames-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch41.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Los Angeles Kings",
-      "away": "Utah Mammoth",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1724-hockey-utah-mammoth-los-angeles-kings-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch42.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "San Jose Sharks",
-      "away": "Vegas Golden Knights",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1725-hockey-vegas-golden-knights-san-jose-sharks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch43.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
     },
     {
       "home": "Florida Panthers",
@@ -353,6 +228,21 @@
       "status": "DONE",
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1717-hockey-new-jersey-devils-buffalo-sabres-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Montreal Canadiens",
+      "away": "Toronto Maple Leafs",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1718-hockey-toronto-maple-leafs-montreal-canadiens-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
@@ -404,35 +294,15 @@
       "ready_hint": false
     },
     {
-      "home": "Minnesota Vikings",
-      "away": "Washington Commanders",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "NFL",
-      "page_url": "https://sportshaze.link/watch-1727-nfl-washington-commanders-minnesota-vikings-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch45.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Indianapolis Colts",
-      "away": "Cincinnati Bengals",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+      "home": "Washington Capitals",
+      "away": "Columbus Blue Jackets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
       "time": "",
       "next_day": false,
       "status": "DONE",
-      "league": "NFL",
-      "page_url": "https://sportshaze.link/watch-1726-nfl-cincinnati-bengals-indianapolis-colts-1/",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1722-hockey-columbus-blue-jackets-washington-capitals-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
@@ -718,6 +588,111 @@
       "status": "DONE",
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1701-efl-championship-swansea-city-wolverhampton-wanderers-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Northwestern Wildcats",
+      "away": "Virginia Cavaliers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1710-ncaab-virginia-cavaliers-northwestern-wildcats-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Pittsburgh Panthers",
+      "away": "James Madison Dukes",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1711-ncaab-james-madison-dukes-pittsburgh-panthers-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "North Carolina Tar Heels",
+      "away": "Illinois Fighting Illini",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1712-ncaab-illinois-fighting-illini-north-carolina-tar-heels-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Central Michigan Chippewas",
+      "away": "Marshall Thundering Herd",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1713-ncaab-marshall-thundering-herd-central-michigan-chippewas-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "UCF Knights",
+      "away": "Minnesota Golden Gophers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1714-ncaab-minnesota-golden-gophers-ucf-knights-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Indianapolis Colts",
+      "away": "Cincinnati Bengals",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "NFL",
+      "page_url": "https://sportshaze.link/watch-1726-nfl-cincinnati-bengals-indianapolis-colts-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Minnesota Vikings",
+      "away": "Washington Commanders",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "NFL",
+      "page_url": "https://sportshaze.link/watch-1727-nfl-washington-commanders-minnesota-vikings-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

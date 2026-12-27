@@ -1,48 +1,8 @@
 {
-  "generated_at": "2026-12-27T01:04:48.325290+00:00",
+  "generated_at": "2026-12-27T03:03:40.423389+00:00",
   "count": 49,
-  "with_servers": 19,
+  "with_servers": 9,
   "events": [
-    {
-      "home": "Brooklyn Nets",
-      "away": "New Orleans Pelicans",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1705-basketball-new-orleans-pelicans-brooklyn-nets-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch25.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Orlando Magic",
-      "away": "Toronto Raptors",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1706-basketball-toronto-raptors-orlando-magic-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch24.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
     {
       "home": "Chicago Bulls",
       "away": "Detroit Pistons",
@@ -82,6 +42,41 @@
       ],
       "resolved_at": null,
       "ready_hint": true
+    },
+    {
+      "home": "UCF Knights",
+      "away": "Minnesota Golden Gophers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1714-ncaab-minnesota-golden-gophers-ucf-knights-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch32.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Montreal Canadiens",
+      "away": "Toronto Maple Leafs",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1718-hockey-toronto-maple-leafs-montreal-canadiens-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
     },
     {
       "home": "LA Clippers",
@@ -149,44 +144,34 @@
       "ready_hint": false
     },
     {
-      "home": "Central Michigan Chippewas",
-      "away": "Marshall Thundering Herd",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1713-ncaab-marshall-thundering-herd-central-michigan-chippewas-1/",
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1705-basketball-new-orleans-pelicans-brooklyn-nets-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch31.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
-      "home": "UCF Knights",
-      "away": "Minnesota Golden Gophers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+      "home": "Orlando Magic",
+      "away": "Toronto Raptors",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1714-ncaab-minnesota-golden-gophers-ucf-knights-1/",
+      "status": "DONE",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1706-basketball-toronto-raptors-orlando-magic-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch32.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
       "home": "Northwestern Wildcats",
@@ -234,144 +219,19 @@
       "ready_hint": false
     },
     {
-      "home": "Florida Panthers",
-      "away": "Tampa Bay Lightning",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "home": "Central Michigan Chippewas",
+      "away": "Marshall Thundering Herd",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1715-hockey-tampa-bay-lightning-florida-panthers-1/",
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1713-ncaab-marshall-thundering-herd-central-michigan-chippewas-1/",
       "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch32_02098781101.html"
-        }
-      ],
+      "servers": [],
       "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Boston Bruins",
-      "away": "New York Islanders",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1716-hockey-new-york-islanders-boston-bruins-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch33.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Buffalo Sabres",
-      "away": "New Jersey Devils",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1717-hockey-new-jersey-devils-buffalo-sabres-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch34.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Montreal Canadiens",
-      "away": "Toronto Maple Leafs",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1718-hockey-toronto-maple-leafs-montreal-canadiens-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch36.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Carolina Hurricanes",
-      "away": "Pittsburgh Penguins",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1719-hockey-pittsburgh-penguins-carolina-hurricanes-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch37.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Nashville Predators",
-      "away": "Detroit Red Wings",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1720-hockey-detroit-red-wings-nashville-predators-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch38.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Minnesota Wild",
-      "away": "Winnipeg Jets",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1721-hockey-winnipeg-jets-minnesota-wild-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch39.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
+      "ready_hint": false
     },
     {
       "home": "Washington Capitals",
@@ -398,9 +258,9 @@
       "away": "Vancouver Canucks",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
-      "time": "04:00",
-      "next_day": true,
-      "status": "NEXT",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1723-hockey-vancouver-canucks-calgary-flames-1/",
       "source_category": "ALL",
@@ -418,9 +278,9 @@
       "away": "Utah Mammoth",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-      "time": "04:00",
-      "next_day": true,
-      "status": "NEXT",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1724-hockey-utah-mammoth-los-angeles-kings-1/",
       "source_category": "ALL",
@@ -438,9 +298,9 @@
       "away": "Vegas Golden Knights",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-      "time": "04:00",
-      "next_day": true,
-      "status": "NEXT",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1725-hockey-vegas-golden-knights-san-jose-sharks-1/",
       "source_category": "ALL",
@@ -452,6 +312,96 @@
       ],
       "resolved_at": null,
       "ready_hint": true
+    },
+    {
+      "home": "Florida Panthers",
+      "away": "Tampa Bay Lightning",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1715-hockey-tampa-bay-lightning-florida-panthers-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Boston Bruins",
+      "away": "New York Islanders",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1716-hockey-new-york-islanders-boston-bruins-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Buffalo Sabres",
+      "away": "New Jersey Devils",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1717-hockey-new-jersey-devils-buffalo-sabres-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Carolina Hurricanes",
+      "away": "Pittsburgh Penguins",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1719-hockey-pittsburgh-penguins-carolina-hurricanes-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Nashville Predators",
+      "away": "Detroit Red Wings",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1720-hockey-detroit-red-wings-nashville-predators-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Minnesota Wild",
+      "away": "Winnipeg Jets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1721-hockey-winnipeg-jets-minnesota-wild-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
     },
     {
       "home": "Minnesota Vikings",

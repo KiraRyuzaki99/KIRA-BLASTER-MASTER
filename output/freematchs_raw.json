@@ -66,89 +66,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2571850",
-      "strTimestamp": "2026-12-27T20:00:00",
-      "strEvent": "FC Barcelona Basquet vs Real Madrid Baloncesto",
-      "strSport": "Basketball",
-      "strLeague": "Spanish Liga ACB",
-      "strLeagueBadge": "/api/img.php?p=24bf5a40df2fc3f07c32de660e89a236.png",
-      "strHomeTeam": "FC Barcelona Basquet",
-      "strAwayTeam": "Real Madrid Baloncesto",
-      "intHomeScore": "46",
-      "intAwayScore": "49",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=09c8525244e7c404560a58232526622e.png",
-      "strAwayTeamBadge": "/api/img.php?p=c4ba146d7e22edf88178007ffd8df60d.png",
-      "strThumb": "/api/img.php?p=ffb6ae7c5494c2745d96e327884fa8a0.jpg",
-      "strStatus": "HT",
-      "featured": false,
-      "strProgress": "0",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 96,
-          "name": "SportKlub 1 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal2_3",
-          "language": "HR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 206,
-          "name": "Esport3",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal52_2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 223,
-          "name": "TV3 Cat",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal28_2",
-          "language": "ES",
-          "geo_note": "GEO España",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 224,
-          "name": "PDAZN Baloncesto 1",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a42898",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 273,
-          "name": "P28 Movistar Plus",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a28",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2596991",
       "strTimestamp": "2026-12-27T22:00:00",
       "strEvent": "Capitanes de Ciudad de México vs Valley Suns",
@@ -180,142 +97,6 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2602100",
-      "strTimestamp": "2026-12-27T20:30:00",
-      "strEvent": "Houston Rockets vs Oklahoma City Thunder",
-      "strSport": "Basketball",
-      "strLeague": "NBA",
-      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Houston Rockets",
-      "strAwayTeam": "Oklahoma City Thunder",
-      "intHomeScore": "21",
-      "intAwayScore": "23",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=bee392b588a2480e0b38185ac04b161d.png",
-      "strAwayTeamBadge": "/api/img.php?p=39663556e4c5724936fe4703c4d43567.png",
-      "strThumb": "/api/img.php?p=07b1c76ece7ca4c91113cd114e902c7b.jpg",
-      "strStatus": "Q1",
-      "featured": false,
-      "strProgress": "10",
-      "epg_added": [
-        "s_1794943295_b35a56",
-        "294",
-        "s_1796499390_9761fe",
-        "332",
-        "s_1797604959_22bc46",
-        "176",
-        "s_1795109939_dc88a5"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "TVP Sport",
-          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
-          "language": "PL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Setanta Sport 2",
-          "url": "https://liveon1.li/sonic/index.php?a=2109552603",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Tring Sport 1 Albania",
-          "url": "https://liveon1.li/sonic/index.php?a=326851625",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "5Plus IL",
-          "url": "https://liveon1.li/sonic/index.php?a=532703867",
-          "language": "il",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 125,
-          "name": "NBA 1 (Evento)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal81_1_2",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 176,
-          "name": "5Plus Israel",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222319",
-          "language": "IL",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 204,
-          "name": "SportKlub 2 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal1_2_2",
-          "language": "HR",
-          "geo_note": "HR",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 294,
-          "name": "Setanta Sport 2",
-          "url": "https://asiria.is/setantasport2.php",
-          "language": "UA",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 332,
-          "name": "SuperSport 1 Albania",
-          "url": "https://asiria.is/supersport1albania.php",
-          "language": "AL",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -336,7 +117,7 @@
       "strThumb": "/api/img.php?p=ad8dbba03b933966591d20a127b5ccc3.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "0",
       "streams": [
         {
           "tier": "owner",
@@ -351,7 +132,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602102",
@@ -371,7 +152,7 @@
       "strThumb": "/api/img.php?p=1f2a640298bbee2c574cb6aec4bfa38f.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "0",
       "epg_added": [
         "89"
       ],
@@ -435,7 +216,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602103",
@@ -455,7 +236,7 @@
       "strThumb": "/api/img.php?p=e9adae1080598de318d546d6f816833d.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "0",
       "streams": [
         {
           "tier": "owner",
@@ -470,7 +251,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602104",
@@ -490,7 +271,7 @@
       "strThumb": "/api/img.php?p=33db99d4b00e11c198593ff35529d1aa.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "0",
       "streams": [
         {
           "tier": "owner",
@@ -505,7 +286,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602105",
@@ -525,7 +306,7 @@
       "strThumb": "/api/img.php?p=b272e734fd721d54d51e6c282bd35946.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "0",
       "streams": [
         {
           "tier": "owner",
@@ -533,56 +314,6 @@
           "name": "NBA 6 (Evento)",
           "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal81_6_2",
           "language": "US",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2475605",
-      "strTimestamp": "2026-12-27T18:00:00",
-      "strEvent": "Baltimore Ravens vs Cleveland Browns",
-      "strSport": "American Football",
-      "strLeague": "NFL",
-      "strLeagueBadge": "/api/img.php?p=d0e54930bb48179e66d3e6758d956646.png",
-      "strHomeTeam": "Baltimore Ravens",
-      "strAwayTeam": "Cleveland Browns",
-      "intHomeScore": "20",
-      "intAwayScore": "20",
-      "dateEvent": "2026-12-27",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=a2beddf94df4aa76e44b9c89b36f4730.png",
-      "strAwayTeamBadge": "/api/img.php?p=102384d8d90a6f715146e6f0f2a4b639.png",
-      "strThumb": "/api/img.php?p=f2f445683a6394a7474f6b513abe7037.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "1:12 - 4th",
-      "epg_added": [
-        "180",
-        "s_1797523951_5ba1d3"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 2 Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=448648869",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 180,
-          "name": "TSN 3 Canadá",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal26_3",
-          "language": "CA",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -601,8 +332,8 @@
       "strLeagueBadge": "/api/img.php?p=d0e54930bb48179e66d3e6758d956646.png",
       "strHomeTeam": "Las Vegas Raiders",
       "strAwayTeam": "Tennessee Titans",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "16",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-27",
       "strTime": "21:05:00",
       "strHomeTeamBadge": "/api/img.php?p=a9aff14c9315e317d4f4f840ba0b46c7.png",
@@ -610,7 +341,7 @@
       "strThumb": "/api/img.php?p=31d598c0979bdf0493d6d7d3d26d1108.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "7:37 - 3rd",
       "epg_added": [
         "180",
         "120",
@@ -654,7 +385,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2475607",
@@ -665,8 +396,8 @@
       "strLeagueBadge": "/api/img.php?p=d0e54930bb48179e66d3e6758d956646.png",
       "strHomeTeam": "Kansas City Chiefs",
       "strAwayTeam": "San Francisco 49ers",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "6",
+      "intAwayScore": "6",
       "dateEvent": "2026-12-27",
       "strTime": "21:25:00",
       "strHomeTeamBadge": "/api/img.php?p=4470e851952372141e1de38d29446c43.png",
@@ -674,7 +405,7 @@
       "strThumb": "/api/img.php?p=4e88dce64322df921b7effdc05583b3f.jpg",
       "strStatus": "NS",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "9:57 - 3rd",
       "epg_added": [
         "100",
         "s_1795122996_aefa50",
@@ -728,103 +459,6 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2475613",
-      "strTimestamp": "2026-12-27T18:00:00",
-      "strEvent": "Pittsburgh Steelers vs Carolina Panthers",
-      "strSport": "American Football",
-      "strLeague": "NFL",
-      "strLeagueBadge": "/api/img.php?p=d0e54930bb48179e66d3e6758d956646.png",
-      "strHomeTeam": "Pittsburgh Steelers",
-      "strAwayTeam": "Carolina Panthers",
-      "intHomeScore": "6",
-      "intAwayScore": "16",
-      "dateEvent": "2026-12-27",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=96049ec77443278ffb4514769f83689f.png",
-      "strAwayTeamBadge": "/api/img.php?p=822c3dcf4cf7e91ad962deb5db600d6a.png",
-      "strThumb": "/api/img.php?p=2e8cb1d2699f3fda708b5a1f905b4c09.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "2:33 - 4th",
-      "api_time_prev": "2026-12-27T00:00:00",
-      "epg_added": [
-        "100",
-        "s_1795122996_aefa50",
-        "s_1795109701_2d5fbe"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "5Live IL",
-          "url": "https://liveon1.li/sonic/index.php?a=925904115",
-          "language": "il",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 100,
-          "name": "Arena Sports 2 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal4_2",
-          "language": "HR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2516203",
-      "strTimestamp": "2026-12-27T20:00:00",
-      "strEvent": "Maine Mariners vs Adirondack Thunder",
-      "strSport": "Ice Hockey",
-      "strLeague": "American ECHL",
-      "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
-      "strHomeTeam": "Maine Mariners",
-      "strAwayTeam": "Adirondack Thunder",
-      "intHomeScore": "0",
-      "intAwayScore": "1",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=993284a30336178c0ff7deaba84e2d1d.png",
-      "strAwayTeamBadge": "/api/img.php?p=0f441e4c3ebe0f7db3d5d60e2e2e82ec.png",
-      "strThumb": "/api/img.php?p=02a13e25a7649bba9ff55dcef5d97c2e.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "20",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -860,74 +494,6 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2516206",
-      "strTimestamp": "2026-12-27T20:00:00",
-      "strEvent": "Trois-Rivières Lions vs Reading Royals",
-      "strSport": "Ice Hockey",
-      "strLeague": "American ECHL",
-      "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
-      "strHomeTeam": "Trois-Rivières Lions",
-      "strAwayTeam": "Reading Royals",
-      "intHomeScore": "0",
-      "intAwayScore": "1",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=e737cd87b106cca8c19912cc78df215a.png",
-      "strAwayTeamBadge": "/api/img.php?p=70bd2256980a23d89241af02551e38ae.png",
-      "strThumb": "/api/img.php?p=b6f7a411c24a6b7ec8093a288e157173.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "19",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2516207",
-      "strTimestamp": "2026-12-27T20:05:00",
-      "strEvent": "Greenville Swamp Rabbits vs South Carolina Stingrays",
-      "strSport": "Ice Hockey",
-      "strLeague": "American ECHL",
-      "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
-      "strHomeTeam": "Greenville Swamp Rabbits",
-      "strAwayTeam": "South Carolina Stingrays",
-      "intHomeScore": "1",
-      "intAwayScore": "1",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:05:00",
-      "strHomeTeamBadge": "/api/img.php?p=a1ffd2bc07a5fa0f62b9ba78248fd458.png",
-      "strAwayTeamBadge": "/api/img.php?p=fb341e74ad0c4fdf42b29a374c2ce5ad.png",
-      "strThumb": "/api/img.php?p=dcc95941ff8d10b26e2d977258827b07.jpg",
-      "strStatus": "P2",
-      "featured": false,
-      "strProgress": "3",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
     },
     {
       "idEvent": "2516208",
@@ -972,16 +538,16 @@
       "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
       "strHomeTeam": "Bloomington Bison",
       "strAwayTeam": "Cincinnati Cyclones",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "3",
       "dateEvent": "2026-12-27",
       "strTime": "22:00:00",
       "strHomeTeamBadge": "/api/img.php?p=09d2a139814567b61a462b4038d0a6ce.png",
       "strAwayTeamBadge": "/api/img.php?p=8e627117ef0bec117bb7e090d47ea486.png",
       "strThumb": "/api/img.php?p=2c763156e5b4db5a59d14c5f843f310a.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "streams": [
         {
           "tier": "admin",
@@ -995,7 +561,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2516211",
@@ -1006,16 +572,16 @@
       "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
       "strHomeTeam": "Fort Wayne Komets",
       "strAwayTeam": "Kalamazoo Wings",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-27",
       "strTime": "22:05:00",
       "strHomeTeamBadge": "/api/img.php?p=62a542fdda7b83715a570040797faaaf.png",
       "strAwayTeamBadge": "/api/img.php?p=02334b2a945825d0529ace1f2842b5e8.png",
       "strThumb": "/api/img.php?p=97e01d31a313cef4a0aaa54b3e91b18d.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "19",
       "streams": [
         {
           "tier": "admin",
@@ -1029,7 +595,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2516212",
@@ -1040,16 +606,16 @@
       "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
       "strHomeTeam": "Toledo Walleye",
       "strAwayTeam": "Indy Fuel",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-27",
       "strTime": "22:15:00",
       "strHomeTeamBadge": "/api/img.php?p=9effc33e386adbf213e4dd142fd82ed4.png",
       "strAwayTeamBadge": "/api/img.php?p=2952c62d025431dcd2ce7a10543a2da5.png",
       "strThumb": "/api/img.php?p=8363ef301f8fdb947fd0feaf1163c436.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "streams": [
         {
           "tier": "admin",
@@ -1063,7 +629,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2517019",
@@ -1074,220 +640,16 @@
       "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
       "strHomeTeam": "Worcester Railers",
       "strAwayTeam": "Trenton Ironhawks",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-27",
       "strTime": "22:05:00",
       "strHomeTeamBadge": "/api/img.php?p=008c81fcde67e9f9226e48f2f5fc128e.png",
       "strAwayTeamBadge": "/api/img.php?p=eb5651ed132cd96485c4a347657ff89a.png",
       "strThumb": "/api/img.php?p=6a8b09a00fe93fb90f00affeaad0c169.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2526535",
-      "strTimestamp": "2026-12-27T19:00:00",
-      "strEvent": "Toronto Marlies vs Belleville Senators",
-      "strSport": "Ice Hockey",
-      "strLeague": "American AHL",
-      "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
-      "strHomeTeam": "Toronto Marlies",
-      "strAwayTeam": "Belleville Senators",
-      "intHomeScore": "4",
-      "intAwayScore": "3",
-      "dateEvent": "2026-12-27",
-      "strTime": "19:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=1e1ef982f857d72feb7e504c967a0745.png",
-      "strAwayTeamBadge": "/api/img.php?p=188d2eb3a672a8f1c24f93c589d62c7f.png",
-      "strThumb": "/api/img.php?p=9697f1a588fdb609a9e63ca41a8940e9.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "18",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2526536",
-      "strTimestamp": "2026-12-27T20:00:00",
-      "strEvent": "Utica Comets vs Laval Rocket",
-      "strSport": "Ice Hockey",
-      "strLeague": "American AHL",
-      "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
-      "strHomeTeam": "Utica Comets",
-      "strAwayTeam": "Laval Rocket",
-      "intHomeScore": "0",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=d9a398a455b9ffa0020d52a6993d02f3.png",
-      "strAwayTeamBadge": "/api/img.php?p=15ce673c78dfddd82fcb1ca63a116120.png",
-      "strThumb": "/api/img.php?p=8a78c3b0b0280bcd93faedce446f4e1d.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "19",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2526537",
-      "strTimestamp": "2026-12-27T20:05:00",
-      "strEvent": "Lehigh Valley Phantoms vs Hartford Wolf Pack",
-      "strSport": "Ice Hockey",
-      "strLeague": "American AHL",
-      "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
-      "strHomeTeam": "Lehigh Valley Phantoms",
-      "strAwayTeam": "Hartford Wolf Pack",
-      "intHomeScore": "1",
-      "intAwayScore": "2",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:05:00",
-      "strHomeTeamBadge": "/api/img.php?p=b8d9ecc10eb4f618e5a977877f399065.png",
-      "strAwayTeamBadge": "/api/img.php?p=18d38788ece9d713d5743161332e7ae6.png",
-      "strThumb": "/api/img.php?p=219fbeba9dd6199354fa7a9c978ad2d3.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "19",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2526538",
-      "strTimestamp": "2026-12-27T20:05:00",
-      "strEvent": "Rochester Americans vs Syracuse Crunch",
-      "strSport": "Ice Hockey",
-      "strLeague": "American AHL",
-      "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
-      "strHomeTeam": "Rochester Americans",
-      "strAwayTeam": "Syracuse Crunch",
-      "intHomeScore": "0",
-      "intAwayScore": "2",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:05:00",
-      "strHomeTeamBadge": "/api/img.php?p=7e6f0170d8e9a5c04e93f36f177ccba8.png",
-      "strAwayTeamBadge": "/api/img.php?p=9b16e18f3a4a5efea345633d1a60adad.png",
-      "strThumb": "/api/img.php?p=b7ed9ec69c4bf0ed331ce31feb93ec3e.jpg",
       "strStatus": "BT",
       "featured": false,
       "strProgress": "20",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2526539",
-      "strTimestamp": "2026-12-27T20:05:00",
-      "strEvent": "Springfield Thunderbirds vs Providence Bruins",
-      "strSport": "Ice Hockey",
-      "strLeague": "American AHL",
-      "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
-      "strHomeTeam": "Springfield Thunderbirds",
-      "strAwayTeam": "Providence Bruins",
-      "intHomeScore": "1",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:05:00",
-      "strHomeTeamBadge": "/api/img.php?p=35f50c93015fe89204e8fd67b14106d6.png",
-      "strAwayTeamBadge": "/api/img.php?p=bd5ef2f37caf53cfd4bb2c538fa9b3e2.png",
-      "strThumb": "/api/img.php?p=5e3bef2162493f0f2d4e7d950a0ab105.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "20",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2526540",
-      "strTimestamp": "2026-12-27T20:05:00",
-      "strEvent": "Wilkes-Barre Scranton Penguins vs Hershey Bears",
-      "strSport": "Ice Hockey",
-      "strLeague": "American AHL",
-      "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
-      "strHomeTeam": "Wilkes-Barre Scranton Penguins",
-      "strAwayTeam": "Hershey Bears",
-      "intHomeScore": "0",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:05:00",
-      "strHomeTeamBadge": "/api/img.php?p=7518a59e6f0d57b0a5338e8ad2d07ad9.png",
-      "strAwayTeamBadge": "/api/img.php?p=cacdc531c8091f710e118f1b2a152069.png",
-      "strThumb": "/api/img.php?p=c4f2ae9aa53b2ec534dd93406d6e012c.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "19",
       "streams": [
         {
           "tier": "admin",
@@ -1312,16 +674,16 @@
       "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
       "strHomeTeam": "Chicago Wolves",
       "strAwayTeam": "Grand Rapids Griffins",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-27",
       "strTime": "21:00:00",
       "strHomeTeamBadge": "/api/img.php?p=a2c4c83b93a26eaa75f2997ed414408e.png",
       "strAwayTeamBadge": "/api/img.php?p=3830b60880f685c37684a856dd106213.png",
       "strThumb": "/api/img.php?p=4cc1a1d6a3282ed624687d64ee56ef43.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "streams": [
         {
           "tier": "admin",
@@ -1335,7 +697,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2526542",
@@ -1346,16 +708,16 @@
       "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
       "strHomeTeam": "Rockford IceHogs",
       "strAwayTeam": "Iowa Wild",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "4",
       "dateEvent": "2026-12-27",
       "strTime": "22:00:00",
       "strHomeTeamBadge": "/api/img.php?p=0dcdb86cc95c65050c552a15183ff7cc.png",
       "strAwayTeamBadge": "/api/img.php?p=c20fff73024c1075169f07418daf35d1.png",
       "strThumb": "/api/img.php?p=9b25dce4b2ea02584c7e3247fae17298.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "19",
       "streams": [
         {
           "tier": "admin",
@@ -1369,7 +731,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2526543",
@@ -1406,40 +768,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2616792",
-      "strTimestamp": "2026-12-27T20:00:00",
-      "strEvent": "Savannah Ghost Pirates vs Jacksonville IceMen",
-      "strSport": "Ice Hockey",
-      "strLeague": "American ECHL",
-      "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
-      "strHomeTeam": "Savannah Ghost Pirates",
-      "strAwayTeam": "Jacksonville IceMen",
-      "intHomeScore": "1",
-      "intAwayScore": "1",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=761b533fd653fecb5f33971e455b392b.png",
-      "strAwayTeamBadge": "/api/img.php?p=372deb7b44db453f841e6d6514c45ecb.png",
-      "strThumb": "/api/img.php?p=dd92e723e2875456f0c621bd99185a79.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "20",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2629255",
       "strTimestamp": "2026-12-27T21:00:00",
       "strEvent": "San Jose Sea Lions vs New York Sirens",
@@ -1448,16 +776,16 @@
       "strLeagueBadge": "/api/img.php?p=c48221a1ff101306e37e61daee2a2eb1.png",
       "strHomeTeam": "San Jose Sea Lions",
       "strAwayTeam": "New York Sirens",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "3",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-27",
       "strTime": "21:00:00",
       "strHomeTeamBadge": "/api/img.php?p=d5598a8e7a4fb34aaf0873dbc0724ffd.png",
       "strAwayTeamBadge": "/api/img.php?p=faad6de834eccd6777e053a7dc536be1.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "P3",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "5",
       "epg_added": [
         "s_1797524183_235730"
       ],
@@ -1474,45 +802,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2550153",
-      "strTimestamp": "2026-12-27T15:00:00",
-      "strEvent": "Edinburgh vs Glasgow",
-      "strSport": "Rugby",
-      "strLeague": "United Rugby Championship",
-      "strLeagueBadge": "/api/img.php?p=d8981a68d04697c246fccb297fe3d355.png",
-      "strHomeTeam": "Edinburgh",
-      "strAwayTeam": "Glasgow",
-      "intHomeScore": "17",
-      "intAwayScore": "22",
-      "dateEvent": "2026-12-27",
-      "strTime": "15:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=b2bd8b3dc8896d762e9f03a95f9a6e56.png",
-      "strAwayTeamBadge": "/api/img.php?p=b5efd9ce73c9139e282959c23f6ba7f2.png",
-      "strThumb": "/api/img.php?p=7d51f31bda22340e69a653d49d39d3cc.jpg",
-      "strStatus": "FT",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "174"
-      ],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 174,
-          "name": "Premier Sports 2 Irlanda",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal1_3_2",
-          "language": "IE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "finished"
+      "eventState": "live"
     },
     {
       "idEvent": "2550155",
@@ -1523,14 +813,14 @@
       "strLeagueBadge": "/api/img.php?p=d8981a68d04697c246fccb297fe3d355.png",
       "strHomeTeam": "Munster",
       "strAwayTeam": "Leinster",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "24",
+      "intAwayScore": "7",
       "dateEvent": "2026-12-27",
       "strTime": "19:45:00",
       "strHomeTeamBadge": "/api/img.php?p=39c384d068a67de00f2090f68c86c919.png",
       "strAwayTeamBadge": "/api/img.php?p=8851d1ec6d522cca9ead95095a3b889b.png",
       "strThumb": "/api/img.php?p=7473188f50e3a361c8d84d27ca6f4a48.jpg",
-      "strStatus": "NS",
+      "strStatus": "FT",
       "featured": false,
       "strProgress": "",
       "streams": [
@@ -1547,7 +837,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "live"
+      "eventState": "finished"
     },
     {
       "idEvent": "2550453",
@@ -1579,131 +869,6 @@
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "finished"
-    },
-    {
-      "idEvent": "2550455",
-      "strTimestamp": "2026-12-27T20:05:00",
-      "strEvent": "Stade Toulousain vs RC Toulonnais",
-      "strSport": "Rugby",
-      "strLeague": "French Top 14",
-      "strLeagueBadge": "/api/img.php?p=8171c3b7915d9108423e83d665a347fc.png",
-      "strHomeTeam": "Stade Toulousain",
-      "strAwayTeam": "RC Toulonnais",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "dateEvent": "2026-12-27",
-      "strTime": "20:05:00",
-      "strHomeTeamBadge": "/api/img.php?p=0d5de94e259f27d1c2641d9ea901c790.png",
-      "strAwayTeamBadge": "/api/img.php?p=f1d2e33478b0e21b2db3be304a821428.png",
-      "strThumb": "/api/img.php?p=b6f53998641057f62d4e0f47099a2976.jpg",
-      "strStatus": "NS",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "174"
-      ],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 174,
-          "name": "Premier Sports 2 Irlanda",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal1_3_2",
-          "language": "IE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2550457",
-      "strTimestamp": "2026-12-27T15:00:00",
-      "strEvent": "Vannes vs Stade Rochelais",
-      "strSport": "Rugby",
-      "strLeague": "French Top 14",
-      "strLeagueBadge": "/api/img.php?p=8171c3b7915d9108423e83d665a347fc.png",
-      "strHomeTeam": "Vannes",
-      "strAwayTeam": "Stade Rochelais",
-      "intHomeScore": "32",
-      "intAwayScore": "30",
-      "dateEvent": "2026-12-27",
-      "strTime": "15:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=ea59596381349f57590a3b97478b82b7.png",
-      "strAwayTeamBadge": "/api/img.php?p=7422af02d3656f344d21586a06931d74.png",
-      "strThumb": "/api/img.php?p=b336917a890870883725a3f7ff615a32.jpg",
-      "strStatus": "FT",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 87,
-          "name": "Premier Sports 1",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal7",
-          "language": "IE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "finished"
-    },
-    {
-      "idEvent": "2553420",
-      "strTimestamp": "2026-12-27T15:05:00",
-      "strEvent": "Exeter Chiefs vs Saracens",
-      "strSport": "Rugby",
-      "strLeague": "English Prem Rugby",
-      "strLeagueBadge": "/api/img.php?p=4ff186df218c9d49c717149c90a2c466.png",
-      "strHomeTeam": "Exeter Chiefs",
-      "strAwayTeam": "Saracens",
-      "intHomeScore": "20",
-      "intAwayScore": "19",
-      "dateEvent": "2026-12-27",
-      "strTime": "15:05:00",
-      "strHomeTeamBadge": "/api/img.php?p=22d9fc75af6dd4eb422900a1740bda62.png",
-      "strAwayTeamBadge": "/api/img.php?p=fa6773d2cee60a702b9d95af4b540c3f.png",
-      "strThumb": "/api/img.php?p=302a11bcfbd5ef7908ec6c22caaf023f.jpg",
-      "strStatus": "FT",
-      "featured": false,
-      "strProgress": "",
-      "epg_added": [
-        "132",
-        "326"
-      ],
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 132,
-          "name": "TNT Sports 1 UK",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal19",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 326,
-          "name": "TNT Sports 1 UK",
-          "url": "https://asiria.is/maxtnt1.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
         }
@@ -6110,15 +5275,15 @@
       "strHomeTeam": "New Mexico Goatheads",
       "strAwayTeam": "Tahoe Knight Monsters",
       "intHomeScore": "0",
-      "intAwayScore": "3",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-27",
       "strTime": "22:00:00",
       "strHomeTeamBadge": "/api/img.php?p=b517e342b7663daa29a0bd0b2eb28c2b.png",
       "strAwayTeamBadge": "/api/img.php?p=0200c2b8ef2f7b67f440161207f4048b.png",
       "strThumb": "/api/img.php?p=a83a8bb16162af6c76b006149640e308.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "streams": [
         {
           "tier": "admin",
@@ -6132,7 +5297,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2656134",
@@ -6144,15 +5309,15 @@
       "strHomeTeam": "Kansas City Mavericks",
       "strAwayTeam": "Wichita Thunder",
       "intHomeScore": "1",
-      "intAwayScore": "2",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-27",
       "strTime": "22:05:00",
       "strHomeTeamBadge": "/api/img.php?p=7ac37bbb4c5c7c85152deaa230690e9e.png",
       "strAwayTeamBadge": "/api/img.php?p=a4c201f3cf4e863dacec5e344b037235.png",
       "strThumb": "/api/img.php?p=a08cddfc7eee9bf45cc1430db6675fee.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "streams": [
         {
           "tier": "admin",
@@ -6166,7 +5331,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2656135",
@@ -6201,77 +5366,6 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2656132",
-      "strTimestamp": "2026-12-27T20:00:00",
-      "strEvent": "Greensboro Gargoyles vs Norfolk Admirals",
-      "strSport": "Ice Hockey",
-      "strLeague": "American ECHL",
-      "strLeagueBadge": "/api/img.php?p=a5a18b3780a5aecaeb1702d609e2ab94.png",
-      "strHomeTeam": "Greensboro Gargoyles",
-      "strAwayTeam": "Norfolk Admirals",
-      "intHomeScore": "2",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-27",
-      "strTime": "20:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=63eddce23292dedcb76273d727e5c5e3.png",
-      "strAwayTeamBadge": "/api/img.php?p=f28ee083a34652bb5284bdc732da0360.png",
-      "strThumb": "/api/img.php?p=e48d07e281a09fefbd662097b425d03c.jpg",
-      "strStatus": "BT",
-      "featured": false,
-      "strProgress": "20",
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "FloHockey",
-          "url": "https://liveon1.li/sonic/index.php?a=1524914506",
-          "language": "US",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "m_1798367221_241bb816",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Dia 1 - Sesion 2",
-      "strLeague": "Taom Pro Cup",
-      "strSport": "Snooker",
-      "dateEvent": "2026-12-27",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-12-27T19:00:00",
-      "strEndTimestamp": "2026-12-27T22:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 134,
-          "name": "TNT Sports 3 UK",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal19_3",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
     },
     {
       "idEvent": "m_1798367266_5bf6399b",
@@ -6496,65 +5590,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1798391224_ff09b322",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Dia 14",
-      "strLeague": "World Darts Championship",
-      "strSport": "Darts",
-      "dateEvent": "2026-12-27",
-      "strTime": "19:00:00",
-      "strTimestamp": "2026-12-27T19:00:00",
-      "strEndTimestamp": "2026-12-27T22:55:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "name": "Sport1 (Germany)",
-          "url": "https://liveon1.li/sonic/index.php?a=1253638153",
-          "language": "DE",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 201,
-          "name": "P13 Sky Main Event",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a13",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 324,
-          "name": "Sky Sports Main Event",
-          "url": "https://asiria.is/skymain.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798391287_48f08355",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -6703,5 +5738,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 149
+  "count": 128
 }

@@ -1,29 +1,32 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Cricket",10:15 - Sydney Thunder vs Melbourne Renegades
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",10:15 - Sydney Thunder vs Melbourne Renegades
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F11f7be7b85.m3u8&name=Sky%20Sport%201%20NZ
-
 #EXTINF:-1 group-title="Cricket",15:30 - India vs Sri Lanka
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
 
 #EXTINF:-1 group-title="Cricket",15:30 - India vs Sri Lanka
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3477a63c86.m3u8&name=TNT%20Sports%202%20UK
 
-#EXTINF:-1 group-title="Football",11:00 - Adelaide United FC vs Central Coast Mariners FC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3c06b44b0.m3u8&name=TNT%20Sports%203%20UK
-
 #EXTINF:-1 group-title="Football",13:00 - Chaves vs Torreense
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
+
+#EXTINF:-1 group-title="Football",13:00 - Chaves vs Torreense
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F788a666eba.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",13:00 - Chonburi vs Sukhothai
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8686ecb13d.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",13:00 - Ratchaburi vs Rasisalai United
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5311bcad74.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",13:30 - Sisaket United vs Pattani
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F68873e0660.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",13:30 - Modena vs Palermo
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F678f7303ae.m3u8&name=Fox%20Soccer%20Plus
 
 #EXTINF:-1 group-title="Football",13:30 - Modena vs Palermo
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98916a4ffd.m3u8&name=DAZN%20Italia
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb3dfcebed8.m3u8&name=Arena%20Sport%202%20Serbia
 
 #EXTINF:-1 group-title="Football",14:00 - Heart of Midlothian vs Hibernian
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3490f75e3e.m3u8&name=Sky%20Sports%20Football%20UK
@@ -31,8 +34,26 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F34
 #EXTINF:-1 group-title="Football",14:00 - Heart of Midlothian vs Hibernian
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbaeebc67f1.m3u8&name=CBS%20Sports%20Network
 
+#EXTINF:-1 group-title="Football",14:00 - Heart of Midlothian vs Hibernian
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F22pt95445314st3%2Fplaylist.m3u8
+
+#EXTINF:-1 group-title="Football",14:00 - BG Pathum United vs Lamphun Warrior
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fefc5e30925.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:00 - Persib Bandung vs PSIM Yogyakarta
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F886e1beec6.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:15 - Kuching City vs Star City
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1de559604f.m3u8&name=Server%201
+
 #EXTINF:-1 group-title="Football",14:30 - Anderlecht vs Sint-Truidense
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1b21d946da.m3u8&name=DAZN%20Belgium
+
+#EXTINF:-1 group-title="Football",14:30 - Anderlecht vs Sint-Truidense
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F94ad9141f0.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",14:30 - Anderlecht vs Sint-Truidense
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2FDAZN-PL-1%2Fplaylist.m3u8
 
 #EXTINF:-1 group-title="Football",16:00 - Coventry City vs Chelsea
 https://ondemand.st/embed/?id=mm-own-11997a4e2d
@@ -68,13 +89,16 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F57
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F08de142983.m3u8&name=DAZN%20Italia
 
 #EXTINF:-1 group-title="Football",17:00 - Racing Genk vs Lommel SK
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98916a4ffd.m3u8&name=DAZN%20Belgium
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F01be278c58.m3u8&name=DAZN%20Belgium
+
+#EXTINF:-1 group-title="Football",17:00 - Racing Genk vs Lommel SK
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2FDAZN-PL-1%2Fplaylist.m3u8
 
 #EXTINF:-1 group-title="Football",17:30 - Santa Clara vs Estrela
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
 
 #EXTINF:-1 group-title="Football",17:30 - Santa Clara vs Estrela
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F50140755e1.m3u8&name=Sportdigital%20FUSSBALL
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fca0eb4e691.m3u8&name=MagentaSport%202%20Greece
 
 #EXTINF:-1 group-title="Football",18:00 - Amal Tiznit vs Raja Casablanca
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F583146dd10.m3u8&name=Arryadia
@@ -114,6 +138,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F88
 
 #EXTINF:-1 group-title="Football",19:30 - KAA Gent vs Antwerp
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F065e43a440.m3u8&name=DAZN%20Belgium
+
+#EXTINF:-1 group-title="Football",19:30 - KAA Gent vs Antwerp
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2FDAZN-PL-1%2Fplaylist.m3u8
 
 #EXTINF:-1 group-title="Football",20:00 - Felgueiras vs Académica de Coimbra
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb7c2124b85.m3u8&name=Sport%20TV2%20Portugal
@@ -158,16 +185,10 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffe1e618f3a.m3u8&name=Nova%20Sport%20Bulgaria
 
 #EXTINF:-1 group-title="Basketball",13:00 - Baskonia vs CB Breogan
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F34bde6042b.m3u8&name=Sportklub%206%20Croatia
-
-#EXTINF:-1 group-title="Basketball",13:00 - Baskonia vs CB Breogan
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F27f6d12d01.m3u8&name=DAZN%20Baloncesto
 
 #EXTINF:-1 group-title="Basketball",13:00 - Joventut Badalona vs Basquet Manresa
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F483627ec44.m3u8&name=Diema%20Sport%202%20Bulgaria
-
-#EXTINF:-1 group-title="Basketball",13:00 - Joventut Badalona vs Basquet Manresa
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4653d973b8.m3u8&name=Sportklub%207%20Croatia
 
 #EXTINF:-1 group-title="Basketball",13:00 - Joventut Badalona vs Basquet Manresa
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F52f55d8352.m3u8&name=DAZN%20Baloncesto%203
@@ -183,12 +204,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffd
 
 #EXTINF:-1 group-title="Basketball",14:00 - KK Krka vs Cibona Zagreb
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb1e8c5e3d9.m3u8&name=Arena%20Sport%201%20Croatia
-
-#EXTINF:-1 group-title="Basketball",14:30 - BC UNICS vs PBC CSKA Moscow
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc413c56803.m3u8&name=Match%20TV%20Russia
-
-#EXTINF:-1 group-title="Basketball",14:30 - BC UNICS vs PBC CSKA Moscow
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4ed1efb5e4.m3u8&name=Arena%203%20Premium%20Serbia
 
 #EXTINF:-1 group-title="Basketball",16:00 - Hamburg Towers vs ALBA Berlin
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc43be3accb.m3u8&name=NBA%20TV%20USA
@@ -218,16 +233,13 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa6
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F27f6d12d01.m3u8&name=DAZN%20Baloncesto
 
 #EXTINF:-1 group-title="Basketball",17:30 - CB San Pablo Burgos vs Basket Zaragoza
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4653d973b8.m3u8&name=Sportklub%207%20Croatia
-
-#EXTINF:-1 group-title="Basketball",17:30 - CB San Pablo Burgos vs Basket Zaragoza
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F52f55d8352.m3u8&name=DAZN%20Baloncesto%203
 
 #EXTINF:-1 group-title="Basketball",17:30 - PAOK BC vs Panathinaikos BC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4ed1efb5e4.m3u8&name=Arena%203%20Premium%20Serbia
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Feaef65ab1f.m3u8&name=MAX%20Sport%202%20Bulgaria
 
 #EXTINF:-1 group-title="Basketball",17:30 - PAOK BC vs Panathinaikos BC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Feaef65ab1f.m3u8&name=MAX%20Sport%202%20Bulgaria
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc2ca1e9995.m3u8&name=Sportklub%201%20Croatia
 
 #EXTINF:-1 group-title="Basketball",17:45 - BK NH Ostrava vs BK Děčín
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F681c9e8150.m3u8&name=CT%20Sport%20CZ
@@ -267,9 +279,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe9
 
 #EXTINF:-1 group-title="Basketball",20:00 - KK Zlatibor vs KK Vojvodina
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa27df851ef.m3u8&name=Arena%204%20Premium%20Serbia
-
-#EXTINF:-1 group-title="Basketball",20:00 - KK Cedevita Olimpija vs HKK Široki
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4ed1efb5e4.m3u8&name=Arena%203%20Premium%20Serbia
 
 #EXTINF:-1 group-title="Basketball",21:00 - Astoria Bydgoszcz vs Dziki Warszawa
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ddfd3e1fb.m3u8&name=Polsat%20Sport%20Extra%204%20Poland
@@ -333,6 +342,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8a
 
 #EXTINF:-1 group-title="Rugby",17:05 - Exeter Chiefs vs Saracens
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F52ee6080fa.m3u8&name=Sportsnet%20World
+
+#EXTINF:-1 group-title="Rugby",17:05 - Exeter Chiefs vs Saracens
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F055555415dsky1%2Fplaylist.m3u8
 
 #EXTINF:-1 group-title="Rugby",19:05 - Racing Métro 92 vs Stade Français Paris
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
@@ -457,6 +469,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3
 #EXTINF:-1 group-title="American-football",23:05 - Las Vegas Raiders vs Tennessee Titans
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
 
+#EXTINF:-1 group-title="American-football",23:05 - Las Vegas Raiders vs Tennessee Titans
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F112ca56fg6hfert3%2Fplaylist.m3u8
+
 #EXTINF:-1 group-title="American-football",23:25 - Kansas City Chiefs vs San Francisco 49ers
 https://ondemand.st/embed/?id=m401873153
 
@@ -496,41 +511,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcc
 #EXTINF:-1 group-title="Hockey",00:00 - St. Louis Blues vs New York Rangers
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcfbbfda8f8.m3u8&name=TV10%20Sweden
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",14:39 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",14:39 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",14:39 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",14:39 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",14:39 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",14:39 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",14:39 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",14:39 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",14:39 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",14:39 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",14:39 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",14:39 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",12:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",14:39 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

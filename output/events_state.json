@@ -1,25 +1,21 @@
 {
-  "https://sportshaze.link/watch-1732-premier-league-chelsea-coventry-city-1/": {
-    "home": "Coventry City",
-    "away": "Chelsea",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1770-rugby-benetton-treviso-zebre-1/": {
-    "home": "Benetton Treviso",
-    "away": "Zebre",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1733-premier-league-nottingham-forest-manchester-united-1/": {
     "home": "Manchester United",
     "away": "Nottingham Forest",
+    "league": "Unknown",
+    "time": "",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+      }
+    ],
+    "resolved_at": "2026-12-27T17:03:46.457110+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1767-rugby-exeter-chiefs-saracens-1/": {
+    "home": "Exeter Chiefs",
+    "away": "Saracens",
     "league": "Unknown",
     "time": "",
     "servers": [],
@@ -31,15 +27,29 @@
     "away": "Arsenal",
     "league": "Unknown",
     "time": "",
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch2.html"
+      }
+    ],
+    "resolved_at": "2026-12-27T17:03:46.457140+00:00",
+    "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1758-nfl-tampa-bay-buccaneers-atlanta-falcons-1/": {
+    "home": "Atlanta Falcons",
+    "away": "Tampa Bay Buccaneers",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1767-rugby-exeter-chiefs-saracens-1/": {
-    "home": "Exeter Chiefs",
-    "away": "Saracens",
-    "league": "Rugby",
-    "time": "16:05",
+  "https://sportshaze.link/watch-1732-premier-league-chelsea-coventry-city-1/": {
+    "home": "Coventry City",
+    "away": "Chelsea",
+    "league": "Premier League",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -49,51 +59,6 @@
     "away": "Leicester Tigers",
     "league": "Rugby",
     "time": "18:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1771-rugby-edinburgh-glasgow-warriors-1/": {
-    "home": "Edinburgh",
-    "away": "Glasgow Warriors",
-    "league": "Rugby",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1772-rugby-perpignan-lyon-1/": {
-    "home": "Perpignan",
-    "away": "Lyon",
-    "league": "Rugby",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1773-rugby-vannes-la-rochelle-1/": {
-    "home": "Vannes",
-    "away": "La Rochelle",
-    "league": "Rugby",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1774-rugby-castres-olympique-bordeaux-begles-1/": {
-    "home": "Castres Olympique",
-    "away": "Bordeaux Begles",
-    "league": "Rugby",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1775-rugby-montpellier-herault-bayonne-1/": {
-    "home": "Montpellier Herault",
-    "away": "Bayonne",
-    "league": "Rugby",
-    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -143,14 +108,73 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1770-rugby-benetton-treviso-zebre-1/": {
+    "home": "Benetton Treviso",
+    "away": "Zebre",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1771-rugby-edinburgh-glasgow-warriors-1/": {
+    "home": "Edinburgh",
+    "away": "Glasgow Warriors",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1772-rugby-perpignan-lyon-1/": {
+    "home": "Perpignan",
+    "away": "Lyon",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1773-rugby-vannes-la-rochelle-1/": {
+    "home": "Vannes",
+    "away": "La Rochelle",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1774-rugby-castres-olympique-bordeaux-begles-1/": {
+    "home": "Castres Olympique",
+    "away": "Bordeaux Begles",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1775-rugby-montpellier-herault-bayonne-1/": {
+    "home": "Montpellier Herault",
+    "away": "Bayonne",
+    "league": "Rugby",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1735-basketball-oklahoma-city-thunder-houston-rockets-1/": {
     "home": "Houston Rockets",
     "away": "Oklahoma City Thunder",
     "league": "Basketball",
     "time": "21:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
+    "servers": [
+      {
+        "server": "link",
+        "url": "https://streamixsports.blogspot.com/p/ch3.html"
+      }
+    ],
+    "resolved_at": "2026-12-27T17:03:46.457160+00:00",
+    "ready_hint": true
   },
   "https://sportshaze.link/watch-1736-basketball-washington-wizards-cleveland-cavaliers-1/": {
     "home": "Cleveland Cavaliers",
@@ -346,15 +370,6 @@
     "away": "McDaniel Green Terror",
     "league": "NCAAB",
     "time": "22:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1758-nfl-tampa-bay-buccaneers-atlanta-falcons-1/": {
-    "home": "Atlanta Falcons",
-    "away": "Tampa Bay Buccaneers",
-    "league": "NFL",
-    "time": "19:00",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

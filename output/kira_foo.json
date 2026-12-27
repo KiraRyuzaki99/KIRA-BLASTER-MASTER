@@ -12,18 +12,6 @@
     "servers": []
   },
   {
-    "title": "Chelsea Coventry City",
-    "category": "Chelsea",
-    "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
-    "start_iso": "2026-12-27T14:00:00.000Z",
-    "end_iso": "2026-12-27T16:10:00.000Z",
-    "date": "Sunday, 27 December 2026",
-    "time": "16:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/chelsea-vs-coventry-city",
-    "servers": []
-  },
-  {
     "title": "Santa Clara Estrela",
     "category": "Santa Clara",
     "logo": "https://cdn.img4every1.org/team/santa-clara/logo.webp",
@@ -31,7 +19,7 @@
     "end_iso": "2026-12-27T17:40:00.000Z",
     "date": "Sunday, 27 December 2026",
     "time": "17:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/santa-clara-vs-estrela",
     "servers": []
   },
@@ -43,7 +31,7 @@
     "end_iso": "2026-12-27T18:40:00.000Z",
     "date": "Sunday, 27 December 2026",
     "time": "18:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/manchester-united-vs-nottm-forest",
     "servers": []
   },

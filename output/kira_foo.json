@@ -91,7 +91,7 @@
     "end_iso": "2026-12-27T22:10:00.000Z",
     "date": "Sunday, 27 December 2026",
     "time": "22:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/arsenal-vs-crystal-palace",
     "servers": []
   },
@@ -103,7 +103,7 @@
     "end_iso": "2026-12-27T23:05:00.000Z",
     "date": "Sunday, 27 December 2026",
     "time": "22:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/houston-rockets-vs-oklahoma-city-thunder",
     "servers": []
   },
@@ -213,6 +213,18 @@
     "time": "02:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-atlanta-hawks",
+    "servers": []
+  },
+  {
+    "title": "Denver Nuggets Indiana Pacers",
+    "category": "Denver Nuggets",
+    "logo": "https://cdn.img4every1.org/team/denver-nuggets/logo.webp",
+    "start_iso": "2026-12-28T01:00:00.000Z",
+    "end_iso": "2026-12-28T03:35:00.000Z",
+    "date": "Monday, 28 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/denver-nuggets-vs-indiana-pacers",
     "servers": []
   },
   {

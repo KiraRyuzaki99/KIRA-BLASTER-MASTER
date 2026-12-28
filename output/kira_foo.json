@@ -12,90 +12,6 @@
     "servers": []
   },
   {
-    "title": "New York Knicks Brooklyn Nets",
-    "category": "New York Knicks",
-    "logo": "https://cdn.img4every1.org/team/new-york-knicks/logo.webp",
-    "start_iso": "2026-12-27T23:00:00.000Z",
-    "end_iso": "2026-12-28T01:35:00.000Z",
-    "date": "Monday, 28 December 2026",
-    "time": "01:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/new-york-knicks-vs-brooklyn-nets",
-    "servers": []
-  },
-  {
-    "title": "Washington Wizards Cleveland Cavaliers",
-    "category": "Washington Wizards",
-    "logo": "https://cdn.img4every1.org/team/washington-wizards/logo.webp",
-    "start_iso": "2026-12-27T23:00:00.000Z",
-    "end_iso": "2026-12-28T01:35:00.000Z",
-    "date": "Monday, 28 December 2026",
-    "time": "01:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/washington-wizards-vs-cleveland-cavaliers",
-    "servers": []
-  },
-  {
-    "title": "Miami Heat Charlotte Hornets",
-    "category": "Miami Heat",
-    "logo": "https://cdn.img4every1.org/team/miami-heat/logo.webp",
-    "start_iso": "2026-12-27T23:00:00.000Z",
-    "end_iso": "2026-12-28T01:35:00.000Z",
-    "date": "Monday, 28 December 2026",
-    "time": "01:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/miami-heat-vs-charlotte-hornets",
-    "servers": []
-  },
-  {
-    "title": "Orlando Magic Milwaukee Bucks",
-    "category": "Orlando Magic",
-    "logo": "https://cdn.img4every1.org/team/orlando-magic/logo.webp",
-    "start_iso": "2026-12-27T23:00:00.000Z",
-    "end_iso": "2026-12-28T01:35:00.000Z",
-    "date": "Monday, 28 December 2026",
-    "time": "01:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/orlando-magic-vs-milwaukee-bucks",
-    "servers": []
-  },
-  {
-    "title": "Utah Jazz Sacramento Kings",
-    "category": "Utah Jazz",
-    "logo": "https://cdn.img4every1.org/team/utah-jazz/logo.webp",
-    "start_iso": "2026-12-27T23:00:00.000Z",
-    "end_iso": "2026-12-28T01:35:00.000Z",
-    "date": "Monday, 28 December 2026",
-    "time": "01:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/utah-jazz-vs-sacramento-kings",
-    "servers": []
-  },
-  {
-    "title": "Detroit Pistons Portland Trail Blazers",
-    "category": "Detroit Pistons",
-    "logo": "https://cdn.img4every1.org/team/detroit-pistons/logo.webp",
-    "start_iso": "2026-12-28T00:00:00.000Z",
-    "end_iso": "2026-12-28T02:35:00.000Z",
-    "date": "Monday, 28 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/detroit-pistons-vs-portland-trail-blazers",
-    "servers": []
-  },
-  {
-    "title": "San Antonio Spurs Atlanta Hawks",
-    "category": "San Antonio Spurs",
-    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
-    "start_iso": "2026-12-28T00:00:00.000Z",
-    "end_iso": "2026-12-28T02:35:00.000Z",
-    "date": "Monday, 28 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-atlanta-hawks",
-    "servers": []
-  },
-  {
     "title": "Denver Nuggets Indiana Pacers",
     "category": "Denver Nuggets",
     "logo": "https://cdn.img4every1.org/team/denver-nuggets/logo.webp",
@@ -115,7 +31,7 @@
     "end_iso": "2026-12-28T04:30:00.000Z",
     "date": "Monday, 28 December 2026",
     "time": "03:20",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/dallas-cowboys-vs-jacksonville-jaguars",
     "servers": []
   },
@@ -127,7 +43,7 @@
     "end_iso": "2026-12-28T04:05:00.000Z",
     "date": "Monday, 28 December 2026",
     "time": "03:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/golden-state-warriors-vs-minnesota-timberwolves",
     "servers": []
   },
@@ -139,7 +55,7 @@
     "end_iso": "2026-12-28T04:35:00.000Z",
     "date": "Monday, 28 December 2026",
     "time": "04:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/la-clippers-vs-philadelphia-76ers",
     "servers": []
   },
@@ -151,7 +67,7 @@
     "end_iso": "2026-12-28T04:35:00.000Z",
     "date": "Monday, 28 December 2026",
     "time": "04:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-memphis-grizzlies",
     "servers": []
   },

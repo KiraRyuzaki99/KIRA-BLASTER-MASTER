@@ -362,9 +362,9 @@
       "strHomeTeamBadge": "/api/img.php?p=403a072db42a8a7323716963e64459ae.png",
       "strAwayTeamBadge": "/api/img.php?p=7f4ad86ba3a7fa0b57c77798c9a0ecef.png",
       "strThumb": "/api/img.php?p=cd13f6d25c891fb674730a7a768b0664.jpg",
-      "strStatus": "P2",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "5",
+      "strProgress": "19",
       "epg_added": [
         "304",
         "s_1794962690_f8556b",
@@ -3481,9 +3481,22 @@
       "strProgress": "",
       "epg_added": [
         "95",
-        "87"
+        "87",
+        "187",
+        "s_1796499707_e08d30"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "Sportdigital Fussball",
+          "url": "https://liveon1.li/sonic/index.php?a=186985143",
+          "language": "DE",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 87,
@@ -3502,6 +3515,18 @@
           "name": "Bein Sports 3 Australia",
           "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal16_3",
           "language": "AU",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 187,
+          "name": "SportsDigital Fussball Alemania",
+          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal41",
+          "language": "DE",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -6527,6 +6552,44 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2501542",
+      "strTimestamp": "2027-01-01T12:30:00",
+      "strEvent": "Millwall vs Wolverhampton Wanderers",
+      "strSport": "Soccer",
+      "strLeague": "English League Championship",
+      "strLeagueBadge": "/api/img.php?p=d5b4338a3383eddc2041c19e95b215d6.png",
+      "strHomeTeam": "Millwall",
+      "strAwayTeam": "Wolverhampton Wanderers",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-01",
+      "strTime": "12:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=4bcdbe1c8448dad0b16965a482cec7ae.png",
+      "strAwayTeamBadge": "/api/img.php?p=a63b74c43e16b378ce26bed6c5526f14.png",
+      "strThumb": "/api/img.php?p=42a7022d24d4bc8ee98475b7a6839e6c.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "95"
+      ],
+      "streams": [
+        {
+          "tier": "owner",
+          "channel_id": 95,
+          "name": "Bein Sports 3 Australia",
+          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal16_3",
+          "language": "AU",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2501548",
       "strTimestamp": "2027-01-01T15:00:00",
       "strEvent": "Wrexham vs Bolton Wanderers",
@@ -8764,5 +8827,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 175
+  "count": 176
 }

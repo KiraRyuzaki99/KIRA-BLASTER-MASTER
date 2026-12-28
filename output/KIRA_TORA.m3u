@@ -1,23 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
+#EXTINF:-1 group-title="Football",14:30 - Al-Tai vs Al-Jeel
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8686ecb13d.m3u8&name=Server%201
+
 #EXTINF:-1 group-title="Football",16:50 - Al-Anwar vs Al-Raed
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F68873e0660.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Football",17:00 - Carlisle United vs Hartlepool United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec920ef0b2.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - Carlisle United vs Hartlepool United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fee8cab1ce0.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Football",17:00 - Sutton United vs Southend United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1bf0493f3b.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - Sutton United vs Southend United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fec6b763d93.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Football",17:00 - Woking vs Yeovil Town
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F065e43a440.m3u8&name=DAZN%20USA
 
 #EXTINF:-1 group-title="Football",17:00 - Woking vs Yeovil Town
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1de559604f.m3u8&name=Server%201
@@ -25,56 +13,17 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1d
 #EXTINF:-1 group-title="Football",17:00 - AFC Fylde vs Gateshead
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe96b595e88.m3u8&name=DAZN%20USA
 
-#EXTINF:-1 group-title="Football",17:00 - AFC Fylde vs Gateshead
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0d004609f2.m3u8&name=Server%201
-
 #EXTINF:-1 group-title="Football",17:00 - Halifax Town vs Scunthorpe United
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F08de142983.m3u8&name=DAZN%20USA
 
-#EXTINF:-1 group-title="Football",17:00 - Halifax Town vs Scunthorpe United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7085ceb3a7.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Football",17:00 - Altrincham vs Barrow
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0a9a0f051d.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - Altrincham vs Barrow
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c908445fc.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Football",17:00 - Hornchurch vs Boreham Wood
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F578f7e9951.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - Hornchurch vs Boreham Wood
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Faa34b9a933.m3u8&name=Server%201
-
 #EXTINF:-1 group-title="Football",17:00 - Tamworth vs Kidderminster Harriers
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F98916a4ffd.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - Tamworth vs Kidderminster Harriers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F94ad9141f0.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Football",17:00 - Worthing vs Aldershot Town
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1b21d946da.m3u8&name=DAZN%20USA
 
 #EXTINF:-1 group-title="Football",17:00 - Worthing vs Aldershot Town
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fefc5e30925.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",17:00 - Dagenham and Redbridge vs Maidstone United
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5f7cfad2c8.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - Weston-super-Mare vs Truro City
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F34bde6042b.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - Southport vs Chester
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8cd946ac22.m3u8&name=DAZN%20USA
-
-#EXTINF:-1 group-title="Football",17:00 - El Gouna vs Ghazl El Mahalla
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3d4513c685.m3u8&name=ON%20Sport%20Plus%20Egypt
-
-#EXTINF:-1 group-title="Football",17:00 - El Gouna vs Ghazl El Mahalla
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2ea8fc41ec.m3u8&name=Server%201
-
-#EXTINF:-1 group-title="Football",20:00 - El Qanah vs Petrojet
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3d4513c685.m3u8&name=ON%20Sport%20Plus%20Egypt
 
 #EXTINF:-1 group-title="Football",20:00 - Al Ahly vs Al Ittihad Alexandria
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F625fd7adc5.m3u8&name=ON%20Sport%201%20Egypt
@@ -169,41 +118,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26
 #EXTINF:-1 group-title="Hockey",21:00 - Minnesota Wild vs Vegas Golden Knights
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F108bc89b19.m3u8&name=Sportsnet%20Ontario
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",16:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Willow
+#EXTINF:-1 group-title="24/7-streams",16:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",16:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",16:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Fox League
+#EXTINF:-1 group-title="24/7-streams",16:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - South Park
+#EXTINF:-1 group-title="24/7-streams",16:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",16:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",16:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",16:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",16:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",15:00 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",16:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

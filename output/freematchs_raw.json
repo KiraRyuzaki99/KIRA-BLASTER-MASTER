@@ -355,16 +355,16 @@
       "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
       "strHomeTeam": "Salavat Yulaev Ufa",
       "strAwayTeam": "Metallurg Magnitogorsk",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-28",
       "strTime": "14:00:00",
       "strHomeTeamBadge": "/api/img.php?p=403a072db42a8a7323716963e64459ae.png",
       "strAwayTeamBadge": "/api/img.php?p=7f4ad86ba3a7fa0b57c77798c9a0ecef.png",
       "strThumb": "/api/img.php?p=cd13f6d25c891fb674730a7a768b0664.jpg",
-      "strStatus": "NS",
+      "strStatus": "P2",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "5",
       "epg_added": [
         "304",
         "s_1794962690_f8556b",
@@ -406,7 +406,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2526546",
@@ -656,7 +656,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2649746",
@@ -3662,7 +3662,9 @@
         "295",
         "s_1796499371_9942d0",
         "332",
-        "s_1797604959_22bc46"
+        "s_1797604959_22bc46",
+        "176",
+        "s_1795109939_dc88a5"
       ],
       "streams": [
         {
@@ -3686,6 +3688,29 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Plus IL",
+          "url": "https://liveon1.li/sonic/index.php?a=532703867",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 176,
+          "name": "5Plus Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222319",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
         },
         {
           "tier": "other",
@@ -3747,7 +3772,9 @@
       "strProgress": "",
       "epg_added": [
         "333",
-        "s_1797604983_78b0cf"
+        "s_1797604983_78b0cf",
+        "138",
+        "s_1795110083_47eef7"
       ],
       "streams": [
         {
@@ -3760,6 +3787,29 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
         },
         {
           "tier": "other",
@@ -3897,7 +3947,8 @@
       "epg_added": [
         "s_1794000282_6acf9b",
         "332",
-        "s_1797604959_22bc46"
+        "s_1797604959_22bc46",
+        "s_1795109701_2d5fbe"
       ],
       "streams": [
         {
@@ -3916,6 +3967,17 @@
           "name": "Tring Sport 1 Albania",
           "url": "https://liveon1.li/sonic/index.php?a=326851625",
           "language": "AL",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Live IL",
+          "url": "https://liveon1.li/sonic/index.php?a=925904115",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -4936,6 +4998,56 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2592120",
+      "strTimestamp": "2026-12-30T21:00:00",
+      "strEvent": "New York Islanders vs Washington Capitals",
+      "strSport": "Ice Hockey",
+      "strLeague": "NHL",
+      "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
+      "strHomeTeam": "New York Islanders",
+      "strAwayTeam": "Washington Capitals",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-30",
+      "strTime": "21:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=b2819803c61dc075ebf3cbb7df49bdd7.png",
+      "strAwayTeamBadge": "/api/img.php?p=ecf978bbeaaab3cc882e8b0bc28a8b90.png",
+      "strThumb": "/api/img.php?p=52aaa52838f2956bdacc185d95d6cacc.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2624924",
       "strTimestamp": "2026-12-30T00:00:00",
       "strEvent": "Hamilton Hammers vs Utica Comets",
@@ -5040,9 +5152,33 @@
       "strProgress": "",
       "epg_added": [
         "178",
-        "181"
+        "181",
+        "s_1795107830_25d8e0",
+        "s_1795108897_96dfbc"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "Sport 5 IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Sport IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 178,
@@ -5091,7 +5227,8 @@
       "strProgress": "",
       "epg_added": [
         "89",
-        "s_1797523951_5ba1d3"
+        "s_1797523951_5ba1d3",
+        "s_1795109701_2d5fbe"
       ],
       "streams": [
         {
@@ -5099,6 +5236,17 @@
           "name": "ESPN 2 Brasil",
           "url": "https://liveon1.li/sonic/index.php?a=448648869",
           "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Live IL",
+          "url": "https://liveon1.li/sonic/index.php?a=925904115",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -5116,6 +5264,55 @@
           "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2602130",
+      "strTimestamp": "2026-12-31T03:00:00",
+      "strEvent": "Golden State Warriors vs Houston Rockets",
+      "strSport": "Basketball",
+      "strLeague": "NBA",
+      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
+      "strHomeTeam": "Golden State Warriors",
+      "strAwayTeam": "Houston Rockets",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-31",
+      "strTime": "03:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=d2f9740b66c186ad85694ef99c0a87a2.png",
+      "strAwayTeamBadge": "/api/img.php?p=bee392b588a2480e0b38185ac04b161d.png",
+      "strThumb": "/api/img.php?p=a8cea8d97acfb59706ff3e2d745502c1.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1795107830_25d8e0",
+        "s_1795108897_96dfbc"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "Sport 5 IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Sport IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -5191,6 +5388,43 @@
           "owner_display_name": "Antena",
           "owner_rank": 1,
           "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2653263",
+      "strTimestamp": "2026-12-31T17:00:00",
+      "strEvent": "Nebraska vs Florida",
+      "strSport": "American Football",
+      "strLeague": "NCAA Division 1 Football",
+      "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
+      "strHomeTeam": "Nebraska",
+      "strAwayTeam": "Florida",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-31",
+      "strTime": "17:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=c19d20f23597bcfb7e086589a8c2aaf7.png",
+      "strAwayTeamBadge": "/api/img.php?p=69c86b4b99dcb0dc8694b3e2e27e4dbf.png",
+      "strThumb": "",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1797523951_5ba1d3"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN 2 Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=448648869",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -5982,6 +6216,56 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2592122",
+      "strTimestamp": "2026-12-31T00:30:00",
+      "strEvent": "Boston Bruins vs Edmonton Oilers",
+      "strSport": "Ice Hockey",
+      "strLeague": "NHL",
+      "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
+      "strHomeTeam": "Boston Bruins",
+      "strAwayTeam": "Edmonton Oilers",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-31",
+      "strTime": "00:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=a01f9a8a82a8d66584f2ee5cb3871661.png",
+      "strAwayTeamBadge": "/api/img.php?p=0b177dc0abbbfcfaf60211adce63eda9.png",
+      "strThumb": "/api/img.php?p=5d459043a6bfe0ed090953a4250ed72b.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2592127",
       "strTimestamp": "2026-12-31T19:00:00",
       "strEvent": "Ottawa Senators vs Pittsburgh Penguins",
@@ -6053,6 +6337,43 @@
           "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2592130",
+      "strTimestamp": "2026-12-31T23:00:00",
+      "strEvent": "Utah Mammoth vs Colorado Avalanche",
+      "strSport": "Ice Hockey",
+      "strLeague": "NHL",
+      "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
+      "strHomeTeam": "Utah Mammoth",
+      "strAwayTeam": "Colorado Avalanche",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-31",
+      "strTime": "23:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=eeb7590be231c44781c04b10e5145d4d.png",
+      "strAwayTeamBadge": "/api/img.php?p=3405cc8495a85dd6208e797d0c9f6dfd.png",
+      "strThumb": "/api/img.php?p=0cc2e0fdd6dcb4fa011fb10d4ee9502f.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1797523951_5ba1d3"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN 2 Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=448648869",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -7690,43 +8011,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1798367266_5bf6399b",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Dia 2 - Sesion 1",
-      "strLeague": "Taom Pro Cup",
-      "strSport": "Snooker",
-      "dateEvent": "2026-12-28",
-      "strTime": "11:00:00",
-      "strTimestamp": "2026-12-28T11:00:00",
-      "strEndTimestamp": "2026-12-28T14:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 134,
-          "name": "TNT Sports 3 UK",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal19_3",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798367293_018cab35",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -8480,5 +8764,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 171
+  "count": 175
 }

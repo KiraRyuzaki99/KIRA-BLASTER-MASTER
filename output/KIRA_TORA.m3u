@@ -1,71 +1,314 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="American-football",20:00 - NFL RedZone
-https://ondemand.st/embed/?id=mm-nfl-redzone-34268
+#EXTINF:-1 group-title="American-football",03:20 - Dallas Cowboys vs Jacksonville Jaguars
+https://ondemand.st/embed/?id=m401873154
 
-#EXTINF:-1 group-title="American-football",20:00 - NFL RedZone
-https://ondemand.st/embed/?id=nfl-redzone-34268_540p
+#EXTINF:-1 group-title="American-football",03:20 - Dallas Cowboys vs Jacksonville Jaguars
+https://ondemand.st/embed/?id=nfl%2F2026-12-27%2Fjax-dal_540p
 
-#EXTINF:-1 group-title="American-football",23:05 - Las Vegas Raiders vs Tennessee Titans
-https://ondemand.st/embed/?id=m401873152
+#EXTINF:-1 group-title="American-football",03:20 - Dallas Cowboys vs Jacksonville Jaguars
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F055a9dce8e.m3u8&name=NBCNY%20USA
 
-#EXTINF:-1 group-title="American-football",23:05 - Las Vegas Raiders vs Tennessee Titans
-https://ondemand.st/embed/?id=nfl%2F2026-12-27%2Ften-lv_540p
-
-#EXTINF:-1 group-title="American-football",23:05 - Las Vegas Raiders vs Tennessee Titans
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3
-
-#EXTINF:-1 group-title="American-football",23:05 - Las Vegas Raiders vs Tennessee Titans
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
-
-#EXTINF:-1 group-title="American-football",23:05 - Las Vegas Raiders vs Tennessee Titans
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F112ca56fg6hfert3%2Fplaylist.m3u8
-
-#EXTINF:-1 group-title="American-football",23:25 - Kansas City Chiefs vs San Francisco 49ers
-https://ondemand.st/embed/?id=m401873153
-
-#EXTINF:-1 group-title="American-football",23:25 - Kansas City Chiefs vs San Francisco 49ers
-https://ondemand.st/embed/?id=nfl%2F2026-12-27%2Fsf-kc_540p
-
-#EXTINF:-1 group-title="American-football",23:25 - Kansas City Chiefs vs San Francisco 49ers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe7b03edc0b.m3u8&name=CBSNY%20USA
-
-#EXTINF:-1 group-title="American-football",23:25 - Kansas City Chiefs vs San Francisco 49ers
+#EXTINF:-1 group-title="American-football",03:20 - Dallas Cowboys vs Jacksonville Jaguars
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F472c235c30.m3u8&name=Sky%20Sports%20NFL%20UK
 
-#EXTINF:-1 group-title="American-football",23:25 - Kansas City Chiefs vs San Francisco 49ers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F99fdf2a841.m3u8&name=Fox%20Sports%202%20Argentina
+#EXTINF:-1 group-title="American-football",03:20 - Dallas Cowboys vs Jacksonville Jaguars
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd187434677.m3u8&name=NBC%20UNIVERSO
 
-#EXTINF:-1 group-title="Rugby",22:05 - Stade Toulousain vs RC Toulonnais
+#EXTINF:-1 group-title="American-football",00:00 - Arizona Wildcats vs Duke Blue Devils
+https://ondemand.st/embed/?id=m401915453
+
+#EXTINF:-1 group-title="American-football",00:00 - Arizona Wildcats vs Duke Blue Devils
+https://ondemand.st/embed/?id=cfb%2F2026-12-28%2Fduke-ariz_540p
+
+#EXTINF:-1 group-title="Hockey",01:00 - Columbus Blue Jackets vs Edmonton Oilers
+https://ondemand.st/embed/?id=m401893006
+
+#EXTINF:-1 group-title="Hockey",01:00 - Columbus Blue Jackets vs Edmonton Oilers
+https://ondemand.st/embed/?id=nhl%2F2026-12-27%2Fedm-cbj_540p
+
+#EXTINF:-1 group-title="Hockey",01:00 - Columbus Blue Jackets vs Edmonton Oilers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F108bc89b19.m3u8&name=Sportsnet%20Ontario
+
+#EXTINF:-1 group-title="Hockey",01:00 - Columbus Blue Jackets vs Edmonton Oilers
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
 
-#EXTINF:-1 group-title="Rugby",22:05 - Stade Toulousain vs RC Toulonnais
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb063260f69.m3u8&name=Canal%2B%20France
+#EXTINF:-1 group-title="Hockey",02:00 - Montreal Canadiens vs Dallas Stars
+https://ondemand.st/embed/?id=m401893008
 
-#EXTINF:-1 group-title="Basketball",22:30 - Houston Rockets vs Oklahoma City Thunder
-https://ondemand.st/embed/?id=m401910195
+#EXTINF:-1 group-title="Hockey",02:00 - Montreal Canadiens vs Dallas Stars
+https://ondemand.st/embed/?id=nhl%2F2026-12-27%2Fdal-mtl_540p
 
-#EXTINF:-1 group-title="Basketball",22:30 - Houston Rockets vs Oklahoma City Thunder
-https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fokc-hou_540p
+#EXTINF:-1 group-title="Hockey",02:00 - Montreal Canadiens vs Dallas Stars
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd25f2e314a.m3u8&name=TSN2
 
-#EXTINF:-1 group-title="Basketball",22:30 - Houston Rockets vs Oklahoma City Thunder
-https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fokc-hou%2Faway_540p
+#EXTINF:-1 group-title="Hockey",02:00 - Montreal Canadiens vs Dallas Stars
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc4cba76d60.m3u8&name=NHL%20Gamecenter
 
-#EXTINF:-1 group-title="Basketball",22:30 - Houston Rockets vs Oklahoma City Thunder
+#EXTINF:-1 group-title="Hockey",02:00 - New Jersey Devils vs Boston Bruins
+https://ondemand.st/embed/?id=m401893009
+
+#EXTINF:-1 group-title="Hockey",02:00 - New Jersey Devils vs Boston Bruins
+https://ondemand.st/embed/?id=nhl%2F2026-12-27%2Fbos-nj_540p
+
+#EXTINF:-1 group-title="Hockey",02:00 - New Jersey Devils vs Boston Bruins
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7891d3533f.m3u8&name=NESN%20USA
+
+#EXTINF:-1 group-title="Hockey",02:00 - New Jersey Devils vs Boston Bruins
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7ec69e034e.m3u8&name=V%20Sport%20Xtra
+
+#EXTINF:-1 group-title="Hockey",02:00 - New York Islanders vs Ottawa Senators
+https://ondemand.st/embed/?id=m401893010
+
+#EXTINF:-1 group-title="Hockey",02:00 - New York Islanders vs Ottawa Senators
+https://ondemand.st/embed/?id=nhl%2F2026-12-27%2Fott-nyi_540p
+
+#EXTINF:-1 group-title="Hockey",02:00 - New York Islanders vs Ottawa Senators
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=V%20Sport%201
+
+#EXTINF:-1 group-title="Hockey",02:00 - New York Islanders vs Ottawa Senators
+https://ondemand.st/player/shaka/?mpd=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fzbc6muqib6%2Fout%2Fv1%2Ff5774813052f4d5499e7611d0db33b2f%2Fcenc.mpd&keys=385ceb9714b75e0cef61254f80b31002%3A18dce92a2891fee68d21ede5173230f8
+
+#EXTINF:-1 group-title="Hockey",03:00 - Anaheim Ducks vs Colorado Avalanche
+https://ondemand.st/embed/?id=m401893011
+
+#EXTINF:-1 group-title="Hockey",03:00 - Anaheim Ducks vs Colorado Avalanche
+https://ondemand.st/embed/?id=nhl%2F2026-12-27%2Fcol-ana_540p
+
+#EXTINF:-1 group-title="Hockey",03:00 - Anaheim Ducks vs Colorado Avalanche
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc9c6bd3019.m3u8&name=Sportsnet%20360
+
+#EXTINF:-1 group-title="Hockey",03:00 - Anaheim Ducks vs Colorado Avalanche
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F108bc89b19.m3u8&name=Sportsnet%20Ontario
+
+#EXTINF:-1 group-title="Basketball",01:00 - Cleveland Cavaliers vs Washington Wizards
+https://ondemand.st/embed/?id=m401910196
+
+#EXTINF:-1 group-title="Basketball",01:00 - Cleveland Cavaliers vs Washington Wizards
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fwsh-cle_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - Cleveland Cavaliers vs Washington Wizards
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fwsh-cle%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - Cleveland Cavaliers vs Washington Wizards
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8853be9c63.m3u8&name=Monumental%20Sports%20Network
+
+#EXTINF:-1 group-title="Basketball",01:00 - Cleveland Cavaliers vs Washington Wizards
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3d4513c685.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",01:00 - Miami Heat vs Charlotte Hornets
+https://ondemand.st/embed/?id=m401910197
+
+#EXTINF:-1 group-title="Basketball",01:00 - Miami Heat vs Charlotte Hornets
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fcha-mia_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - Miami Heat vs Charlotte Hornets
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fcha-mia%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - Miami Heat vs Charlotte Hornets
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F36d51eda59.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",01:00 - Miami Heat vs Charlotte Hornets
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F97879993a2.m3u8&name=beIN%20SPORTS%20English%201
+
+#EXTINF:-1 group-title="Basketball",01:00 - New York Knicks vs Brooklyn Nets
+https://ondemand.st/embed/?id=m401910198
+
+#EXTINF:-1 group-title="Basketball",01:00 - New York Knicks vs Brooklyn Nets
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fbkn-ny_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - New York Knicks vs Brooklyn Nets
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fbkn-ny%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - New York Knicks vs Brooklyn Nets
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
 
-#EXTINF:-1 group-title="Basketball",22:30 - Houston Rockets vs Oklahoma City Thunder
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F575d140b55.m3u8&name=Space%20City%20Home%20Network
+#EXTINF:-1 group-title="Basketball",01:00 - New York Knicks vs Brooklyn Nets
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5a658bd5ec.m3u8&name=YES%20USA
 
-#EXTINF:-1 group-title="Hockey",00:00 - St. Louis Blues vs New York Rangers
-https://ondemand.st/embed/?id=m401893007
+#EXTINF:-1 group-title="Basketball",01:00 - Orlando Magic vs Milwaukee Bucks
+https://ondemand.st/embed/?id=m401910199
 
-#EXTINF:-1 group-title="Hockey",00:00 - St. Louis Blues vs New York Rangers
-https://ondemand.st/embed/?id=nhl%2F2026-12-27%2Fnyr-stl_540p
+#EXTINF:-1 group-title="Basketball",01:00 - Orlando Magic vs Milwaukee Bucks
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmil-orl_540p
 
-#EXTINF:-1 group-title="Hockey",00:00 - St. Louis Blues vs New York Rangers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcc47ece79e.m3u8&name=NHL%20Gamecenter
+#EXTINF:-1 group-title="Basketball",01:00 - Orlando Magic vs Milwaukee Bucks
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmil-orl%2Faway_540p
 
-#EXTINF:-1 group-title="Hockey",00:00 - St. Louis Blues vs New York Rangers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcfbbfda8f8.m3u8&name=TV10%20Sweden
+#EXTINF:-1 group-title="Basketball",01:00 - Orlando Magic vs Milwaukee Bucks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fee8cab1ce0.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Basketball",01:00 - Orlando Magic vs Milwaukee Bucks
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmil-orl%2Faway
+
+#EXTINF:-1 group-title="Basketball",01:00 - Sacramento Kings vs Utah Jazz
+https://ondemand.st/embed/?id=m401910200
+
+#EXTINF:-1 group-title="Basketball",01:00 - Sacramento Kings vs Utah Jazz
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Futah-sac_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - Sacramento Kings vs Utah Jazz
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Futah-sac%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",01:00 - Sacramento Kings vs Utah Jazz
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F351b9e9a45.m3u8&name=NBCS%20California
+
+#EXTINF:-1 group-title="Basketball",01:00 - Sacramento Kings vs Utah Jazz
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb50d6e58d4.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",02:00 - Detroit Pistons vs Portland Trail Blazers
+https://ondemand.st/embed/?id=m401910201
+
+#EXTINF:-1 group-title="Basketball",02:00 - Detroit Pistons vs Portland Trail Blazers
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fpor-det_540p
+
+#EXTINF:-1 group-title="Basketball",02:00 - Detroit Pistons vs Portland Trail Blazers
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fpor-det%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",02:00 - Detroit Pistons vs Portland Trail Blazers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd2f0830880.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",02:00 - Detroit Pistons vs Portland Trail Blazers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbb2138291b.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Basketball",02:00 - San Antonio Spurs vs Atlanta Hawks
+https://ondemand.st/embed/?id=m401910202
+
+#EXTINF:-1 group-title="Basketball",02:00 - San Antonio Spurs vs Atlanta Hawks
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fatl-sa_540p
+
+#EXTINF:-1 group-title="Basketball",02:00 - San Antonio Spurs vs Atlanta Hawks
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fatl-sa%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",02:00 - San Antonio Spurs vs Atlanta Hawks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F09ac381bfd.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",02:00 - San Antonio Spurs vs Atlanta Hawks
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e1f6867a7.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Basketball",03:00 - Denver Nuggets vs Indiana Pacers
+https://ondemand.st/embed/?id=m401910203
+
+#EXTINF:-1 group-title="Basketball",03:00 - Denver Nuggets vs Indiana Pacers
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Find-den_540p
+
+#EXTINF:-1 group-title="Basketball",03:00 - Denver Nuggets vs Indiana Pacers
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Find-den%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",03:00 - Denver Nuggets vs Indiana Pacers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4d6dffafb2.m3u8&name=Altitude%20USA
+
+#EXTINF:-1 group-title="Basketball",03:00 - Denver Nuggets vs Indiana Pacers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa27df851ef.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",03:30 - Golden State Warriors vs Minnesota Timberwolves
+https://ondemand.st/embed/?id=m401910204
+
+#EXTINF:-1 group-title="Basketball",03:30 - Golden State Warriors vs Minnesota Timberwolves
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmin-gs_540p
+
+#EXTINF:-1 group-title="Basketball",03:30 - Golden State Warriors vs Minnesota Timberwolves
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmin-gs%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",03:30 - Golden State Warriors vs Minnesota Timberwolves
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff00beb2c93.m3u8&name=NBCS%20Bay%20Area
+
+#EXTINF:-1 group-title="Basketball",03:30 - Golden State Warriors vs Minnesota Timberwolves
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
+
+#EXTINF:-1 group-title="Basketball",04:00 - LA Clippers vs Philadelphia 76ers
+https://ondemand.st/embed/?id=m401910205
+
+#EXTINF:-1 group-title="Basketball",04:00 - LA Clippers vs Philadelphia 76ers
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fphi-lac_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - LA Clippers vs Philadelphia 76ers
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fphi-lac%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - LA Clippers vs Philadelphia 76ers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F32ff1a6fd2.m3u8&name=NBCS%20Philadelphia
+
+#EXTINF:-1 group-title="Basketball",04:00 - LA Clippers vs Philadelphia 76ers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8d81ac280f.m3u8&name=NBA%20League%20Pass
+
+#EXTINF:-1 group-title="Basketball",04:00 - Los Angeles Lakers vs Memphis Grizzlies
+https://ondemand.st/embed/?id=m401910206
+
+#EXTINF:-1 group-title="Basketball",04:00 - Los Angeles Lakers vs Memphis Grizzlies
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmem-lal_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - Los Angeles Lakers vs Memphis Grizzlies
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmem-lal%2Fhome_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - Los Angeles Lakers vs Memphis Grizzlies
+https://ondemand.st/embed/?id=nba%2F2026-12-27%2Fmem-lal%2Faway_540p
+
+#EXTINF:-1 group-title="Basketball",04:00 - Los Angeles Lakers vs Memphis Grizzlies
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60f7152988.m3u8&name=Spectrum%20SportsNet%20USA
+
+#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Round 3 Day 2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3534236bb.m3u8&name=Sky%20Sports%20F1%20UK
+
+#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Round 3 Day 2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4a2c801ab2.m3u8&name=Sky%20Sports%20Main%20Event
+
+#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Round 3 Day 2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F041e6ad260.m3u8&name=Sport1%20DE
+
+#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Round 3 Day 2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F055555415dsky1%2Fplaylist.m3u8
+
+#EXTINF:-1 group-title="Football",20:00 - Maritimo vs Braga
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
+
+#EXTINF:-1 group-title="Football",20:45 - Gil Vicente vs Arouca
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
+
+#EXTINF:-1 group-title="Football",20:45 - Gil Vicente vs Arouca
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F22pt95445314st3%2Fplaylist.m3u8
+
+#EXTINF:-1 group-title="Football",22:45 - FC Porto vs C.D. Nacional
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
+
+#EXTINF:-1 group-title="Football",22:45 - FC Porto vs C.D. Nacional
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F93us55936bein1%2Fplaylist.m3u8
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - NFL Network
+https://ondemand.st/embed/?id=247-nfl-network
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - NFL Network
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Fox Footy
+https://ondemand.st/embed/?id=247-247-fox-footy
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Willow
+https://ondemand.st/embed/?id=247-247-willow
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Fox Cricket
+https://ondemand.st/embed/?id=247-247-fox-cricket
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - NHL Network
+https://ondemand.st/embed/?id=247-nhl-network-29780
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Fox League
+https://ondemand.st/embed/?id=247-247-fox-league
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - South Park
+https://ondemand.st/embed/?id=247-247-south-park
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Family Guy
+https://ondemand.st/embed/?id=247-247-family-guy
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - The Simpsons
+https://ondemand.st/embed/?id=247-247-the-simpsons
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Rally TV
+https://ondemand.st/embed/?id=247-rally-tv
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Tennis Channel
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
+
+#EXTINF:-1 group-title="24/7-streams",02:59 - Sky Sports Golf
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

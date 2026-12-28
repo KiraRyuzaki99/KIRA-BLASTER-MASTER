@@ -62,16 +62,16 @@
       "strLeagueBadge": "/api/img.php?p=7cb61fb41f31551252972858de84a6c4.png",
       "strHomeTeam": "Porto",
       "strAwayTeam": "Nacional de Madeira",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-28",
       "strTime": "20:45:00",
       "strHomeTeamBadge": "/api/img.php?p=e5a59e6a83139821d0cca0ce818ec000.png",
       "strAwayTeamBadge": "/api/img.php?p=cd87c54f7ef7c27708d5bae6c6ca1fe6.png",
       "strThumb": "/api/img.php?p=273d2e463a859a36e987353662225590.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "12",
       "api_time_prev": "2026-12-27T16:00:00",
       "streams": [
         {
@@ -155,95 +155,6 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2514071",
-      "strTimestamp": "2026-12-28T18:00:00",
-      "strEvent": "Marítimo vs Braga",
-      "strSport": "Soccer",
-      "strLeague": "Portuguese Primeira Liga",
-      "strLeagueBadge": "/api/img.php?p=7cb61fb41f31551252972858de84a6c4.png",
-      "strHomeTeam": "Marítimo",
-      "strAwayTeam": "Braga",
-      "intHomeScore": "0",
-      "intAwayScore": "0",
-      "dateEvent": "2026-12-28",
-      "strTime": "18:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=8c1cf6cf58ee01e04056d20e6f1afb83.png",
-      "strAwayTeamBadge": "/api/img.php?p=81f73f320d539bf3bdd95528508a871a.png",
-      "strThumb": "/api/img.php?p=cf593f0184bde4b56bf45c74c38c577c.jpg",
-      "strStatus": "HT",
-      "featured": false,
-      "strProgress": "45",
-      "api_time_prev": "2026-12-27T16:00:00",
-      "epg_added": [
-        "187",
-        "308",
-        "s_1796499707_e08d30",
-        "s_1797523889_d98b4f",
-        "291",
-        "s_1794961642_e5dfe5"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "Sportdigital Fussball",
-          "url": "https://liveon1.li/sonic/index.php?a=186985143",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Match Futbol 3",
-          "url": "https://liveon1.li/sonic/index.php?a=502820007",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 187,
-          "name": "SportsDigital Fussball Alemania",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal41",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 291,
-          "name": "Match Futbol 3 Russia",
-          "url": "https://asiria.is/match3.php",
-          "language": "RU",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -289,16 +200,16 @@
       "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
       "strHomeTeam": "Minnesota Wild",
       "strAwayTeam": "Vegas Golden Knights",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "3",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-28",
       "strTime": "19:00:00",
       "strHomeTeamBadge": "/api/img.php?p=7e5adf2e3268ed8e1b36bf9715f2b1a0.png",
       "strAwayTeamBadge": "/api/img.php?p=3070abfd484913e4946d0e7ba1170b31.png",
       "strThumb": "/api/img.php?p=be3ab57659782e9497f5a1889b0b68a3.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "19",
       "epg_added": [
         "100"
       ],
@@ -380,7 +291,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2553421",
@@ -391,14 +302,14 @@
       "strLeagueBadge": "/api/img.php?p=4ff186df218c9d49c717149c90a2c466.png",
       "strHomeTeam": "Harlequins",
       "strAwayTeam": "Northampton Saints",
-      "intHomeScore": "21",
-      "intAwayScore": "28",
+      "intHomeScore": "35",
+      "intAwayScore": "40",
       "dateEvent": "2026-12-28",
       "strTime": "17:00:00",
       "strHomeTeamBadge": "/api/img.php?p=5afa0baeaa53f1ae38467fd9e72fd313.png",
       "strAwayTeamBadge": "/api/img.php?p=b3445544ec31605334663667b788660e.png",
       "strThumb": "/api/img.php?p=5ccd455d40881a4e760add5245e8a8e2.jpg",
-      "strStatus": "2H",
+      "strStatus": "FT",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -431,7 +342,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "live"
+      "eventState": "finished"
     },
     {
       "idEvent": "2649746",
@@ -442,14 +353,14 @@
       "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
       "strHomeTeam": "Virginia Tech",
       "strAwayTeam": "Army",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "12",
+      "intAwayScore": "27",
       "dateEvent": "2026-12-28",
       "strTime": "19:00:00",
       "strHomeTeamBadge": "/api/img.php?p=071d5f4f6e628925f1b46d65445973bd.png",
       "strAwayTeamBadge": "/api/img.php?p=0d1543444602fdc57385e150f71aa093.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "HT",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -554,7 +465,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2493658",
@@ -4857,6 +4768,56 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2540158",
+      "strTimestamp": "2026-12-31T08:00:00",
+      "strEvent": "Central Coast Mariners vs Melbourne City",
+      "strSport": "Soccer",
+      "strLeague": "Australian A-League",
+      "strLeagueBadge": "/api/img.php?p=2050a03078390ccadcfffbd96e979bfe.png",
+      "strHomeTeam": "Central Coast Mariners",
+      "strAwayTeam": "Melbourne City",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-31",
+      "strTime": "08:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=455635bad3358c983d1acfc476346a73.png",
+      "strAwayTeamBadge": "/api/img.php?p=634d9353b90ef8dbb5adf9060c5d8304.png",
+      "strThumb": "/api/img.php?p=20f9b75eb4bf9ddd66a2739c2bc67a8c.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "187",
+        "s_1796499707_e08d30"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "Sportdigital Fussball",
+          "url": "https://liveon1.li/sonic/index.php?a=186985143",
+          "language": "DE",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 187,
+          "name": "SportsDigital Fussball Alemania",
+          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal41",
+          "language": "DE",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2602125",
       "strTimestamp": "2026-12-31T00:00:00",
       "strEvent": "Detroit Pistons vs New Orleans Pelicans",
@@ -6302,6 +6263,43 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2501542",
+      "strTimestamp": "2027-01-01T12:30:00",
+      "strEvent": "Millwall vs Wolverhampton Wanderers",
+      "strSport": "Soccer",
+      "strLeague": "English League Championship",
+      "strLeagueBadge": "/api/img.php?p=d5b4338a3383eddc2041c19e95b215d6.png",
+      "strHomeTeam": "Millwall",
+      "strAwayTeam": "Wolverhampton Wanderers",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-01",
+      "strTime": "12:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=4bcdbe1c8448dad0b16965a482cec7ae.png",
+      "strAwayTeamBadge": "/api/img.php?p=a63b74c43e16b378ce26bed6c5526f14.png",
+      "strThumb": "/api/img.php?p=42a7022d24d4bc8ee98475b7a6839e6c.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1794943295_b35a56"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "TVP Sport",
+          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
+          "language": "PL",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2501548",
       "strTimestamp": "2027-01-01T15:00:00",
       "strEvent": "Wrexham vs Bolton Wanderers",
@@ -6321,9 +6319,21 @@
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "95"
+        "95",
+        "s_1794943295_b35a56"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "TVP Sport",
+          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
+          "language": "PL",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 95,
@@ -8218,55 +8228,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1798453762_b170180a",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "CV Guaguas vs. CV Manacor",
-      "strLeague": "Supercopa de España",
-      "strSport": "Volleyball",
-      "dateEvent": "2026-12-28",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-12-28T18:00:00",
-      "strEndTimestamp": "2026-12-28T20:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 140,
-          "name": "Teledeporte ES (Geo España)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal3_2_2",
-          "language": "ES",
-          "geo_note": "España",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 141,
-          "name": "Teledeporte España",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal3_2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798456523_25554204",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -8559,44 +8520,7 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "m_1798460824_f80e8ce5",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Luneburg vs Haching Munchen",
-      "strLeague": "Germany - 1. Bundesliga",
-      "strSport": "Volleyball",
-      "dateEvent": "2026-12-28",
-      "strTime": "18:00:00",
-      "strTimestamp": "2026-12-28T18:00:00",
-      "strEndTimestamp": "2026-12-28T20:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 96,
-          "name": "SportKlub 1 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal2_3",
-          "language": "HR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
     }
   ],
-  "count": 172
+  "count": 171
 }

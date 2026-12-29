@@ -17,29 +17,20 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1785-ncaab-duke-blue-devils-arizona-wildcats-1/": {
-    "home": "Arizona Wildcats",
-    "away": "Duke Blue Devils",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1787-hockey-detroit-red-wings-buffalo-sabres-1/": {
-    "home": "Buffalo Sabres",
-    "away": "Detroit Red Wings",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1782-basketball-golden-state-warriors-phoenix-suns-1/": {
     "home": "Phoenix Suns",
     "away": "Golden State Warriors",
-    "league": "Basketball",
-    "time": "03:00",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1792-hockey-los-angeles-kings-vancouver-canucks-1/": {
+    "home": "Vancouver Canucks",
+    "away": "Los Angeles Kings",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -53,10 +44,19 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1784-ncaab-army-black-knights-virginia-tech-hokies-1/": {
-    "home": "Virginia Tech Hokies",
-    "away": "Army Black Knights",
-    "league": "CFB",
+  "https://sportshaze.link/watch-1786-hockey-vegas-golden-knights-minnesota-wild-1/": {
+    "home": "Minnesota Wild",
+    "away": "Vegas Golden Knights",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1787-hockey-detroit-red-wings-buffalo-sabres-1/": {
+    "home": "Buffalo Sabres",
+    "away": "Detroit Red Wings",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -98,19 +98,10 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1792-hockey-los-angeles-kings-vancouver-canucks-1/": {
-    "home": "Vancouver Canucks",
-    "away": "Los Angeles Kings",
-    "league": "Hockey",
-    "time": "03:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1786-hockey-vegas-golden-knights-minnesota-wild-1/": {
-    "home": "Minnesota Wild",
-    "away": "Vegas Golden Knights",
-    "league": "Hockey",
+  "https://sportshaze.link/watch-1797-ncaab-incarnate-word-cardinals-arizona-wildcats-1/": {
+    "home": "Arizona Wildcats",
+    "away": "Incarnate Word Cardinals",
+    "league": "NCAAB",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -152,20 +143,29 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1797-ncaab-incarnate-word-cardinals-arizona-wildcats-1/": {
-    "home": "Arizona Wildcats",
-    "away": "Incarnate Word Cardinals",
-    "league": "NCAAB",
-    "time": "03:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1798-nfl-new-york-giants-detroit-lions-1/": {
     "home": "Detroit Lions",
     "away": "New York Giants",
     "league": "NFL",
-    "time": "02:15",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1784-ncaab-army-black-knights-virginia-tech-hokies-1/": {
+    "home": "Virginia Tech Hokies",
+    "away": "Army Black Knights",
+    "league": "CFB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1785-ncaab-duke-blue-devils-arizona-wildcats-1/": {
+    "home": "Arizona Wildcats",
+    "away": "Duke Blue Devils",
+    "league": "CFB",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

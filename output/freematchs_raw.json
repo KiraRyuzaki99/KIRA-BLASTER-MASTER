@@ -1889,16 +1889,16 @@
       "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
       "strHomeTeam": "Barys Nur-Sultan",
       "strAwayTeam": "Dynamo Moscow",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "1",
       "dateEvent": "2026-12-29",
       "strTime": "14:00:00",
       "strHomeTeamBadge": "/api/img.php?p=b28b5bcb5b117a9e471ef150a463b5c0.png",
       "strAwayTeamBadge": "/api/img.php?p=16ad2c3842217df00f34cf5806f1464b.png",
       "strThumb": "/api/img.php?p=32e6b31fcd07b78f586c6124d57e160a.jpg",
-      "strStatus": "NS",
+      "strStatus": "P2",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "3",
       "epg_added": [
         "303",
         "s_1794962738_aa615d"
@@ -1928,7 +1928,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2506984",
@@ -1939,16 +1939,16 @@
       "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
       "strHomeTeam": "Avangard Omsk",
       "strAwayTeam": "Neftekhimik Nizhnekamsk",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "2",
+      "intAwayScore": "0",
       "dateEvent": "2026-12-29",
       "strTime": "13:30:00",
       "strHomeTeamBadge": "/api/img.php?p=78eb0be5fb9d65d6f5353e55e7151089.png",
       "strAwayTeamBadge": "/api/img.php?p=b60fa7f9ea5d2371bae19cd4ba343285.png",
       "strThumb": "/api/img.php?p=9ca6a93cf3f61b16ff3c980c97033a48.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "epg_added": [
         "304",
         "s_1794962690_f8556b",
@@ -1990,7 +1990,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2516215",
@@ -6177,6 +6177,56 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2592126",
+      "strTimestamp": "2026-12-31T19:00:00",
+      "strEvent": "Detroit Red Wings vs Carolina Hurricanes",
+      "strSport": "Ice Hockey",
+      "strLeague": "NHL",
+      "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
+      "strHomeTeam": "Detroit Red Wings",
+      "strAwayTeam": "Carolina Hurricanes",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2026-12-31",
+      "strTime": "19:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=231a0b9a3bffcb5d38ffd5434da6cb3a.png",
+      "strAwayTeamBadge": "/api/img.php?p=c67c707d49bf8184b2d33041c5023c1e.png",
+      "strThumb": "/api/img.php?p=acf500b8f843c6be90bef42e8360ed16.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2592127",
       "strTimestamp": "2026-12-31T19:00:00",
       "strEvent": "Ottawa Senators vs Pittsburgh Penguins",
@@ -6384,9 +6434,21 @@
         "89",
         "118",
         "322",
-        "324"
+        "324",
+        "s_1797523889_d98b4f"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 89,
@@ -6497,9 +6559,21 @@
       "strProgress": "",
       "epg_added": [
         "95",
-        "324"
+        "324",
+        "s_1797523889_d98b4f"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 95,
@@ -6585,7 +6659,8 @@
       "strProgress": "",
       "epg_added": [
         "95",
-        "s_1794943295_b35a56"
+        "s_1794943295_b35a56",
+        "s_1797524183_235730"
       ],
       "streams": [
         {
@@ -6593,6 +6668,17 @@
           "name": "TVP Sport",
           "url": "https://liveon1.li/sonic/index.php?a=1793084267",
           "language": "PL",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "Nova Sport 3",
+          "url": "https://liveon1.li/sonic/index.php?a=258842203",
+          "language": "CZ",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -6610,6 +6696,55 @@
           "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2602139",
+      "strTimestamp": "2027-01-01T02:00:00",
+      "strEvent": "Phoenix Suns vs New York Knicks",
+      "strSport": "Basketball",
+      "strLeague": "NBA",
+      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
+      "strHomeTeam": "Phoenix Suns",
+      "strAwayTeam": "New York Knicks",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-01",
+      "strTime": "02:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=6c2f5ee302e673ef654540c5d23ebd1a.png",
+      "strAwayTeamBadge": "/api/img.php?p=37a2dd2ecae06403406987d8ca5fea6f.png",
+      "strThumb": "/api/img.php?p=57b2853ed79aa6d8ce7800f3e03e0b73.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1795107830_25d8e0",
+        "s_1795108897_96dfbc"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "Sport 5 IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Sport IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -7248,6 +7383,43 @@
           "owner_display_name": "SportsLLED",
           "owner_rank": 1,
           "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2655014",
+      "strTimestamp": "2027-01-01T17:00:00",
+      "strEvent": "Notre Dame vs Iowa",
+      "strSport": "American Football",
+      "strLeague": "NCAA Division 1 Football",
+      "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
+      "strHomeTeam": "Notre Dame",
+      "strAwayTeam": "Iowa",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-01",
+      "strTime": "17:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=fc33902d012498f26b2b2aa0a35db4a2.png",
+      "strAwayTeamBadge": "/api/img.php?p=315dd220542ff82ea8c934db6d4196f1.png",
+      "strThumb": "",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1797523951_5ba1d3"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN 2 Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=448648869",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
         }
       ],
       "eventState": "scheduled"
@@ -10391,43 +10563,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1798367310_2d1ef0df",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Dia 3 - Sesion 1",
-      "strLeague": "Taom Pro Cup",
-      "strSport": "Snooker",
-      "dateEvent": "2026-12-29",
-      "strTime": "11:00:00",
-      "strTimestamp": "2026-12-29T11:00:00",
-      "strEndTimestamp": "2026-12-29T14:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 134,
-          "name": "TNT Sports 3 UK",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal19_3",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798367324_bade504d",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -10680,55 +10815,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1798456523_25554204",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Besançon (Francia) - Carrera femenina",
-      "strLeague": "Copa del Mundo Ciclocross",
-      "strSport": "Cycling",
-      "dateEvent": "2026-12-29",
-      "strTime": "12:30:00",
-      "strTimestamp": "2026-12-29T12:30:00",
-      "strEndTimestamp": "2026-12-29T14:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 269,
-          "name": "Eurosport 2 ES",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal14_2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 272,
-          "name": "P36 Eurosport 2 ES",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a36",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798456576_b62e93e0",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -10775,7 +10861,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "m_1798456844_3599d71b",
@@ -10974,5 +11060,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 228
+  "count": 229
 }

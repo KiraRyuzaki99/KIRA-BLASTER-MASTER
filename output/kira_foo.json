@@ -19,7 +19,7 @@
     "end_iso": "2026-12-29T20:55:00.000Z",
     "date": "Tuesday, 29 December 2026",
     "time": "20:45",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/casa-pia-vs-famalicao",
     "servers": []
   },
@@ -273,6 +273,54 @@
     "time": "03:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/los-angeles-chargers-vs-kansas-city-chiefs",
+    "servers": []
+  },
+  {
+    "title": "New York Jets Minnesota Vikings",
+    "category": "New York Jets",
+    "logo": "https://cdn.img4every1.org/team/new-york-jets/logo.webp",
+    "start_iso": "2027-01-03T18:00:00.000Z",
+    "end_iso": "2027-01-03T21:10:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/new-york-jets-vs-minnesota-vikings",
+    "servers": []
+  },
+  {
+    "title": "Cleveland Browns Indianapolis Colts",
+    "category": "Cleveland Browns",
+    "logo": "https://cdn.img4every1.org/team/cleveland-browns/logo.webp",
+    "start_iso": "2027-01-03T18:00:00.000Z",
+    "end_iso": "2027-01-03T21:10:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/cleveland-browns-vs-indianapolis-colts",
+    "servers": []
+  },
+  {
+    "title": "Tennessee Titans Pittsburgh Steelers",
+    "category": "Tennessee Titans",
+    "logo": "https://cdn.img4every1.org/team/tennessee-titans/logo.webp",
+    "start_iso": "2027-01-03T18:00:00.000Z",
+    "end_iso": "2027-01-03T21:10:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/tennessee-titans-vs-pittsburgh-steelers",
+    "servers": []
+  },
+  {
+    "title": "Dallas Cowboys New York Giants",
+    "category": "Dallas Cowboys",
+    "logo": "https://cdn.img4every1.org/team/dallas-cowboys/logo.webp",
+    "start_iso": "2027-01-03T18:00:00.000Z",
+    "end_iso": "2027-01-03T21:10:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/dallas-cowboys-vs-new-york-giants",
     "servers": []
   }
 ]

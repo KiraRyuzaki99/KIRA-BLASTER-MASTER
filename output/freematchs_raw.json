@@ -61,16 +61,16 @@
       "strLeagueBadge": "/api/img.php?p=e6b875dcdc98f7892df07bb4b5b5dced.png",
       "strHomeTeam": "Michigan Women",
       "strAwayTeam": "Michigan State Women",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "5",
+      "intAwayScore": "8",
       "dateEvent": "2026-12-29",
       "strTime": "23:00:00",
       "strHomeTeamBadge": "/api/img.php?p=d9340f7cb7c19ef25cc537dd0859890c.png",
       "strAwayTeamBadge": "/api/img.php?p=0abd2794dd2d73c055e27bd06412dd3a.png",
       "strThumb": "",
-      "strStatus": "NS",
+      "strStatus": "Q1",
       "featured": false,
-      "strProgress": "0",
+      "strProgress": "4",
       "epg_added": [
         "185"
       ],
@@ -108,7 +108,7 @@
       "strThumb": "/api/img.php?p=3bf30ad46d3f876077e4a153a88779f3.jpg",
       "strStatus": "P2",
       "featured": false,
-      "strProgress": "2",
+      "strProgress": "5",
       "streams": [
         {
           "tier": "admin",

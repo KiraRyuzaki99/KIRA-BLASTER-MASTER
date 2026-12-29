@@ -1,26 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Cricket",18:00 - South Africa Women vs India Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",18:00 - South Africa Women vs India Women
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
-
-#EXTINF:-1 group-title="Motor-sports",16:30 - 2027 Tulsa Shootout
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9ad47d699a.m3u8&name=FloRacing
-
-#EXTINF:-1 group-title="Football",17:00 - Wadi Degla vs Asyut Petroleum
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F625fd7adc5.m3u8&name=ON%20Sport%201%20Egypt
-
-#EXTINF:-1 group-title="Football",17:00 - Wadi Degla vs Asyut Petroleum
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8686ecb13d.m3u8&name=Server%201
+#EXTINF:-1 group-title="Volleyball",17:00 - AONS Milon vs PAOK Volleyball
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe6b4da4703.m3u8&name=ERT%202%20Greece
 
 #EXTINF:-1 group-title="Football",17:25 - Al-Wehda vs Jeddah Club
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a65ab9a28.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",17:45 - Al Ain vs Ajman
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F040eb25460.m3u8&name=Abu%20Dhabi%20Sports%201
+
+#EXTINF:-1 group-title="Football",18:45 - CR Témouchent vs USM Alger
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe9b1c56073.m3u8&name=ENTV%20Algeria
 
 #EXTINF:-1 group-title="Football",19:30 - Hapoel Ironi Kiryat Shmona vs Hapoel Jerusalem
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7d072bd4ba.m3u8&name=Sport%205%20Live%20Israel
@@ -66,6 +57,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4e
 
 #EXTINF:-1 group-title="Football",20:45 - Casa Pia vs FC Famalicao
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8f869aa89c.m3u8&name=Sport%20TV1%20Portugal
+
+#EXTINF:-1 group-title="Football",20:45 - Casa Pia vs FC Famalicao
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F37076f69d3.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Football",21:00 - Forest Green Rovers vs Solihull Moors
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffa485fdb14.m3u8&name=DAZN%20USA
@@ -259,14 +253,23 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F28
 #EXTINF:-1 group-title="Football",22:45 - Benfica vs Sporting CP
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fkpores%2F93us55936bein1%2Fplaylist.m3u8
 
-#EXTINF:-1 group-title="Volleyball",17:00 - AONS Milon vs PAOK Volleyball
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe6b4da4703.m3u8&name=ERT%202%20Greece
+#EXTINF:-1 group-title="Cricket",18:00 - South Africa Women vs India Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
+
+#EXTINF:-1 group-title="Cricket",18:00 - South Africa Women vs India Women
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
 
 #EXTINF:-1 group-title="Basketball",18:30 - Türk Telekom BK vs London Lions
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb964da3ec0.m3u8&name=Arena%204%20Premium%20Serbia
 
 #EXTINF:-1 group-title="Basketball",18:30 - Türk Telekom BK vs London Lions
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F34bde6042b.m3u8&name=STV%203%20Slovenia
+
+#EXTINF:-1 group-title="Basketball",19:00 - Clemson Tigers vs Virginia Cavaliers
+https://ondemand.st/embed/?id=m401918095
+
+#EXTINF:-1 group-title="Basketball",19:00 - Clemson Tigers vs Virginia Cavaliers
+https://ondemand.st/embed/?id=cbb%2F2026-12-29%2Fuva-clem_540p
 
 #EXTINF:-1 group-title="Basketball",19:00 - KK Triglav Kranj vs KK MZT Skopje
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f3e6622b5.m3u8&name=Arena%20Sport%209%20Serbia
@@ -277,25 +280,19 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F6c
 #EXTINF:-1 group-title="Basketball",19:00 - Elitzur Eito Ashkelon vs Maccabi Ra'anana
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fc48db597b1.m3u8&name=5%20PLUS%20Israel
 
-#EXTINF:-1 group-title="Basketball",19:00 - Clemson Tigers vs Virginia Cavaliers
-https://ondemand.st/embed/?id=m401918095
-
-#EXTINF:-1 group-title="Basketball",19:00 - Clemson Tigers vs Virginia Cavaliers
-https://ondemand.st/embed/?id=cbb%2F2026-12-29%2Fuva-clem_540p
-
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Panathinaikos
+#EXTINF:-1 group-title="Basketball",19:37 - Fenerbahce vs Panathinaikos
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fffd1359af6.m3u8&name=Magenta%20Sport%20307
 
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Panathinaikos
+#EXTINF:-1 group-title="Basketball",19:37 - Fenerbahce vs Panathinaikos
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd57e44e3ad.m3u8&name=Arena%202%20Premium%20Serbia
 
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Panathinaikos
+#EXTINF:-1 group-title="Basketball",19:37 - Fenerbahce vs Panathinaikos
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F09ac381bfd.m3u8&name=M%2B%20Baloncesto%203%20Spain
 
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Panathinaikos
+#EXTINF:-1 group-title="Basketball",19:37 - Fenerbahce vs Panathinaikos
 https://ondemand.st/player/hls/?v=540&url=%2Fc%2F6e51e0fd3a.m3u8&name=Nova%20Sports%20Prime%20Greece
 
-#EXTINF:-1 group-title="Basketball",19:45 - Fenerbahce vs Panathinaikos
+#EXTINF:-1 group-title="Basketball",19:37 - Fenerbahce vs Panathinaikos
 https://ondemand.st/player/hls/?v=540&url=%2Fc%2F9b87bf6a59.m3u8&name=Arena%201%20Premium%20Serbia
 
 #EXTINF:-1 group-title="Basketball",20:00 - Legia Warszawa vs Trefl Sopot
@@ -412,41 +409,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c
 #EXTINF:-1 group-title="American-football",00:30 - Clemson Tigers vs Oklahoma State Cowboys
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb8e5c6f84d.m3u8&name=ESPN%20Deportes
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",19:39 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",19:39 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",19:39 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",19:39 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",19:39 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",19:39 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",19:39 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",19:39 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",19:39 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",19:39 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",19:39 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",19:39 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",18:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",19:39 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

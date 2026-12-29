@@ -31,7 +31,7 @@
     "end_iso": "2026-12-29T03:05:00.000Z",
     "date": "Tuesday, 29 December 2026",
     "time": "02:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/toronto-raptors-vs-new-orleans-pelicans",
     "servers": []
   },
@@ -43,7 +43,7 @@
     "end_iso": "2026-12-29T03:35:00.000Z",
     "date": "Tuesday, 29 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/boston-celtics-vs-cleveland-cavaliers",
     "servers": []
   },
@@ -189,6 +189,18 @@
     "time": "03:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/dallas-mavericks-vs-miami-heat",
+    "servers": []
+  },
+  {
+    "title": "San Antonio Spurs Memphis Grizzlies",
+    "category": "San Antonio Spurs",
+    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
+    "start_iso": "2026-12-30T01:00:00.000Z",
+    "end_iso": "2026-12-30T03:35:00.000Z",
+    "date": "Wednesday, 30 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-memphis-grizzlies",
     "servers": []
   },
   {

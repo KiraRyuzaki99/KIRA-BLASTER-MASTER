@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-30T15:03:44.178762+00:00",
+  "generated_at": "2026-12-30T17:03:24.149460+00:00",
   "count": 25,
-  "with_servers": 0,
+  "with_servers": 20,
   "events": [
+    {
+      "home": "Auburn Tigers",
+      "away": "Louisville Cardinals",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1864-ncaab-louisville-cardinals-auburn-tigers-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
     {
       "home": "Coventry City",
       "away": "Brentford",
@@ -14,9 +34,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1851-premier-league-brentford-coventry-city-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch2.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Crystal Palace",
@@ -29,9 +54,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1852-premier-league-afc-bournemouth-crystal-palace-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch3.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Fulham",
@@ -44,174 +74,14 @@
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1853-premier-league-arsenal-fulham-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch4.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "time": "",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1854-premier-league-sunderland-manchester-united-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "time": "20:30",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1855-premier-league-nottingham-forest-newcastle-united-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "time": "21:15",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1856-premier-league-liverpool-aston-villa-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "time": "21:15",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Premier League",
-      "page_url": "https://sportshaze.link/watch-1857-premier-league-chelsea-ipswich-town-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Detroit Pistons",
-      "away": "New Orleans Pelicans",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "time": "01:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1858-basketball-new-orleans-pelicans-detroit-pistons-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Toronto Raptors",
-      "away": "Washington Wizards",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-      "time": "01:30",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1859-basketball-washington-wizards-toronto-raptors-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Chicago Bulls",
-      "away": "Boston Celtics",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "time": "02:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1860-basketball-boston-celtics-chicago-bulls-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Phoenix Suns",
-      "away": "Philadelphia 76ers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "time": "03:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1861-basketball-philadelphia-76ers-phoenix-suns-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Utah Jazz",
-      "away": "New York Knicks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "time": "03:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1862-basketball-new-york-knicks-utah-jazz-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Golden State Warriors",
-      "away": "Houston Rockets",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "time": "04:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
-      "page_url": "https://sportshaze.link/watch-1863-basketball-houston-rockets-golden-state-warriors-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Auburn Tigers",
-      "away": "Louisville Cardinals",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-      "time": "17:30",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1864-ncaab-louisville-cardinals-auburn-tigers-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Kentucky Wildcats",
@@ -224,9 +94,14 @@
       "league": "CFB",
       "page_url": "https://sportshaze.link/watch-1865-ncaab-penn-state-nittany-lions-kentucky-wildcats-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch17.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Utah Utes",
@@ -239,9 +114,214 @@
       "league": "CFB",
       "page_url": "https://sportshaze.link/watch-1866-ncaab-miami-hurricanes-utah-utes-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch18.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
+    },
+    {
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "time": "20:30",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1854-premier-league-sunderland-manchester-united-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch5.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "time": "20:30",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1855-premier-league-nottingham-forest-newcastle-united-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch6.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "time": "21:15",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1856-premier-league-liverpool-aston-villa-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch7.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "time": "21:15",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1857-premier-league-chelsea-ipswich-town-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch8.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Detroit Pistons",
+      "away": "New Orleans Pelicans",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "time": "01:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1858-basketball-new-orleans-pelicans-detroit-pistons-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch9.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Toronto Raptors",
+      "away": "Washington Wizards",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "time": "01:30",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1859-basketball-washington-wizards-toronto-raptors-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch10.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Chicago Bulls",
+      "away": "Boston Celtics",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "time": "02:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1860-basketball-boston-celtics-chicago-bulls-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch11.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Phoenix Suns",
+      "away": "Philadelphia 76ers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "time": "03:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1861-basketball-philadelphia-76ers-phoenix-suns-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch12.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Utah Jazz",
+      "away": "New York Knicks",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "time": "03:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1862-basketball-new-york-knicks-utah-jazz-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch14.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Golden State Warriors",
+      "away": "Houston Rockets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "time": "04:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Basketball",
+      "page_url": "https://sportshaze.link/watch-1863-basketball-houston-rockets-golden-state-warriors-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch15.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
     },
     {
       "home": "Nebraska Cornhuskers",
@@ -314,9 +394,14 @@
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1876-hockey-washington-capitals-new-york-islanders-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch19.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Florida Panthers",
@@ -329,9 +414,14 @@
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1877-hockey-buffalo-sabres-florida-panthers-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch20.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Boston Bruins",
@@ -344,9 +434,14 @@
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1878-hockey-edmonton-oilers-boston-bruins-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch21.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Vancouver Canucks",
@@ -359,9 +454,14 @@
       "league": "Hockey",
       "page_url": "https://sportshaze.link/watch-1879-hockey-seattle-kraken-vancouver-canucks-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch22.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Los Angeles Kings",

@@ -12,54 +12,6 @@
     "servers": []
   },
   {
-    "title": "Oklahoma State Cowboys Clemson Tigers",
-    "category": "Oklahoma State Cowboys",
-    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
-    "start_iso": "2026-12-29T22:30:00.000Z",
-    "end_iso": "2026-12-30T01:40:00.000Z",
-    "date": "Wednesday, 30 December 2026",
-    "time": "00:30",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/oklahoma-state-cowboys-at-clemson-tigers",
-    "servers": []
-  },
-  {
-    "title": "LA Clippers Indiana Pacers",
-    "category": "LA Clippers",
-    "logo": "https://cdn.img4every1.org/team/la-clippers/logo.webp",
-    "start_iso": "2026-12-30T00:00:00.000Z",
-    "end_iso": "2026-12-30T02:35:00.000Z",
-    "date": "Wednesday, 30 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/los-angeles-clippers-vs-indiana-pacers",
-    "servers": []
-  },
-  {
-    "title": "Orlando Magic Charlotte Hornets",
-    "category": "Orlando Magic",
-    "logo": "https://cdn.img4every1.org/team/orlando-magic/logo.webp",
-    "start_iso": "2026-12-30T00:00:00.000Z",
-    "end_iso": "2026-12-30T02:35:00.000Z",
-    "date": "Wednesday, 30 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/orlando-magic-vs-charlotte-hornets",
-    "servers": []
-  },
-  {
-    "title": "Atlanta Hawks Chicago Bulls",
-    "category": "Atlanta Hawks",
-    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
-    "start_iso": "2026-12-30T00:00:00.000Z",
-    "end_iso": "2026-12-30T02:35:00.000Z",
-    "date": "Wednesday, 30 December 2026",
-    "time": "02:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/atlanta-hawks-vs-chicago-bulls",
-    "servers": []
-  },
-  {
     "title": "Dallas Mavericks Miami Heat",
     "category": "Dallas Mavericks",
     "logo": "https://cdn.img4every1.org/team/dallas-mavericks/logo.webp",
@@ -103,7 +55,7 @@
     "end_iso": "2026-12-30T05:10:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "04:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/houston-cougars-at-oregon-ducks",
     "servers": []
   },
@@ -115,7 +67,7 @@
     "end_iso": "2026-12-30T05:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "05:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/portland-trail-blazers-vs-brooklyn-nets",
     "servers": []
   },
@@ -127,7 +79,7 @@
     "end_iso": "2026-12-30T05:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "05:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/sacramento-kings-vs-philadelphia-76ers",
     "servers": []
   },
@@ -297,6 +249,30 @@
     "time": "04:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/phoenix-suns-vs-philadelphia-76ers",
+    "servers": []
+  },
+  {
+    "title": "Golden State Warriors Houston Rockets",
+    "category": "Golden State Warriors",
+    "logo": "https://cdn.img4every1.org/team/golden-state-warriors/logo.webp",
+    "start_iso": "2026-12-31T03:00:00.000Z",
+    "end_iso": "2026-12-31T05:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "05:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/golden-state-warriors-vs-houston-rockets",
+    "servers": []
+  },
+  {
+    "title": "San Antonio Spurs Charlotte Hornets",
+    "category": "San Antonio Spurs",
+    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
+    "start_iso": "2026-12-31T18:00:00.000Z",
+    "end_iso": "2026-12-31T20:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-charlotte-hornets",
     "servers": []
   },
   {

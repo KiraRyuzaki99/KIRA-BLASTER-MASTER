@@ -31,7 +31,7 @@
     "end_iso": "2026-12-30T02:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/los-angeles-clippers-vs-indiana-pacers",
     "servers": []
   },
@@ -43,7 +43,7 @@
     "end_iso": "2026-12-30T02:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/orlando-magic-vs-charlotte-hornets",
     "servers": []
   },
@@ -55,7 +55,7 @@
     "end_iso": "2026-12-30T02:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/atlanta-hawks-vs-chicago-bulls",
     "servers": []
   },
@@ -67,7 +67,7 @@
     "end_iso": "2026-12-30T03:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/dallas-mavericks-vs-miami-heat",
     "servers": []
   },
@@ -79,7 +79,7 @@
     "end_iso": "2026-12-30T03:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-memphis-grizzlies",
     "servers": []
   },
@@ -91,7 +91,7 @@
     "end_iso": "2026-12-30T03:35:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/oklahoma-city-thunder-vs-milwaukee-bucks",
     "servers": []
   },
@@ -129,6 +129,18 @@
     "time": "05:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/sacramento-kings-vs-philadelphia-76ers",
+    "servers": []
+  },
+  {
+    "title": "Los Angeles Lakers Houston Rockets",
+    "category": "Los Angeles Lakers",
+    "logo": "https://cdn.img4every1.org/team/los-angeles-lakers/logo.webp",
+    "start_iso": "2026-12-30T03:30:00.000Z",
+    "end_iso": "2026-12-30T06:05:00.000Z",
+    "date": "Wednesday, 30 December 2026",
+    "time": "05:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-houston-rockets",
     "servers": []
   },
   {
@@ -225,6 +237,66 @@
     "time": "22:15",
     "status": "next",
     "event_url": "https://footystreams.st/events/estoril-vs-alverca",
+    "servers": []
+  },
+  {
+    "title": "Detroit Pistons New Orleans Pelicans",
+    "category": "Detroit Pistons",
+    "logo": "https://cdn.img4every1.org/team/detroit-pistons/logo.webp",
+    "start_iso": "2026-12-31T00:00:00.000Z",
+    "end_iso": "2026-12-31T02:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/detroit-pistons-vs-new-orleans-pelicans",
+    "servers": []
+  },
+  {
+    "title": "Washington Wizards Toronto Raptors",
+    "category": "Washington Wizards",
+    "logo": "https://cdn.img4every1.org/team/washington-wizards/logo.webp",
+    "start_iso": "2026-12-31T00:30:00.000Z",
+    "end_iso": "2026-12-31T03:05:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/washington-wizards-vs-toronto-raptors",
+    "servers": []
+  },
+  {
+    "title": "Chicago Bulls Boston Celtics",
+    "category": "Chicago Bulls",
+    "logo": "https://cdn.img4every1.org/team/chicago-bulls/logo.webp",
+    "start_iso": "2026-12-31T01:00:00.000Z",
+    "end_iso": "2026-12-31T03:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/chicago-bulls-vs-boston-celtics",
+    "servers": []
+  },
+  {
+    "title": "New York Knicks Utah Jazz",
+    "category": "New York Knicks",
+    "logo": "https://cdn.img4every1.org/team/new-york-knicks/logo.webp",
+    "start_iso": "2026-12-31T02:00:00.000Z",
+    "end_iso": "2026-12-31T04:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "04:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/new-york-knicks-vs-utah-jazz",
+    "servers": []
+  },
+  {
+    "title": "Phoenix Suns Philadelphia 76ers",
+    "category": "Phoenix Suns",
+    "logo": "https://cdn.img4every1.org/team/phoenix-suns/logo.webp",
+    "start_iso": "2026-12-31T02:00:00.000Z",
+    "end_iso": "2026-12-31T04:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "04:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/phoenix-suns-vs-philadelphia-76ers",
     "servers": []
   },
   {

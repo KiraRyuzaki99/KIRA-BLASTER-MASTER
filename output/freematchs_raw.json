@@ -1286,7 +1286,8 @@
       "strProgress": "",
       "epg_added": [
         "299",
-        "s_1796499466_0a77d9"
+        "s_1796499466_0a77d9",
+        "s_1795109971_c40727"
       ],
       "streams": [
         {
@@ -1294,6 +1295,17 @@
           "name": "Okko Sport",
           "url": "https://liveon1.li/sonic/index.php?a=1561851847",
           "language": "RU",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Gold IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1465581094",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -4727,6 +4739,55 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2602140",
+      "strTimestamp": "2027-01-01T22:00:00",
+      "strEvent": "Washington Wizards vs San Antonio Spurs",
+      "strSport": "Basketball",
+      "strLeague": "NBA",
+      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
+      "strHomeTeam": "Washington Wizards",
+      "strAwayTeam": "San Antonio Spurs",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-01",
+      "strTime": "22:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=9897191014776ec57880de2974311ef3.png",
+      "strAwayTeamBadge": "/api/img.php?p=e17b03534fd8fdb4e88ab6dc28c5b409.png",
+      "strThumb": "/api/img.php?p=3769053215952595ce983839c4e4146b.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1795107830_25d8e0",
+        "s_1795108897_96dfbc"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "Sport 5 IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Sport IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2475614",
       "strTimestamp": "2027-01-01T01:15:00",
       "strEvent": "Cincinnati Bengals vs Baltimore Ravens",
@@ -5349,7 +5410,8 @@
       "epg_added": [
         "104",
         "155",
-        "s_1793928690_50c2af"
+        "s_1793928690_50c2af",
+        "s_1797524183_235730"
       ],
       "streams": [
         {
@@ -5357,6 +5419,17 @@
           "name": "ESPN 3 Argentina",
           "url": "https://liveon1.li/sonic/index.php?a=1508222173",
           "language": "AR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "Nova Sport 3",
+          "url": "https://liveon1.li/sonic/index.php?a=258842203",
+          "language": "CZ",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -6167,6 +6240,56 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2602141",
+      "strTimestamp": "2027-01-02T00:30:00",
+      "strEvent": "Detroit Pistons vs Orlando Magic",
+      "strSport": "Basketball",
+      "strLeague": "NBA",
+      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
+      "strHomeTeam": "Detroit Pistons",
+      "strAwayTeam": "Orlando Magic",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-02",
+      "strTime": "00:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=e81db71025932816e61108ea46a30b52.png",
+      "strAwayTeamBadge": "/api/img.php?p=c583714674ba83065a101c24fb438a4b.png",
+      "strThumb": "/api/img.php?p=c4de471068699f6fdc5d2c1255ccb607.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2602142",
       "strTimestamp": "2027-01-02T00:30:00",
       "strEvent": "Toronto Raptors vs Los Angeles Clippers",
@@ -6237,9 +6360,33 @@
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "89"
+        "89",
+        "s_1795107830_25d8e0",
+        "s_1795108897_96dfbc"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "Sport 5 IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Sport IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 89,
@@ -10062,5 +10209,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 205
+  "count": 207
 }

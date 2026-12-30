@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T19:34:37.912794+00:00",
+  "generated_at": "2026-12-30T20:35:20.392035+00:00",
   "count": 25,
-  "with_servers": 21,
+  "with_servers": 20,
   "events": [
     {
       "home": "Coventry City",
@@ -15,6 +15,10 @@
       "page_url": "https://sportshaze.link/watch-1851-premier-league-brentford-coventry-city-1/",
       "source_category": "ALL",
       "servers": [
+        {
+          "server": "link",
+          "url": "https://topsporter.live/live1/coventry-city-vs-brentford.php"
+        },
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch2.html"
@@ -37,6 +41,10 @@
       "servers": [
         {
           "server": "link",
+          "url": "https://topsporter.live/live1/crystal-palace-vs-bournemouth.php"
+        },
+        {
+          "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch3.html"
         }
       ],
@@ -57,7 +65,7 @@
       "servers": [
         {
           "server": "link",
-          "url": "https://topsporter.live/live/fulham-vs-arsenal.php"
+          "url": "https://topsporter.live/live1/fulham-vs-arsenal.php"
         },
         {
           "server": "link",
@@ -105,6 +113,10 @@
       "servers": [
         {
           "server": "link",
+          "url": "https://topsporter.live/live1/newcastle-united-vs-nottingham-forest.php"
+        },
+        {
+          "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch6.html"
         }
       ],
@@ -116,13 +128,17 @@
       "away": "Liverpool",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "time": "21:15",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1856-premier-league-liverpool-aston-villa-1/",
       "source_category": "ALL",
       "servers": [
+        {
+          "server": "link",
+          "url": "https://topsporter.live/live1/aston-villa-vs-liverpool.php"
+        },
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch7.html"
@@ -136,36 +152,20 @@
       "away": "Chelsea",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "time": "21:15",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "Premier League",
       "page_url": "https://sportshaze.link/watch-1857-premier-league-chelsea-ipswich-town-1/",
       "source_category": "ALL",
       "servers": [
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch8.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Auburn Tigers",
-      "away": "Louisville Cardinals",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "CFB",
-      "page_url": "https://sportshaze.link/watch-1864-ncaab-louisville-cardinals-auburn-tigers-1/",
-      "source_category": "ALL",
-      "servers": [
+          "url": "https://topsporter.live/live1/ipswich-town-vs-chelsea.php"
+        },
         {
           "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+          "url": "https://streamixsports.blogspot.com/p/ch8.html"
         }
       ],
       "resolved_at": null,
@@ -176,9 +176,9 @@
       "away": "Penn State Nittany Lions",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-      "time": "21:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "CFB",
       "page_url": "https://sportshaze.link/watch-1865-ncaab-penn-state-nittany-lions-kentucky-wildcats-1/",
       "source_category": "ALL",
@@ -210,6 +210,21 @@
       ],
       "resolved_at": null,
       "ready_hint": true
+    },
+    {
+      "home": "Auburn Tigers",
+      "away": "Louisville Cardinals",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1864-ncaab-louisville-cardinals-auburn-tigers-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
     },
     {
       "home": "Nebraska Cornhuskers",

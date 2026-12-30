@@ -1757,16 +1757,16 @@
       "strLeagueBadge": "/api/img.php?p=2731539dacd063ca5496a4ada4d09f6d.png",
       "strHomeTeam": "Avtomobilist Yekaterinburg",
       "strAwayTeam": "Metallurg Magnitogorsk",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "2",
       "dateEvent": "2026-12-30",
       "strTime": "14:00:00",
       "strHomeTeamBadge": "/api/img.php?p=0f8410f8aa296c4617905d748866663d.png",
       "strAwayTeamBadge": "/api/img.php?p=7f4ad86ba3a7fa0b57c77798c9a0ecef.png",
       "strThumb": "/api/img.php?p=49a453bd8e6c556bb0d6dc463571aaec.jpg",
-      "strStatus": "NS",
+      "strStatus": "P2",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "9",
       "epg_added": [
         "303",
         "304",
@@ -1821,7 +1821,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2518358",
@@ -9644,43 +9644,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "m_1798367349_d688baa6",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Dia 4 - Sesion 1",
-      "strLeague": "Taom Pro Cup",
-      "strSport": "Snooker",
-      "dateEvent": "2026-12-30",
-      "strTime": "11:00:00",
-      "strTimestamp": "2026-12-30T11:00:00",
-      "strEndTimestamp": "2026-12-30T14:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 134,
-          "name": "TNT Sports 3 UK",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal19_3",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798367362_5e100a3e",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -10209,5 +10172,5 @@
       "eventState": "scheduled"
     }
   ],
-  "count": 207
+  "count": 206
 }

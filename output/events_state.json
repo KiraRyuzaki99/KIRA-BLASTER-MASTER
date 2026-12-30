@@ -1,31 +1,4 @@
 {
-  "https://sportshaze.link/watch-1818-basketball-miami-heat-dallas-mavericks-1/": {
-    "home": "Dallas Mavericks",
-    "away": "Miami Heat",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1819-basketball-san-antonio-spurs-memphis-grizzlies-1/": {
-    "home": "Memphis Grizzlies",
-    "away": "San Antonio Spurs",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1820-basketball-milwaukee-bucks-oklahoma-city-thunder-1/": {
-    "home": "Oklahoma City Thunder",
-    "away": "Milwaukee Bucks",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1821-basketball-brooklyn-nets-portland-trail-blazers-1/": {
     "home": "Portland Trail Blazers",
     "away": "Brooklyn Nets",
@@ -38,7 +11,7 @@
   "https://sportshaze.link/watch-1822-basketball-philadelphia-76ers-sacramento-kings-1/": {
     "home": "Sacramento Kings",
     "away": "Philadelphia 76ers",
-    "league": "Basketball",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -47,8 +20,17 @@
   "https://sportshaze.link/watch-1823-basketball-houston-rockets-los-angeles-lakers-1/": {
     "home": "Los Angeles Lakers",
     "away": "Houston Rockets",
-    "league": "Basketball",
-    "time": "04:30",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1826-ncaab-houston-cougars-oregon-ducks-1/": {
+    "home": "Oregon Ducks",
+    "away": "Houston Cougars",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -80,10 +62,28 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1826-ncaab-houston-cougars-oregon-ducks-1/": {
-    "home": "Oregon Ducks",
-    "away": "Houston Cougars",
-    "league": "CFB",
+  "https://sportshaze.link/watch-1818-basketball-miami-heat-dallas-mavericks-1/": {
+    "home": "Dallas Mavericks",
+    "away": "Miami Heat",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1819-basketball-san-antonio-spurs-memphis-grizzlies-1/": {
+    "home": "Memphis Grizzlies",
+    "away": "San Antonio Spurs",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1820-basketball-milwaukee-bucks-oklahoma-city-thunder-1/": {
+    "home": "Oklahoma City Thunder",
+    "away": "Milwaukee Bucks",
+    "league": "Basketball",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -102,42 +102,6 @@
     "home": "Clemson Tigers",
     "away": "Oklahoma State Cowboys",
     "league": "CFB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1832-hockey-vegas-golden-knights-chicago-blackhawks-1/": {
-    "home": "Chicago Blackhawks",
-    "away": "Vegas Golden Knights",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1833-hockey-san-jose-sharks-calgary-flames-1/": {
-    "home": "Calgary Flames",
-    "away": "San Jose Sharks",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1834-hockey-st-louis-blues-colorado-avalanche-1/": {
-    "home": "Colorado Avalanche",
-    "away": "St. Louis Blues",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1835-hockey-new-jersey-devils-utah-mammoth-1/": {
-    "home": "Utah Mammoth",
-    "away": "New Jersey Devils",
-    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -206,55 +170,37 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1843-ncaab-east-texas-a-m-lions-texas-longhorns-1/": {
-    "home": "Texas Longhorns",
-    "away": "East Texas A&M Lions",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1832-hockey-vegas-golden-knights-chicago-blackhawks-1/": {
+    "home": "Chicago Blackhawks",
+    "away": "Vegas Golden Knights",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1844-ncaab-pennsylvania-quakers-michigan-state-spartans-1/": {
-    "home": "Michigan State Spartans",
-    "away": "Pennsylvania Quakers",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1833-hockey-san-jose-sharks-calgary-flames-1/": {
+    "home": "Calgary Flames",
+    "away": "San Jose Sharks",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1845-ncaab-alcorn-state-braves-vanderbilt-commodores-1/": {
-    "home": "Vanderbilt Commodores",
-    "away": "Alcorn State Braves",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1834-hockey-st-louis-blues-colorado-avalanche-1/": {
+    "home": "Colorado Avalanche",
+    "away": "St. Louis Blues",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1847-ncaab-nc-state-wolfpack-miami-hurricanes-1/": {
-    "home": "Miami Hurricanes",
-    "away": "NC State Wolfpack",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1848-ncaab-prairie-view-a-m-panthers-texas-a-m-aggies-1/": {
-    "home": "Texas A&M Aggies",
-    "away": "Prairie View A&M Panthers",
-    "league": "NCAAB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1849-ncaab-pacific-tigers-utah-state-aggies-1/": {
-    "home": "Utah State Aggies",
-    "away": "Pacific Tigers",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1835-hockey-new-jersey-devils-utah-mammoth-1/": {
+    "home": "Utah Mammoth",
+    "away": "New Jersey Devils",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -314,9 +260,63 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1843-ncaab-east-texas-a-m-lions-texas-longhorns-1/": {
+    "home": "Texas Longhorns",
+    "away": "East Texas A&M Lions",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1844-ncaab-pennsylvania-quakers-michigan-state-spartans-1/": {
+    "home": "Michigan State Spartans",
+    "away": "Pennsylvania Quakers",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1845-ncaab-alcorn-state-braves-vanderbilt-commodores-1/": {
+    "home": "Vanderbilt Commodores",
+    "away": "Alcorn State Braves",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1846-ncaab-lsu-new-orleans-privateers-kansas-jayhawks-1/": {
     "home": "Kansas Jayhawks",
     "away": "LSU New Orleans Privateers",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1847-ncaab-nc-state-wolfpack-miami-hurricanes-1/": {
+    "home": "Miami Hurricanes",
+    "away": "NC State Wolfpack",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1848-ncaab-prairie-view-a-m-panthers-texas-a-m-aggies-1/": {
+    "home": "Texas A&M Aggies",
+    "away": "Prairie View A&M Panthers",
+    "league": "NCAAB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1849-ncaab-pacific-tigers-utah-state-aggies-1/": {
+    "home": "Utah State Aggies",
+    "away": "Pacific Tigers",
     "league": "NCAAB",
     "time": "",
     "servers": [],

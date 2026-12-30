@@ -12,42 +12,6 @@
     "servers": []
   },
   {
-    "title": "Dallas Mavericks Miami Heat",
-    "category": "Dallas Mavericks",
-    "logo": "https://cdn.img4every1.org/team/dallas-mavericks/logo.webp",
-    "start_iso": "2026-12-30T01:00:00.000Z",
-    "end_iso": "2026-12-30T03:35:00.000Z",
-    "date": "Wednesday, 30 December 2026",
-    "time": "03:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/dallas-mavericks-vs-miami-heat",
-    "servers": []
-  },
-  {
-    "title": "San Antonio Spurs Memphis Grizzlies",
-    "category": "San Antonio Spurs",
-    "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
-    "start_iso": "2026-12-30T01:00:00.000Z",
-    "end_iso": "2026-12-30T03:35:00.000Z",
-    "date": "Wednesday, 30 December 2026",
-    "time": "03:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-memphis-grizzlies",
-    "servers": []
-  },
-  {
-    "title": "Oklahoma City Thunder Milwaukee Bucks",
-    "category": "Oklahoma City Thunder",
-    "logo": "https://cdn.img4every1.org/team/oklahoma-city-thunder/logo.webp",
-    "start_iso": "2026-12-30T01:00:00.000Z",
-    "end_iso": "2026-12-30T03:35:00.000Z",
-    "date": "Wednesday, 30 December 2026",
-    "time": "03:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/oklahoma-city-thunder-vs-milwaukee-bucks",
-    "servers": []
-  },
-  {
     "title": "Houston Cougars Oregon Ducks",
     "category": "Houston Cougars",
     "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
@@ -91,7 +55,7 @@
     "end_iso": "2026-12-30T06:05:00.000Z",
     "date": "Wednesday, 30 December 2026",
     "time": "05:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-houston-rockets",
     "servers": []
   },
@@ -273,6 +237,18 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-charlotte-hornets",
+    "servers": []
+  },
+  {
+    "title": "Atlanta Hawks Milwaukee Bucks",
+    "category": "Atlanta Hawks",
+    "logo": "https://cdn.img4every1.org/team/atlanta-hawks/logo.webp",
+    "start_iso": "2026-12-31T20:00:00.000Z",
+    "end_iso": "2026-12-31T22:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/atlanta-hawks-vs-milwaukee-bucks",
     "servers": []
   },
   {

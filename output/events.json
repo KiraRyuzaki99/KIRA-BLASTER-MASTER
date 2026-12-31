@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-31T13:03:16.014903+00:00",
+  "generated_at": "2026-12-31T15:03:17.049286+00:00",
   "count": 26,
   "with_servers": 0,
   "events": [
+    {
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1895-saudi-pro-league-al-fayha-al-ettifaq-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
     {
       "home": "Cincinnati Bengals",
       "away": "Baltimore Ravens",
@@ -13,21 +28,6 @@
       "status": "NEXT",
       "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1920-nfl-baltimore-ravens-cincinnati-bengals-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-      "time": "14:10",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Saudi Pro League",
-      "page_url": "https://sportshaze.link/watch-1895-saudi-pro-league-al-fayha-al-ettifaq-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

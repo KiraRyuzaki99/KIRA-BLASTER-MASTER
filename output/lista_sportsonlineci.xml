@@ -1,2 +1,36 @@
 <?xml version="1.0" ?>
-<playlist version="1"/>
+<playlist version="1">
+  <track>
+    <title>13:00 Zamalek x ENPPI</title>
+    <url>https://sportsonliinne.click/channels/hd/hd10.php</url>
+  </track>
+  <track>
+    <title>17:00 Al Ittihad x Al Taawon</title>
+    <url>https://sportsonliinne.click/channels/hd/hd11.php</url>
+    <url>https://sportsonliinne.click/channels/pt/sporttv1.php</url>
+    <url>https://sportsonliinne.click/channels/bra/br1.php</url>
+  </track>
+  <track>
+    <title>18:00 NBA: San Antonio Spurs @ Charlotte Hornets</title>
+    <url>https://sportsonliinne.click/channels/hd/hd2.php</url>
+  </track>
+  <track>
+    <title>00:00 NFL: Ravens @ Bengals</title>
+    <url>https://sportsonliinne.click/channels/hd/hd1.php</url>
+  </track>
+  <track>
+    <title>02:00 NBA: New York Knicks @ Phoenix Suns</title>
+    <url>https://sportsonliinne.click/channels/hd/hd2.php</url>
+  </track>
+  <track>
+    <title>02:00 Tennis: United Cup 2027</title>
+    <url>https://sportsonliinne.click/channels/pt/sporttv2.php</url>
+  </track>
+  <additional>
+    <item>HD1 ENGLISH</item>
+    <item>HD2 ENGLISH</item>
+    <item>HD10 ARABIC</item>
+    <item>HD11 SPANISH</item>
+    <item>BR1 BRAZILIAN</item>
+  </additional>
+</playlist>

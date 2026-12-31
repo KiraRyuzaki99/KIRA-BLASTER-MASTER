@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:03:08.041546+00:00",
+  "generated_at": "2026-12-31T02:11:53.245185+00:00",
   "count": 25,
   "with_servers": 11,
   "events": [
@@ -44,46 +44,6 @@
       "ready_hint": true
     },
     {
-      "home": "Utah Utes",
-      "away": "Miami Hurricanes",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1866-ncaab-miami-hurricanes-utah-utes-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch18.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Florida Panthers",
-      "away": "Buffalo Sabres",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1877-hockey-buffalo-sabres-florida-panthers-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch20.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
       "home": "Chicago Bulls",
       "away": "Boston Celtics",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
@@ -91,7 +51,7 @@
       "time": "",
       "next_day": false,
       "status": "LIVE",
-      "league": "Basketball",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1860-basketball-boston-celtics-chicago-bulls-1/",
       "source_category": "ALL",
       "servers": [
@@ -108,10 +68,10 @@
       "away": "Philadelphia 76ers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "time": "03:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Basketball",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1861-basketball-philadelphia-76ers-phoenix-suns-1/",
       "source_category": "ALL",
       "servers": [
@@ -128,9 +88,9 @@
       "away": "New York Knicks",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "time": "03:00",
-      "next_day": true,
-      "status": "NEXT",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1862-basketball-new-york-knicks-utah-jazz-1/",
       "source_category": "ALL",
@@ -158,6 +118,26 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch15.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Utah Utes",
+      "away": "Miami Hurricanes",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "CFB",
+      "page_url": "https://sportshaze.link/watch-1866-ncaab-miami-hurricanes-utah-utes-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch18.html"
         }
       ],
       "resolved_at": null,
@@ -192,6 +172,26 @@
       "servers": [],
       "resolved_at": null,
       "ready_hint": false
+    },
+    {
+      "home": "Florida Panthers",
+      "away": "Buffalo Sabres",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1877-hockey-buffalo-sabres-florida-panthers-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch20.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
     },
     {
       "home": "Boston Bruins",
@@ -269,13 +269,28 @@
       "ready_hint": false
     },
     {
+      "home": "Georgia Tech Yellow Jackets",
+      "away": "Duke Blue Devils",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "NCAAB",
+      "page_url": "https://sportshaze.link/watch-1888-ncaab-duke-blue-devils-georgia-tech-yellow-jackets-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
       "home": "Providence Friars",
       "away": "St. John's Red Storm",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
+      "status": "DONE",
       "league": "NCAAB",
       "page_url": "https://sportshaze.link/watch-1885-ncaab-st-john-s-red-storm-providence-friars-1/",
       "source_category": "ALL",
@@ -290,24 +305,9 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "time": "",
       "next_day": false,
-      "status": "LIVE",
+      "status": "DONE",
       "league": "NCAAB",
       "page_url": "https://sportshaze.link/watch-1886-ncaab-usc-trojans-purdue-boilermakers-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Georgia Tech Yellow Jackets",
-      "away": "Duke Blue Devils",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1888-ncaab-duke-blue-devils-georgia-tech-yellow-jackets-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

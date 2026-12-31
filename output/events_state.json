@@ -1,16 +1,16 @@
 {
-  "https://sportshaze.link/watch-1896-saudi-pro-league-al-hazem-al-kholood-1/": {
-    "home": "Al Kholood",
-    "away": "Al Hazem",
+  "https://sportshaze.link/watch-1897-saudi-pro-league-al-taawoun-al-ittihad-1/": {
+    "home": "Al Ittihad",
+    "away": "Al Taawoun",
     "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1897-saudi-pro-league-al-taawoun-al-ittihad-1/": {
-    "home": "Al Ittihad",
-    "away": "Al Taawoun",
+  "https://sportshaze.link/watch-1898-basketball-san-antonio-spurs-charlotte-hornets-1/": {
+    "home": "Charlotte Hornets",
+    "away": "San Antonio Spurs",
     "league": "Unknown",
     "time": "",
     "servers": [],
@@ -26,9 +26,9 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1920-nfl-baltimore-ravens-cincinnati-bengals-1/": {
-    "home": "Cincinnati Bengals",
-    "away": "Baltimore Ravens",
+  "https://sportshaze.link/watch-1908-ncaab-smu-mustangs-ucla-bruins-1/": {
+    "home": "UCLA Bruins",
+    "away": "SMU Mustangs",
     "league": "Unknown",
     "time": "",
     "servers": [],
@@ -44,38 +44,11 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1908-ncaab-smu-mustangs-ucla-bruins-1/": {
-    "home": "UCLA Bruins",
-    "away": "SMU Mustangs",
-    "league": "CFB",
-    "time": "20:00",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1909-ncaab-usc-trojans-ole-miss-rebels-1/": {
-    "home": "Ole Miss Rebels",
-    "away": "USC Trojans",
-    "league": "CFB",
-    "time": "21:45",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1910-ncaab-baylor-bears-missouri-tigers-1/": {
-    "home": "Missouri Tigers",
-    "away": "Baylor Bears",
-    "league": "CFB",
-    "time": "01:30",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1898-basketball-san-antonio-spurs-charlotte-hornets-1/": {
-    "home": "Charlotte Hornets",
-    "away": "San Antonio Spurs",
-    "league": "Basketball",
-    "time": "19:00",
+  "https://sportshaze.link/watch-1896-saudi-pro-league-al-hazem-al-kholood-1/": {
+    "home": "Al Kholood",
+    "away": "Al Hazem",
+    "league": "Saudi Pro League",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -152,11 +125,29 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1909-ncaab-usc-trojans-ole-miss-rebels-1/": {
+    "home": "Ole Miss Rebels",
+    "away": "USC Trojans",
+    "league": "CFB",
+    "time": "21:45",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1910-ncaab-baylor-bears-missouri-tigers-1/": {
+    "home": "Missouri Tigers",
+    "away": "Baylor Bears",
+    "league": "CFB",
+    "time": "01:30",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1911-hockey-pittsburgh-penguins-ottawa-senators-1/": {
     "home": "Ottawa Senators",
     "away": "Pittsburgh Penguins",
     "league": "Hockey",
-    "time": "20:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -165,7 +156,7 @@
     "home": "Detroit Red Wings",
     "away": "Carolina Hurricanes",
     "league": "Hockey",
-    "time": "20:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -174,7 +165,7 @@
     "home": "Tampa Bay Lightning",
     "away": "Montreal Canadiens",
     "league": "Hockey",
-    "time": "20:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -183,7 +174,7 @@
     "home": "Columbus Blue Jackets",
     "away": "Washington Capitals",
     "league": "Hockey",
-    "time": "20:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -229,6 +220,15 @@
     "away": "UConn Huskies",
     "league": "NCAAB",
     "time": "01:00",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1920-nfl-baltimore-ravens-cincinnati-bengals-1/": {
+    "home": "Cincinnati Bengals",
+    "away": "Baltimore Ravens",
+    "league": "NFL",
+    "time": "02:15",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

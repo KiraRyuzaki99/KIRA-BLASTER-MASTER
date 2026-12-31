@@ -1,45 +1,9 @@
 {
-  "https://sportshaze.link/watch-1898-basketball-san-antonio-spurs-charlotte-hornets-1/": {
-    "home": "Charlotte Hornets",
-    "away": "San Antonio Spurs",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1907-ncaab-florida-gators-nebraska-cornhuskers-1/": {
-    "home": "Nebraska Cornhuskers",
-    "away": "Florida Gators",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1908-ncaab-smu-mustangs-ucla-bruins-1/": {
-    "home": "UCLA Bruins",
-    "away": "SMU Mustangs",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1911-hockey-pittsburgh-penguins-ottawa-senators-1/": {
-    "home": "Ottawa Senators",
-    "away": "Pittsburgh Penguins",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1899-basketball-milwaukee-bucks-atlanta-hawks-1/": {
     "home": "Atlanta Hawks",
     "away": "Milwaukee Bucks",
-    "league": "Basketball",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -47,8 +11,8 @@
   "https://sportshaze.link/watch-1900-basketball-la-clippers-cleveland-cavaliers-1/": {
     "home": "Cleveland Cavaliers",
     "away": "LA Clippers",
-    "league": "Basketball",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -56,8 +20,8 @@
   "https://sportshaze.link/watch-1901-basketball-orlando-magic-indiana-pacers-1/": {
     "home": "Indiana Pacers",
     "away": "Orlando Magic",
-    "league": "Basketball",
-    "time": "21:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -65,8 +29,8 @@
   "https://sportshaze.link/watch-1902-basketball-denver-nuggets-minnesota-timberwolves-1/": {
     "home": "Minnesota Timberwolves",
     "away": "Denver Nuggets",
-    "league": "Basketball",
-    "time": "22:00",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -107,11 +71,29 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1898-basketball-san-antonio-spurs-charlotte-hornets-1/": {
+    "home": "Charlotte Hornets",
+    "away": "San Antonio Spurs",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1908-ncaab-smu-mustangs-ucla-bruins-1/": {
+    "home": "UCLA Bruins",
+    "away": "SMU Mustangs",
+    "league": "CFB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1909-ncaab-usc-trojans-ole-miss-rebels-1/": {
     "home": "Ole Miss Rebels",
     "away": "USC Trojans",
     "league": "CFB",
-    "time": "21:45",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -121,6 +103,24 @@
     "away": "Baylor Bears",
     "league": "CFB",
     "time": "01:30",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1907-ncaab-florida-gators-nebraska-cornhuskers-1/": {
+    "home": "Nebraska Cornhuskers",
+    "away": "Florida Gators",
+    "league": "CFB",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1911-hockey-pittsburgh-penguins-ottawa-senators-1/": {
+    "home": "Ottawa Senators",
+    "away": "Pittsburgh Penguins",
+    "league": "Hockey",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -156,7 +156,7 @@
     "home": "Vegas Golden Knights",
     "away": "St. Louis Blues",
     "league": "Hockey",
-    "time": "21:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

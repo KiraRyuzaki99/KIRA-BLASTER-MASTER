@@ -37,15 +37,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0
 #EXTINF:-1 group-title="Basketball",20:00 - Charlotte Hornets vs San Antonio Spurs
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff9e5b3bdd3.m3u8&name=NBA%20League%20Pass
 
-#EXTINF:-1 group-title="Basketball",20:00 - Stony Brook vs Monmouth
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F81eec810d6.m3u8&name=SportsNet%20New%20York
-
-#EXTINF:-1 group-title="Basketball",20:00 - Stony Brook vs Monmouth
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F32ff1a6fd2.m3u8&name=NBCS%20Philadelphia
-
-#EXTINF:-1 group-title="Basketball",20:00 - Maine Celtics vs Motor City Cruise
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F83e473f50c.m3u8&name=NBCS%20Boston
-
 #EXTINF:-1 group-title="Basketball",21:00 - William and  Mary vs Drexel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fbaeebc67f1.m3u8&name=CBS%20Sports%20Network
 
@@ -59,9 +50,6 @@ https://ondemand.st/embed/?id=nba%2F2026-12-31%2Fmil-atl_540p
 https://ondemand.st/embed/?id=nba%2F2026-12-31%2Fmil-atl%2Faway_540p
 
 #EXTINF:-1 group-title="Basketball",22:00 - Atlanta Hawks vs Milwaukee Bucks
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fcfbbfda8f8.m3u8&name=NBA%20League%20Pass
-
-#EXTINF:-1 group-title="Basketball",22:00 - Atlanta Hawks vs Milwaukee Bucks
 https://ondemand.st/embed/?id=nba%2F2026-12-31%2Fmil-atl%2Faway
 
 #EXTINF:-1 group-title="Basketball",22:00 - Cleveland Cavaliers vs LA Clippers
@@ -72,9 +60,6 @@ https://ondemand.st/embed/?id=nba%2F2026-12-31%2Flac-cle_540p
 
 #EXTINF:-1 group-title="Basketball",22:00 - Cleveland Cavaliers vs LA Clippers
 https://ondemand.st/embed/?id=nba%2F2026-12-31%2Flac-cle%2Faway_540p
-
-#EXTINF:-1 group-title="Basketball",22:00 - Cleveland Cavaliers vs LA Clippers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7ec69e034e.m3u8&name=NBA%20League%20Pass
 
 #EXTINF:-1 group-title="Basketball",22:00 - Cleveland Cavaliers vs LA Clippers
 https://ondemand.st/embed/?id=nba%2F2026-12-31%2Flac-cle%2Faway
@@ -94,6 +79,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0d
 #EXTINF:-1 group-title="Basketball",22:00 - Indiana Pacers vs Orlando Magic
 https://ondemand.st/embed/?id=nba%2F2026-12-31%2Forl-ind%2Faway
 
+#EXTINF:-1 group-title="Basketball",23:00 - Sacramento State vs Cal State-Northridge
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
+
 #EXTINF:-1 group-title="Basketball",23:00 - Minnesota Timberwolves vs Denver Nuggets
 https://ondemand.st/embed/?id=m401910230
 
@@ -105,9 +93,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4d
 
 #EXTINF:-1 group-title="Basketball",23:00 - Minnesota Timberwolves vs Denver Nuggets
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe3c05f3d87.m3u8&name=NBA%20League%20Pass
-
-#EXTINF:-1 group-title="Basketball",23:00 - Sacramento State vs Cal State-Northridge
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
 
 #EXTINF:-1 group-title="Basketball",00:00 - Xavier Musketeers vs UConn Huskies
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F5f3ab15fe7.m3u8&name=FOX%20Sports%201%20USA
@@ -157,47 +142,53 @@ https://ondemand.st/embed/?id=m401893039
 #EXTINF:-1 group-title="Hockey",22:00 - Vegas Golden Knights vs St. Louis Blues
 https://ondemand.st/embed/?id=nhl%2F2026-12-31%2Fstl-vgk_540p
 
-#EXTINF:-1 group-title="Hockey",22:00 - Vegas Golden Knights vs St. Louis Blues
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ed5d30269.m3u8&name=Nova%20Sport%201%20CZ
+#EXTINF:-1 group-title="Football",22:00 - Portmore United vs Arnett Gardens
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F788a666eba.m3u8&name=Server%201
 
-#EXTINF:-1 group-title="Hockey",22:00 - Vegas Golden Knights vs St. Louis Blues
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb1ec718583.m3u8&name=V%20Sport%20Vinter
+#EXTINF:-1 group-title="Football",22:00 - Racing United vs Molynes United
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1a65ab9a28.m3u8&name=Server%201
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - NFL Network
+#EXTINF:-1 group-title="Football",22:00 - Tivoli Gardens vs Tru-Juice
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F68873e0660.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Football",22:00 - Cavalier vs Mount Pleasant
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8686ecb13d.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="24/7-streams",22:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",22:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",22:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Willow
+#EXTINF:-1 group-title="24/7-streams",22:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",22:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",22:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Fox League
+#EXTINF:-1 group-title="24/7-streams",22:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - South Park
+#EXTINF:-1 group-title="24/7-streams",22:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",22:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",22:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",22:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",22:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",21:34 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",22:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

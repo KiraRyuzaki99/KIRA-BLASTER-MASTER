@@ -16,9 +16,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0
 #EXTINF:-1 group-title="Basketball",02:00 - Detroit Pistons vs New Orleans Pelicans
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F619836ea5d.m3u8&name=Sportsnet%20East
 
-#EXTINF:-1 group-title="Basketball",02:00 - Fordham vs Saint Louis
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F81eec810d6.m3u8&name=SportsNet%20New%20York%20USA
-
 #EXTINF:-1 group-title="Basketball",02:30 - Toronto Raptors vs Washington Wizards
 https://ondemand.st/embed/?id=m401910221
 
@@ -86,10 +83,10 @@ https://ondemand.st/embed/?id=nba%2F2026-12-30%2Fphi-phx_540p
 https://ondemand.st/embed/?id=nba%2F2026-12-30%2Fphi-phx%2Faway_540p
 
 #EXTINF:-1 group-title="Basketball",04:00 - Phoenix Suns vs Philadelphia 76ers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F32ff1a6fd2.m3u8&name=NBCS%20Philadelphia
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F176d6d52c2.m3u8&name=ESPN%201%20NL
 
 #EXTINF:-1 group-title="Basketball",04:00 - Phoenix Suns vs Philadelphia 76ers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F176d6d52c2.m3u8&name=ESPN%201%20NL
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F32ff1a6fd2.m3u8&name=NBCS%20Philadelphia
 
 #EXTINF:-1 group-title="Basketball",04:00 - Utah Jazz vs New York Knicks
 https://ondemand.st/embed/?id=m401910224
@@ -112,6 +109,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F3c
 #EXTINF:-1 group-title="Basketball",04:30 - Memphis vs East Carolina
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Faa34b9a933.m3u8&name=Server%201
 
+#EXTINF:-1 group-title="Basketball",05:00 - Coachella Valley Lakers vs Memphis Hustle
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60f7152988.m3u8&name=Spectrum%20SportsNet%20USA
+
 #EXTINF:-1 group-title="Basketball",05:00 - Golden State Warriors vs Houston Rockets
 https://ondemand.st/embed/?id=m401910225
 
@@ -126,9 +126,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F57
 
 #EXTINF:-1 group-title="Basketball",05:00 - Golden State Warriors vs Houston Rockets
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb0362efc67.m3u8&name=Sportsnet%20One
-
-#EXTINF:-1 group-title="Basketball",05:00 - Coachella Valley Lakers vs Memphis Hustle
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60f7152988.m3u8&name=Spectrum%20SportsNet%20USA
 
 #EXTINF:-1 group-title="Basketball",08:30 - Illawarra Hawks vs South East Melbourne Phoenix
 https://ondemand.st/embed/?id=m401875336
@@ -248,6 +245,9 @@ https://ondemand.st/embed/?id=nhl%2F2026-12-30%2Fbuf-fla_540p
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7ec69e034e.m3u8&name=NHL%20Gamecenter
 
 #EXTINF:-1 group-title="Hockey",02:00 - Florida Panthers vs Buffalo Sabres
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F67f7b966e0.m3u8&name=Server%201
+
+#EXTINF:-1 group-title="Hockey",02:00 - Florida Panthers vs Buffalo Sabres
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa27df851ef.m3u8&name=V%20Sport%20Vinter
 
 #EXTINF:-1 group-title="Hockey",02:30 - Boston Bruins vs Edmonton Oilers
@@ -261,6 +261,9 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F26
 
 #EXTINF:-1 group-title="Hockey",02:30 - Boston Bruins vs Edmonton Oilers
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0def19c867.m3u8&name=NHL%20Gamecenter
+
+#EXTINF:-1 group-title="Hockey",02:30 - Boston Bruins vs Edmonton Oilers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F2ea8fc41ec.m3u8&name=Server%201
 
 #EXTINF:-1 group-title="Hockey",04:30 - Vancouver Canucks vs Seattle Kraken
 https://ondemand.st/embed/?id=m401893033
@@ -326,10 +329,10 @@ https://ondemand.st/embed/?id=m401874299
 https://ondemand.st/embed/?id=cfb%2F2026-12-30%2Fmia-utah_540p
 
 #EXTINF:-1 group-title="American-football",02:30 - Utah Utes vs Miami Hurricanes
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F71e77efd3b.m3u8&name=truTV%20USA
 
 #EXTINF:-1 group-title="American-football",02:30 - Utah Utes vs Miami Hurricanes
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F71e77efd3b.m3u8&name=truTV%20USA
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fa3b8955efe.m3u8&name=TSN3
 
 #EXTINF:-1 group-title="American-football",19:00 - Nebraska Cornhuskers vs Florida Gators
 https://ondemand.st/embed/?id=m401874429
@@ -359,10 +362,10 @@ https://ondemand.st/embed/?id=mm-fight-ppv-34386
 https://ondemand.st/embed/?id=aew%2F2026-12-30_540p
 
 #EXTINF:-1 group-title="Fight",03:00 - AEW Wednesday Night Dynamite
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F50360de24a.m3u8&name=RMC%20Sport%201%20France
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd25f2e314a.m3u8&name=TSN2
 
 #EXTINF:-1 group-title="Fight",03:00 - AEW Wednesday Night Dynamite
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd25f2e314a.m3u8&name=TSN2
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F50360de24a.m3u8&name=RMC%20Sport%201%20France
 
 #EXTINF:-1 group-title="Fight",03:00 - AEW Wednesday Night Dynamite
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9009f28f6a.m3u8&name=Fox%20Sports%20Premium%20MX
@@ -409,41 +412,41 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f
 #EXTINF:-1 group-title="Cricket",10:15 - Adelaide Strikers vs Melbourne Stars
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",04:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",04:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",04:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Willow
+#EXTINF:-1 group-title="24/7-streams",04:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",04:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",04:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Fox League
+#EXTINF:-1 group-title="24/7-streams",04:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - South Park
+#EXTINF:-1 group-title="24/7-streams",04:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",04:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",04:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",04:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",04:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",04:09 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",04:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

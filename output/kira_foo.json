@@ -19,7 +19,7 @@
     "end_iso": "2026-12-31T02:35:00.000Z",
     "date": "Thursday, 31 December 2026",
     "time": "02:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/detroit-pistons-vs-new-orleans-pelicans",
     "servers": []
   },
@@ -31,7 +31,7 @@
     "end_iso": "2026-12-31T03:05:00.000Z",
     "date": "Thursday, 31 December 2026",
     "time": "02:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/washington-wizards-vs-toronto-raptors",
     "servers": []
   },
@@ -43,7 +43,7 @@
     "end_iso": "2026-12-31T03:35:00.000Z",
     "date": "Thursday, 31 December 2026",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/chicago-bulls-vs-boston-celtics",
     "servers": []
   },
@@ -105,6 +105,30 @@
     "time": "22:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/atlanta-hawks-vs-milwaukee-bucks",
+    "servers": []
+  },
+  {
+    "title": "LA Clippers Cleveland Cavaliers",
+    "category": "LA Clippers",
+    "logo": "https://cdn.img4every1.org/team/la-clippers/logo.webp",
+    "start_iso": "2026-12-31T20:00:00.000Z",
+    "end_iso": "2026-12-31T22:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/la-clippers-vs-cleveland-cavaliers",
+    "servers": []
+  },
+  {
+    "title": "Indiana Pacers Orlando Magic",
+    "category": "Indiana Pacers",
+    "logo": "https://cdn.img4every1.org/team/indiana-pacers/logo.webp",
+    "start_iso": "2026-12-31T20:00:00.000Z",
+    "end_iso": "2026-12-31T22:35:00.000Z",
+    "date": "Thursday, 31 December 2026",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/indiana-pacers-vs-orlando-magic",
     "servers": []
   },
   {

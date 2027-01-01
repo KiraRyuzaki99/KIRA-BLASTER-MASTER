@@ -12,18 +12,6 @@
     "servers": []
   },
   {
-    "title": "Minnesota Timberwolves Denver Nuggets",
-    "category": "Minnesota Timberwolves",
-    "logo": "https://cdn.img4every1.org/team/minnesota-timberwolves/logo.webp",
-    "start_iso": "2026-12-31T21:00:00.000Z",
-    "end_iso": "2026-12-31T23:35:00.000Z",
-    "date": "Thursday, 31 December 2026",
-    "time": "23:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/minnesota-timberwolves-vs-denver-nuggets",
-    "servers": []
-  },
-  {
     "title": "Brooklyn Nets Sacramento Kings",
     "category": "Brooklyn Nets",
     "logo": "https://cdn.img4every1.org/team/brooklyn-nets/logo.webp",
@@ -43,7 +31,7 @@
     "end_iso": "2027-01-01T03:35:00.000Z",
     "date": "Friday, 01 January 2027",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/los-angeles-lakers-vs-new-orleans-pelicans",
     "servers": []
   },
@@ -55,7 +43,7 @@
     "end_iso": "2027-01-01T03:35:00.000Z",
     "date": "Friday, 01 January 2027",
     "time": "03:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/oklahoma-city-thunder-vs-miami-heat",
     "servers": []
   },
@@ -144,6 +132,30 @@
     "servers": []
   },
   {
+    "title": "Houston Rockets Dallas Mavericks",
+    "category": "Houston Rockets",
+    "logo": "https://cdn.img4every1.org/team/houston-rockets/logo.webp",
+    "start_iso": "2027-01-02T01:30:00.000Z",
+    "end_iso": "2027-01-02T04:05:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "03:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/houston-rockets-vs-dallas-mavericks",
+    "servers": []
+  },
+  {
+    "title": "Boston Celtics Utah Jazz",
+    "category": "Boston Celtics",
+    "logo": "https://cdn.img4every1.org/team/boston-celtics/logo.webp",
+    "start_iso": "2027-01-02T02:30:00.000Z",
+    "end_iso": "2027-01-02T05:05:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "04:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/boston-celtics-vs-utah-jazz",
+    "servers": []
+  },
+  {
     "title": "Manchester United Brighton & Hove Albion",
     "category": "Manchester United",
     "logo": "https://cdn.img4every1.org/team/manchester-united/logo.webp",
@@ -225,6 +237,18 @@
     "time": "19:30",
     "status": "next",
     "event_url": "https://footystreams.st/events/aston-villa-vs-bournemouth",
+    "servers": []
+  },
+  {
+    "title": "Charlotte Hornets Cleveland Cavaliers",
+    "category": "Charlotte Hornets",
+    "logo": "https://cdn.img4every1.org/team/charlotte-hornets/logo.webp",
+    "start_iso": "2027-01-02T18:00:00.000Z",
+    "end_iso": "2027-01-02T20:35:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "20:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/charlotte-hornets-vs-cleveland-cavaliers",
     "servers": []
   },
   {

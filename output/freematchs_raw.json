@@ -41,82 +41,6 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2493869",
-      "strTimestamp": "2027-01-01T13:00:00",
-      "strEvent": "Hapoel Kfar Saba vs Maccabi Herzliya",
-      "strSport": "Soccer",
-      "strLeague": "Israeli Liga Leumit",
-      "strLeagueBadge": "/api/img.php?p=2b7d2c104e0012b1829dc87ceb39692e.png",
-      "strHomeTeam": "Hapoel Kfar Saba",
-      "strAwayTeam": "Maccabi Herzliya",
-      "intHomeScore": "0",
-      "intAwayScore": "0",
-      "dateEvent": "2027-01-01",
-      "strTime": "13:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=77302b324592c27fdba077cdde9409e1.png",
-      "strAwayTeamBadge": "/api/img.php?p=ad0974e32a48541cdec7ce1e051edf8e.png",
-      "strThumb": "",
-      "strStatus": "1H",
-      "featured": false,
-      "strProgress": "1",
-      "streams": [
-        {
-          "tier": "owner",
-          "name": "5Sport IL",
-          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
-          "language": "il",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "name": "5Plus IL",
-          "url": "https://liveon1.li/sonic/index.php?a=532703867",
-          "language": "il",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
-      "idEvent": "2493872",
-      "strTimestamp": "2027-01-01T13:00:00",
-      "strEvent": "Hapoel Ra'anana vs Hapoel Afula",
-      "strSport": "Soccer",
-      "strLeague": "Israeli Liga Leumit",
-      "strLeagueBadge": "/api/img.php?p=2b7d2c104e0012b1829dc87ceb39692e.png",
-      "strHomeTeam": "Hapoel Ra'anana",
-      "strAwayTeam": "Hapoel Afula",
-      "intHomeScore": "0",
-      "intAwayScore": "0",
-      "dateEvent": "2027-01-01",
-      "strTime": "13:00:00",
-      "strHomeTeamBadge": "/api/img.php?p=12df0683abb41065e5b5aabb33bc8e22.png",
-      "strAwayTeamBadge": "/api/img.php?p=92f4a2c4592ed4c2a69afba434d4a32f.png",
-      "strThumb": "",
-      "strStatus": "1H",
-      "featured": false,
-      "strProgress": "1",
-      "streams": [
-        {
-          "tier": "owner",
-          "name": "5Stars IL",
-          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
-          "language": "il",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "2494187",
       "strTimestamp": "2027-01-01T20:00:00",
       "strEvent": "Leeds United vs Everton",
@@ -391,16 +315,16 @@
       "strLeagueBadge": "/api/img.php?p=03cf9d329fb29323090e60b0e428ac71.png",
       "strHomeTeam": "Accrington Stanley",
       "strAwayTeam": "Shrewsbury Town",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "0",
       "dateEvent": "2027-01-01",
       "strTime": "15:00:00",
       "strHomeTeamBadge": "/api/img.php?p=f7e4642cfa97501a175265cf99ccacf3.png",
       "strAwayTeamBadge": "/api/img.php?p=736ca9c4af104571446bdf5429d4bb06.png",
       "strThumb": "/api/img.php?p=2e78f480c33cc1190614a4719499a879.jpg",
-      "strStatus": "NS",
+      "strStatus": "1H",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "1",
       "epg_added": [
         "173",
         "100",
@@ -444,7 +368,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2501539",
@@ -619,129 +543,6 @@
         }
       ],
       "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2501542",
-      "strTimestamp": "2027-01-01T12:30:00",
-      "strEvent": "Millwall vs Wolverhampton Wanderers",
-      "strSport": "Soccer",
-      "strLeague": "English League Championship",
-      "strLeagueBadge": "/api/img.php?p=d5b4338a3383eddc2041c19e95b215d6.png",
-      "strHomeTeam": "Millwall",
-      "strAwayTeam": "Wolverhampton Wanderers",
-      "intHomeScore": "2",
-      "intAwayScore": "0",
-      "dateEvent": "2027-01-01",
-      "strTime": "12:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=4bcdbe1c8448dad0b16965a482cec7ae.png",
-      "strAwayTeamBadge": "/api/img.php?p=a63b74c43e16b378ce26bed6c5526f14.png",
-      "strThumb": "/api/img.php?p=42a7022d24d4bc8ee98475b7a6839e6c.jpg",
-      "strStatus": "1H",
-      "featured": false,
-      "strProgress": "32",
-      "epg_added": [
-        "s_1794943295_b35a56",
-        "116",
-        "s_1796499628_51a288",
-        "s_1796499661_f4d204",
-        "s_1797524447_0c91aa",
-        "323",
-        "s_1795122996_aefa50",
-        "s_1794795126_ad29ff"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "TVP Sport",
-          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
-          "language": "PL",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Top Event",
-          "url": "https://liveon1.li/sonic/index.php?a=1694005054",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN Mexico",
-          "url": "https://liveon1.li/sonic/index.php?a=1881181403",
-          "language": "MX",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 116,
-          "name": "Sky Sports Premier League Alemania",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal27_3",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 323,
-          "name": "Sky Sports Football",
-          "url": "https://asiria.is/skyfootball.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
     },
     {
       "idEvent": "2501548",
@@ -1108,16 +909,16 @@
       "strLeagueBadge": "/api/img.php?p=25ef85923818dbbf733667d8ec18cbe7.png",
       "strHomeTeam": "Neom",
       "strAwayTeam": "Al-Ahli",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "1",
       "dateEvent": "2027-01-01",
       "strTime": "14:00:00",
       "strHomeTeamBadge": "/api/img.php?p=7acd82e770239678681c700856f32a84.png",
       "strAwayTeamBadge": "/api/img.php?p=b970e4e2503f82dbe33901d7d590b668.png",
       "strThumb": "/api/img.php?p=8b236f46482e15efb4a65070160dc240.jpg",
-      "strStatus": "PST",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "45",
       "epg_added": [
         "187",
         "s_1796499707_e08d30",
@@ -1196,7 +997,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2602140",
@@ -4588,51 +4389,38 @@
       "eventState": "scheduled"
     },
     {
-      "idEvent": "2602141",
-      "strTimestamp": "2027-01-02T00:30:00",
-      "strEvent": "Detroit Pistons vs Orlando Magic",
+      "idEvent": "2597018",
+      "strTimestamp": "2027-01-02T18:00:00",
+      "strEvent": "Maine Celtics vs Motor City Cruise",
       "strSport": "Basketball",
-      "strLeague": "NBA",
-      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
-      "strHomeTeam": "Detroit Pistons",
-      "strAwayTeam": "Orlando Magic",
+      "strLeague": "NBA G League",
+      "strLeagueBadge": "/api/img.php?p=363b1eccba824197a02f036daffd5f64.png",
+      "strHomeTeam": "Maine Celtics",
+      "strAwayTeam": "Motor City Cruise",
       "intHomeScore": null,
       "intAwayScore": null,
       "dateEvent": "2027-01-02",
-      "strTime": "00:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=e81db71025932816e61108ea46a30b52.png",
-      "strAwayTeamBadge": "/api/img.php?p=c583714674ba83065a101c24fb438a4b.png",
-      "strThumb": "/api/img.php?p=c4de471068699f6fdc5d2c1255ccb607.jpg",
+      "strTime": "18:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=b06dca85664fdc55387c752d6c62584c.png",
+      "strAwayTeamBadge": "/api/img.php?p=d8926de2ab7633e2ce4c148a1bd26d59.png",
+      "strThumb": "/api/img.php?p=5f37736dc23b07972be5e2df2b77ba30.jpg",
       "strStatus": "NS",
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "138",
-        "s_1795110083_47eef7"
+        "s_1795109971_c40727"
       ],
       "streams": [
         {
           "tier": "admin",
-          "name": "5Stars IL",
-          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "name": "5Gold IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1465581094",
           "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 138,
-          "name": "5Stars Israel",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
-          "language": "IL",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
         }
       ],
       "eventState": "scheduled"
@@ -5579,6 +5367,43 @@
           "name": "FloHockey",
           "url": "https://liveon1.li/sonic/index.php?a=1524914506",
           "language": "US",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2592138",
+      "strTimestamp": "2027-01-02T20:30:00",
+      "strEvent": "Detroit Red Wings vs Edmonton Oilers",
+      "strSport": "Ice Hockey",
+      "strLeague": "NHL",
+      "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
+      "strHomeTeam": "Detroit Red Wings",
+      "strAwayTeam": "Edmonton Oilers",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-02",
+      "strTime": "20:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=231a0b9a3bffcb5d38ffd5434da6cb3a.png",
+      "strAwayTeamBadge": "/api/img.php?p=0b177dc0abbbfcfaf60211adce63eda9.png",
+      "strThumb": "/api/img.php?p=fea8478a6d686a3552d9b8cca5137a4b.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "s_1795109971_c40727"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Gold IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1465581094",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -6839,15 +6664,40 @@
       "strProgress": "",
       "epg_added": [
         "101",
-        "334"
+        "334",
+        "176",
+        "s_1795109939_dc88a5"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "5Plus IL",
+          "url": "https://liveon1.li/sonic/index.php?a=532703867",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 101,
           "name": "Arena Sports 3 Croacia (Geo Europa)",
           "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal4_3",
           "language": "HR",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 176,
+          "name": "5Plus Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222319",
+          "language": "IL",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -6892,7 +6742,9 @@
         "89",
         "s_1795150758_1e4bf6",
         "117",
-        "s_1793915953_dd6791"
+        "s_1793915953_dd6791",
+        "176",
+        "s_1795109939_dc88a5"
       ],
       "streams": [
         {
@@ -6918,6 +6770,17 @@
           "priority": "first"
         },
         {
+          "tier": "admin",
+          "name": "5Plus IL",
+          "url": "https://liveon1.li/sonic/index.php?a=532703867",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
           "tier": "owner",
           "channel_id": 89,
           "name": "Bein Sports MENA 1",
@@ -6935,6 +6798,18 @@
           "name": "ESPN 2 Argentina",
           "url": "https://freematchs26.blogspot.com/p/zo.html?id=2",
           "language": "AR",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 176,
+          "name": "5Plus Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222319",
+          "language": "IL",
           "geo_note": "",
           "owner_username": "qrufafzs",
           "owner_display_name": "SportsLLED",
@@ -7368,7 +7243,8 @@
         "188",
         "187",
         "s_1796499707_e08d30",
-        "87"
+        "87",
+        "s_1795109701_2d5fbe"
       ],
       "streams": [
         {
@@ -7376,6 +7252,17 @@
           "name": "Sportdigital Fussball",
           "url": "https://liveon1.li/sonic/index.php?a=186985143",
           "language": "DE",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Live IL",
+          "url": "https://liveon1.li/sonic/index.php?a=925904115",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -7605,9 +7492,21 @@
       "strProgress": "",
       "api_time_prev": "2027-01-03T16:00:00",
       "epg_added": [
-        "95"
+        "95",
+        "s_1797524183_235730"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "Nova Sport 3",
+          "url": "https://liveon1.li/sonic/index.php?a=258842203",
+          "language": "CZ",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 95,
@@ -8569,6 +8468,56 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2597026",
+      "strTimestamp": "2027-01-03T18:00:00",
+      "strEvent": "Maine Celtics vs Long Island Nets",
+      "strSport": "Basketball",
+      "strLeague": "NBA G League",
+      "strLeagueBadge": "/api/img.php?p=363b1eccba824197a02f036daffd5f64.png",
+      "strHomeTeam": "Maine Celtics",
+      "strAwayTeam": "Long Island Nets",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-03",
+      "strTime": "18:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=b06dca85664fdc55387c752d6c62584c.png",
+      "strAwayTeamBadge": "/api/img.php?p=192d25aa047970b5f59514c851d620c2.png",
+      "strThumb": "/api/img.php?p=4b64f35ff8bbfe8588c6fe99661e078d.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2602150",
       "strTimestamp": "2027-01-03T00:30:00",
       "strEvent": "Atlanta Hawks vs Dallas Mavericks",
@@ -8662,6 +8611,56 @@
           "owner_display_name": "TipoEdge",
           "owner_rank": 1,
           "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
+      "idEvent": "2602153",
+      "strTimestamp": "2027-01-03T01:30:00",
+      "strEvent": "Golden State Warriors vs Brooklyn Nets",
+      "strSport": "Basketball",
+      "strLeague": "NBA",
+      "strLeagueBadge": "/api/img.php?p=5496bcc4d15b943722d38f8ac9113fa2.png",
+      "strHomeTeam": "Golden State Warriors",
+      "strAwayTeam": "Brooklyn Nets",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-03",
+      "strTime": "01:30:00",
+      "strHomeTeamBadge": "/api/img.php?p=d2f9740b66c186ad85694ef99c0a87a2.png",
+      "strAwayTeamBadge": "/api/img.php?p=ed3bcfa49750aa0c650c6c379de662c8.png",
+      "strThumb": "/api/img.php?p=829d5fc9922fbe670f58ab0a8e8092c7.jpg",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "138",
+        "s_1795110083_47eef7"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Stars IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1407922938",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 138,
+          "name": "5Stars Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222320",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
         }
       ],
       "eventState": "scheduled"
@@ -8864,7 +8863,8 @@
         "s_1797523951_5ba1d3",
         "100",
         "323",
-        "s_1795122996_aefa50"
+        "s_1795122996_aefa50",
+        "s_1795109701_2d5fbe"
       ],
       "streams": [
         {
@@ -8883,6 +8883,17 @@
           "name": "ESPN 5 Colombia",
           "url": "https://liveon1.li/sonic/index.php?a=1382713032",
           "language": "CO",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Live IL",
+          "url": "https://liveon1.li/sonic/index.php?a=925904115",
+          "language": "il",
           "geo_note": "",
           "owner_username": "TipoEdge",
           "owner_display_name": "TipoEdge",
@@ -10661,6 +10672,56 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2629265",
+      "strTimestamp": "2027-01-03T19:00:00",
+      "strEvent": "Minnesota Frost vs San Jose Sea Lions",
+      "strSport": "Ice Hockey",
+      "strLeague": "American PWHL",
+      "strLeagueBadge": "/api/img.php?p=c48221a1ff101306e37e61daee2a2eb1.png",
+      "strHomeTeam": "Minnesota Frost",
+      "strAwayTeam": "San Jose Sea Lions",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-03",
+      "strTime": "19:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=b4a844561640e3e71349c3cac7ce5dfb.png",
+      "strAwayTeamBadge": "/api/img.php?p=d5598a8e7a4fb34aaf0873dbc0724ffd.png",
+      "strThumb": "",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "epg_added": [
+        "176",
+        "s_1795109939_dc88a5"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "5Plus IL",
+          "url": "https://liveon1.li/sonic/index.php?a=532703867",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "owner",
+          "channel_id": 176,
+          "name": "5Plus Israel",
+          "url": "https://freematchs26.blogspot.com/p/zo.html?id=22222319",
+          "language": "IL",
+          "geo_note": "",
+          "owner_username": "qrufafzs",
+          "owner_display_name": "SportsLLED",
+          "owner_rank": 1,
+          "priority": "normal"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2550163",
       "strTimestamp": "2027-01-03T14:00:00",
       "strEvent": "Stormers vs Bulls",
@@ -11069,9 +11130,33 @@
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "179"
+        "179",
+        "s_1795107830_25d8e0",
+        "s_1795108897_96dfbc"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "Sport 5 IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1237812243",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
+        {
+          "tier": "admin",
+          "name": "5Sport IL",
+          "url": "https://liveon1.li/sonic/index.php?a=1676185591",
+          "language": "il",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 179,
@@ -12481,55 +12566,6 @@
       "eventState": "live"
     },
     {
-      "idEvent": "m_1798457016_935db266",
-      "strHomeTeam": "",
-      "strAwayTeam": "",
-      "strStatus": "NS",
-      "strProgress": "",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "strThumb": "",
-      "strLeagueBadge": "",
-      "strHomeTeamBadge": "",
-      "strAwayTeamBadge": "",
-      "manual": true,
-      "featured": false,
-      "strEvent": "Baal / GP Sven Nys (Bélgica) - Carrera femenina",
-      "strLeague": "X2O Trofee Ciclocross",
-      "strSport": "Cycling",
-      "dateEvent": "2027-01-01",
-      "strTime": "12:45:00",
-      "strTimestamp": "2027-01-01T12:45:00",
-      "strEndTimestamp": "2027-01-01T14:00:00",
-      "streams": [
-        {
-          "tier": "owner",
-          "channel_id": 269,
-          "name": "Eurosport 2 ES",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal14_2",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 272,
-          "name": "P36 Eurosport 2 ES",
-          "url": "https://freematchs26.blogspot.com/p/zo.html?id=a36",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
-      "eventState": "live"
-    },
-    {
       "idEvent": "m_1798457053_403a1e48",
       "strHomeTeam": "",
       "strAwayTeam": "",
@@ -12576,7 +12612,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "m_1798622168_50bbe7b4",

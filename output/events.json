@@ -1,202 +1,207 @@
 {
-  "generated_at": "2027-01-01T13:03:28.141479+00:00",
+  "generated_at": "2027-01-01T15:03:24.938670+00:00",
   "count": 32,
-  "with_servers": 0,
+  "with_servers": 20,
   "events": [
-    {
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1922-efl-championship-wolverhampton-wanderers-millwall-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Abha",
-      "away": "Al Fateh",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1934-saudi-pro-league-al-fateh-abha-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Leeds United",
-      "away": "Everton",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "time": "",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1921-premier-league-everton-leeds-united-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
     {
       "home": "Birmingham City",
       "away": "Portsmouth",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
+      "status": "LIVE",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1923-efl-championship-portsmouth-birmingham-city-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch3.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Bristol City",
       "away": "West Ham United",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
+      "status": "LIVE",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1924-efl-championship-west-ham-united-bristol-city-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch4.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Derby County",
       "away": "Blackburn Rovers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
+      "status": "LIVE",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1925-efl-championship-blackburn-rovers-derby-county-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch5.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Middlesbrough",
       "away": "Preston North End",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
-      "league": "EFL Championship",
+      "status": "LIVE",
+      "league": "Unknown",
       "page_url": "https://sportshaze.link/watch-1926-efl-championship-preston-north-end-middlesbrough-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch6.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Norwich City",
       "away": "Lincoln City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1927-efl-championship-lincoln-city-norwich-city-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch8.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Southampton",
       "away": "Cardiff City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1928-efl-championship-cardiff-city-southampton-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch9.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Swansea City",
       "away": "Charlton Athletic",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1929-efl-championship-charlton-athletic-swansea-city-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch9.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Watford",
       "away": "Queens Park Rangers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1930-efl-championship-queens-park-rangers-watford-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch10.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "West Bromwich Albion",
       "away": "Stoke City",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1931-efl-championship-stoke-city-west-bromwich-albion-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch11.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Wrexham",
       "away": "Bolton Wanderers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-      "time": "16:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1932-efl-championship-bolton-wanderers-wrexham-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch12.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Burnley",
@@ -209,6 +214,26 @@
       "league": "EFL Championship",
       "page_url": "https://sportshaze.link/watch-1933-efl-championship-sheffield-united-burnley-1/",
       "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch14.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Millwall",
+      "away": "Wolverhampton Wanderers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "EFL Championship",
+      "page_url": "https://sportshaze.link/watch-1922-efl-championship-wolverhampton-wanderers-millwall-1/",
+      "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
       "ready_hint": false
@@ -218,15 +243,20 @@
       "away": "Al Ahli",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-      "time": "15:00",
+      "time": "",
       "next_day": false,
-      "status": "NEXT",
+      "status": "LIVE",
       "league": "Saudi Pro League",
       "page_url": "https://sportshaze.link/watch-1935-saudi-pro-league-al-ahli-neom-sc-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/blog-page_13.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Al Nassr",
@@ -239,9 +269,49 @@
       "league": "Saudi Pro League",
       "page_url": "https://sportshaze.link/watch-1936-saudi-pro-league-al-hilal-al-nassr-1/",
       "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch15.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Abha",
+      "away": "Al Fateh",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Saudi Pro League",
+      "page_url": "https://sportshaze.link/watch-1934-saudi-pro-league-al-fateh-abha-1/",
+      "source_category": "ALL",
       "servers": [],
       "resolved_at": null,
       "ready_hint": false
+    },
+    {
+      "home": "Leeds United",
+      "away": "Everton",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "time": "21:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Premier League",
+      "page_url": "https://sportshaze.link/watch-1921-premier-league-everton-leeds-united-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch2.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
     },
     {
       "home": "Washington Wizards",
@@ -254,9 +324,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1937-basketball-san-antonio-spurs-washington-wizards-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch17.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Detroit Pistons",
@@ -269,9 +344,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1938-basketball-orlando-magic-detroit-pistons-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch18.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Toronto Raptors",
@@ -284,9 +364,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1939-basketball-la-clippers-toronto-raptors-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch19.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Milwaukee Bucks",
@@ -299,9 +384,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1940-basketball-philadelphia-76ers-milwaukee-bucks-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch20.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Houston Rockets",
@@ -314,9 +404,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1941-basketball-dallas-mavericks-houston-rockets-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch21.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Utah Jazz",
@@ -329,9 +424,14 @@
       "league": "Basketball",
       "page_url": "https://sportshaze.link/watch-1942-basketball-boston-celtics-utah-jazz-1/",
       "source_category": "ALL",
-      "servers": [],
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch22.html"
+        }
+      ],
       "resolved_at": null,
-      "ready_hint": false
+      "ready_hint": true
     },
     {
       "home": "Notre Dame Fighting Irish",
@@ -454,21 +554,6 @@
       "ready_hint": false
     },
     {
-      "home": "Utah State Aggies",
-      "away": "Westminster (UT) Griffins",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
-      "away_logo": "",
-      "time": "22:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "NCAAB",
-      "page_url": "https://sportshaze.link/watch-1951-ncaab-westminster-ut-griffins-utah-state-aggies-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
       "home": "Gloucester Rugby",
       "away": "Bristol Rugby",
       "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
@@ -478,6 +563,21 @@
       "status": "NEXT",
       "league": "Rugby",
       "page_url": "https://sportshaze.link/watch-1952-rugby-gloucester-rugby-bristol-rugby-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Utah State Aggies",
+      "away": "Westminster (UT) Griffins",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+      "away_logo": "",
+      "time": "22:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "NCAAB",
+      "page_url": "https://sportshaze.link/watch-1953-ncaab-westminster-ut-griffins-utah-state-aggies-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

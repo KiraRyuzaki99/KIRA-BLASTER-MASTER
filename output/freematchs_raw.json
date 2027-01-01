@@ -49,16 +49,16 @@
       "strLeagueBadge": "/api/img.php?p=aeaea5a7930a92e640954a6716ea75a8.png",
       "strHomeTeam": "Leeds United",
       "strAwayTeam": "Everton",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "3",
+      "intAwayScore": "0",
       "dateEvent": "2027-01-01",
       "strTime": "20:00:00",
       "strHomeTeamBadge": "/api/img.php?p=a72859d9e84264d8e7a9d5b120c531a5.png",
       "strAwayTeamBadge": "/api/img.php?p=0a9b8fb4b7c64f7c37185ccbced9a9d2.png",
       "strThumb": "/api/img.php?p=604ea2f0b64f85eff69281519ac422cb.jpg",
-      "strStatus": "NS",
+      "strStatus": "HT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "45",
       "epg_added": [
         "89",
         "118",
@@ -304,180 +304,6 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
-    },
-    {
-      "idEvent": "2501539",
-      "strTimestamp": "2027-01-01T17:30:00",
-      "strEvent": "Burnley vs Sheffield United",
-      "strSport": "Soccer",
-      "strLeague": "English League Championship",
-      "strLeagueBadge": "/api/img.php?p=d5b4338a3383eddc2041c19e95b215d6.png",
-      "strHomeTeam": "Burnley",
-      "strAwayTeam": "Sheffield United",
-      "intHomeScore": "2",
-      "intAwayScore": "2",
-      "dateEvent": "2027-01-01",
-      "strTime": "17:30:00",
-      "strHomeTeamBadge": "/api/img.php?p=117bc79e40cee500e3308c09a8ab4f25.png",
-      "strAwayTeamBadge": "/api/img.php?p=8a5eba10bfe3fe6b744828e2f0133ca2.png",
-      "strThumb": "/api/img.php?p=90dde99e287bfeeead2e337e8ecac161.jpg",
-      "strStatus": "2H",
-      "featured": false,
-      "strProgress": "74",
-      "epg_added": [
-        "95",
-        "324",
-        "s_1797523889_d98b4f",
-        "116",
-        "s_1796499628_51a288",
-        "s_1796499661_f4d204",
-        "s_1797524447_0c91aa",
-        "323",
-        "98",
-        "99",
-        "s_1795122996_aefa50"
-      ],
-      "streams": [
-        {
-          "tier": "admin",
-          "name": "ESPN Brasil",
-          "url": "https://liveon1.li/sonic/index.php?a=1163492564",
-          "language": "BR",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Top Event",
-          "url": "https://liveon1.li/sonic/index.php?a=1694005054",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Premier League",
-          "url": "https://liveon1.li/sonic/index.php?a=1747153233",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "ESPN 5 Colombia",
-          "url": "https://liveon1.li/sonic/index.php?a=1382713032",
-          "language": "CO",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "admin",
-          "name": "Sky Sport Top Event",
-          "url": "https://liveon1.li/sonic/index.php?a=1694005054",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "TipoEdge",
-          "owner_display_name": "TipoEdge",
-          "owner_rank": 1,
-          "priority": "first"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 95,
-          "name": "Bein Sports 3 Australia",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal16_3",
-          "language": "AU",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 98,
-          "name": "CBS Sports Golazo",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal25",
-          "language": "ES",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 99,
-          "name": "Arena Sports 1 Croacia (Geo Europa)",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal4_1",
-          "language": "HR",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "owner",
-          "channel_id": 116,
-          "name": "Sky Sports Premier League Alemania",
-          "url": "https://freematchs26.blogspot.com/p/c1.html?id=canal27_3",
-          "language": "DE",
-          "geo_note": "",
-          "owner_username": "qrufafzs",
-          "owner_display_name": "SportsLLED",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 323,
-          "name": "Sky Sports Football",
-          "url": "https://asiria.is/skyfootball.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        },
-        {
-          "tier": "other",
-          "channel_id": 324,
-          "name": "Sky Sports Main Event",
-          "url": "https://asiria.is/skymain.php",
-          "language": "GB",
-          "geo_note": "",
-          "owner_username": "antenasport2",
-          "owner_display_name": "Antena",
-          "owner_rank": 1,
-          "priority": "normal"
-        }
-      ],
       "eventState": "live"
     },
     {
@@ -572,16 +398,16 @@
       "strLeagueBadge": "/api/img.php?p=ac260a0eb011b68b424fa3bac53e090c.png",
       "strHomeTeam": "Toronto Marlies",
       "strAwayTeam": "Charlotte Checkers",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "3",
       "dateEvent": "2027-01-01",
       "strTime": "19:00:00",
       "strHomeTeamBadge": "/api/img.php?p=1e1ef982f857d72feb7e504c967a0745.png",
       "strAwayTeamBadge": "/api/img.php?p=7495b6419e87d3034aea1326684fae98.png",
       "strThumb": "/api/img.php?p=635f79cdb7feb3e373f3d405a6b5c63e.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "streams": [
         {
           "tier": "admin",
@@ -595,7 +421,7 @@
           "priority": "first"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2592133",
@@ -606,16 +432,16 @@
       "strLeagueBadge": "/api/img.php?p=7156f5c8a382d5d434852aa1e3508853.png",
       "strHomeTeam": "Nashville Predators",
       "strAwayTeam": "Florida Panthers",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "3",
+      "intAwayScore": "2",
       "dateEvent": "2027-01-01",
       "strTime": "19:00:00",
       "strHomeTeamBadge": "/api/img.php?p=7abca282b07be70d21afe35f36aba945.png",
       "strAwayTeamBadge": "/api/img.php?p=2eb447952b132e8662de35ecf64e6c7a.png",
       "strThumb": "/api/img.php?p=dd0e2b203d1182018afaf9828537df3a.jpg",
-      "strStatus": "NS",
+      "strStatus": "BT",
       "featured": false,
-      "strProgress": "",
+      "strProgress": "20",
       "epg_added": [
         "100"
       ],
@@ -633,7 +459,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2553422",
@@ -684,7 +510,7 @@
           "priority": "normal"
         }
       ],
-      "eventState": "scheduled"
+      "eventState": "live"
     },
     {
       "idEvent": "2482298",
@@ -2613,14 +2439,14 @@
       "strLeagueBadge": "/api/img.php?p=b4872fbf0f82f7188d079edff8d12543.png",
       "strHomeTeam": "Notre Dame",
       "strAwayTeam": "Iowa",
-      "intHomeScore": "14",
-      "intAwayScore": "6",
+      "intHomeScore": "34",
+      "intAwayScore": "21",
       "dateEvent": "2027-01-01",
       "strTime": "17:00:00",
       "strHomeTeamBadge": "/api/img.php?p=fc33902d012498f26b2b2aa0a35db4a2.png",
       "strAwayTeamBadge": "/api/img.php?p=315dd220542ff82ea8c934db6d4196f1.png",
       "strThumb": "",
-      "strStatus": "Q2",
+      "strStatus": "Q4",
       "featured": false,
       "strProgress": "",
       "epg_added": [
@@ -11187,6 +11013,44 @@
       "eventState": "scheduled"
     },
     {
+      "idEvent": "2660005",
+      "strTimestamp": "2027-01-05T19:00:00",
+      "strEvent": "Legia Warszawa vs BK Sabah",
+      "strSport": "Basketball",
+      "strLeague": "Basketball Champions League",
+      "strLeagueBadge": "/api/img.php?p=3d7432081a74e7935e8df832e6ef9232.png",
+      "strHomeTeam": "Legia Warszawa",
+      "strAwayTeam": "BK Sabah",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "dateEvent": "2027-01-05",
+      "strTime": "19:00:00",
+      "strHomeTeamBadge": "/api/img.php?p=8c16ea58d1d5580a241487fceaea93bc.png",
+      "strAwayTeamBadge": "/api/img.php?p=2c800202ed42450a2bbafa52f137ece5.png",
+      "strThumb": "",
+      "strStatus": "NS",
+      "featured": false,
+      "strProgress": "",
+      "api_time_prev": "2027-01-05T17:00:00",
+      "epg_added": [
+        "s_1794943295_b35a56"
+      ],
+      "streams": [
+        {
+          "tier": "admin",
+          "name": "TVP Sport",
+          "url": "https://liveon1.li/sonic/index.php?a=1793084267",
+          "language": "PL",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        }
+      ],
+      "eventState": "scheduled"
+    },
+    {
       "idEvent": "2475625",
       "strTimestamp": "2027-01-05T01:15:00",
       "strEvent": "Green Bay Packers vs Houston Texans",
@@ -11206,9 +11070,21 @@
       "featured": false,
       "strProgress": "",
       "epg_added": [
-        "182"
+        "182",
+        "s_1797523951_5ba1d3"
       ],
       "streams": [
+        {
+          "tier": "admin",
+          "name": "ESPN 2 Brasil",
+          "url": "https://liveon1.li/sonic/index.php?a=448648869",
+          "language": "BR",
+          "geo_note": "",
+          "owner_username": "TipoEdge",
+          "owner_display_name": "TipoEdge",
+          "owner_rank": 1,
+          "priority": "first"
+        },
         {
           "tier": "owner",
           "channel_id": 182,

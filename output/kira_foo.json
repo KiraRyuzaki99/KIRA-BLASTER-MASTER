@@ -12,18 +12,6 @@
     "servers": []
   },
   {
-    "title": "Everton Leeds United",
-    "category": "Everton",
-    "logo": "https://cdn.img4every1.org/team/everton/logo.webp",
-    "start_iso": "2027-01-01T20:00:00.000Z",
-    "end_iso": "2027-01-01T22:10:00.000Z",
-    "date": "Friday, 01 January 2027",
-    "time": "22:00",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/everton-vs-leeds-united",
-    "servers": []
-  },
-  {
     "title": "San Antonio Spurs Washington Wizards",
     "category": "San Antonio Spurs",
     "logo": "https://cdn.img4every1.org/team/san-antonio-spurs/logo.webp",
@@ -31,7 +19,7 @@
     "end_iso": "2027-01-02T00:35:00.000Z",
     "date": "Saturday, 02 January 2027",
     "time": "00:00",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/san-antonio-spurs-vs-washington-wizards",
     "servers": []
   },
@@ -213,6 +201,18 @@
     "time": "00:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/denver-nuggets-vs-new-york-knicks",
+    "servers": []
+  },
+  {
+    "title": "Indiana Pacers Minnesota Timberwolves",
+    "category": "Indiana Pacers",
+    "logo": "https://cdn.img4every1.org/team/indiana-pacers/logo.webp",
+    "start_iso": "2027-01-03T00:00:00.000Z",
+    "end_iso": "2027-01-03T02:35:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "02:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/indiana-pacers-vs-minnesota-timberwolves",
     "servers": []
   },
   {

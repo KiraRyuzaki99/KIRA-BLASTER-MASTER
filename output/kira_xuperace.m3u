@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:KIRA GATE ACCESS - Acestream Events
-# Aggiornato: 2027-01-01 21:03 UTC
+# Aggiornato: 2027-01-01 23:03 UTC
 # === EVENTOS (28 eventi) ===
 #EXTINF:-1 tvg-name="United Cup - Fase de grupos D. Parry - E. Raducanu" tvg-logo="https://xuperlist-acex-search-play.vercel.app/api/logo?url=https%3A%2F%2Fi.ibb.co%2FYjyrpmh%2Fball.png" group-title="Eventos",[00:30] United Cup - Fase de grupos D. Parry - E. Raducanu
 acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
@@ -58,29 +58,35 @@ acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
 acestream://ed81c333815247536edfcdb2755147e8c4144d62
 #EXTINF:-1 tvg-name="NHL - Liga Regular Anaheim Ducks - New Jersey Devils" tvg-logo="https://xuperlist-acex-search-play.vercel.app/api/logo?url=https%3A%2F%2Fi.ibb.co%2Fnsw23YC%2Fcycling.png" group-title="Eventos",[22:00] NHL - Liga Regular Anaheim Ducks - New Jersey Devils
 acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
-# === EVENTOS 2 (105 eventi) ===
-#EXTINF:-1 tvg-name="Baal / GP Sven Nys (Bélgica) Carrera femenina (Eurosport 2) (HD) (d3a)" group-title="X2O Trofee Ciclocross",[13:45] Baal / GP Sven Nys (Bélgica) Carrera femenina (Eurosport 2) (HD) (d3a) (01/01/2027)
-acestream://d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
-#EXTINF:-1 tvg-name="Baal / GP Sven Nys (Bélgica) Carrera femenina (Eurosport 2) (FHD) (747)" group-title="X2O Trofee Ciclocross",[13:45] Baal / GP Sven Nys (Bélgica) Carrera femenina (Eurosport 2) (FHD) (747) (01/01/2027)
-acestream://747e86f40c533b414f2299132aa2e04794eb233d
-#EXTINF:-1 tvg-name="Baal / GP Sven Nys (Bélgica) Carrera femenina (Eurosport 2) (FHD) (c86)" group-title="X2O Trofee Ciclocross",[13:45] Baal / GP Sven Nys (Bélgica) Carrera femenina (Eurosport 2) (FHD) (c86) (01/01/2027)
-acestream://c86a645257052206ef3a6b70e8c1519e0b6642a4
-#EXTINF:-1 tvg-name="Baal / GP Sven Nys (Bélgica) Carrera masculina (Eurosport 2) (HD) (d3a)" group-title="X2O Trofee Ciclocross",[15:00] Baal / GP Sven Nys (Bélgica) Carrera masculina (Eurosport 2) (HD) (d3a) (01/01/2027)
-acestream://d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
-#EXTINF:-1 tvg-name="Baal / GP Sven Nys (Bélgica) Carrera masculina (Eurosport 2) (FHD) (747)" group-title="X2O Trofee Ciclocross",[15:00] Baal / GP Sven Nys (Bélgica) Carrera masculina (Eurosport 2) (FHD) (747) (01/01/2027)
-acestream://747e86f40c533b414f2299132aa2e04794eb233d
-#EXTINF:-1 tvg-name="Baal / GP Sven Nys (Bélgica) Carrera masculina (Eurosport 2) (FHD) (c86)" group-title="X2O Trofee Ciclocross",[15:00] Baal / GP Sven Nys (Bélgica) Carrera masculina (Eurosport 2) (FHD) (c86) (01/01/2027)
-acestream://c86a645257052206ef3a6b70e8c1519e0b6642a4
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal (M+ Vamos) (HD) (1c5)" group-title="Saudi Pro League",[18:30] Al Nassr vs Al Hilal (M+ Vamos) (HD) (1c5) (01/01/2027)
-acestream://1c5268027b75c59b8df4bebd4cc66ea2355086ed
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal (M+ Vamos) (FHD) (e88)" group-title="Saudi Pro League",[18:30] Al Nassr vs Al Hilal (M+ Vamos) (FHD) (e88) (01/01/2027)
-acestream://e88d527a51ec7de63cc9383f16ff4fd94dde2de5
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal (M+ Vamos) (I-f35)" group-title="Saudi Pro League",[18:30] Al Nassr vs Al Hilal (M+ Vamos) (I-f35) (01/01/2027)
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal (M+ Vamos) (I-862)" group-title="Saudi Pro League",[18:30] Al Nassr vs Al Hilal (M+ Vamos) (I-862) (01/01/2027)
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+# === EVENTOS 2 (141 eventi) ===
+#EXTINF:-1 tvg-name="D. Parry vs E. Raducanu (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[00:30] D. Parry vs E. Raducanu (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="A. Fils vs A. Fery (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[02:00] A. Fils vs A. Fery (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="E. Cocciaretto vs C. Tauson (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[03:00] E. Cocciaretto vs C. Tauson (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="Francia vs Gran Bretaña (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[04:00] Francia vs Gran Bretaña (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="F. Cobolli vs H. Rune (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[04:30] F. Cobolli vs H. Rune (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="Italia vs Dinamarca (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[06:30] Italia vs Dinamarca (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="L. Samson vs M. Sakkari (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[07:30] L. Samson vs M. Sakkari (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="J. Lehecka vs S. Tsitsipas (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[09:00] J. Lehecka vs S. Tsitsipas (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="C. Gauff vs Y. Putintseva (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[10:00] C. Gauff vs Y. Putintseva (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="República Checa vs Grecia (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[11:00] República Checa vs Grecia (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="B. Shelton vs A. Shevchenko (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[11:30] B. Shelton vs A. Shevchenko (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
 #EXTINF:-1 tvg-name="Mirandés vs Cultural Leonesa (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 1",[13:00] Mirandés vs Cultural Leonesa (RFEF TV) (FHD) (57e) (02/01/2027)
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
+#EXTINF:-1 tvg-name="Estados Unidos vs Kazajistán (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[13:30] Estados Unidos vs Kazajistán (Tennis Channel) (I-039) (02/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="Brighton vs Manchester Utd. (MOVISTAR PLUS) (I-23b)" group-title="Premier League",[13:30] Brighton vs Manchester Utd. (MOVISTAR PLUS) (I-23b) (02/01/2027)
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-name="Brighton vs Manchester Utd. (MOVISTAR PLUS) (I-671)" group-title="Premier League",[13:30] Brighton vs Manchester Utd. (MOVISTAR PLUS) (I-671) (02/01/2027)
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-name="Brighton vs Manchester Utd. (MOVISTAR PLUS) (I-fa9)" group-title="Premier League",[13:30] Brighton vs Manchester Utd. (MOVISTAR PLUS) (I-fa9) (02/01/2027)
@@ -101,38 +107,48 @@ acestream://d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
 acestream://747e86f40c533b414f2299132aa2e04794eb233d
 #EXTINF:-1 tvg-name="Gullegem (Bélgica) Carrera femenina (Eurosport 2) (FHD) (c86)" group-title="Superprestige Ciclocross",[13:40] Gullegem (Bélgica) Carrera femenina (Eurosport 2) (FHD) (c86) (02/01/2027)
 acestream://c86a645257052206ef3a6b70e8c1519e0b6642a4
+#EXTINF:-1 tvg-name="Gullegem (Bélgica) Carrera femenina (Eurosport 2) (I-12a)" group-title="Superprestige Ciclocross",[13:40] Gullegem (Bélgica) Carrera femenina (Eurosport 2) (I-12a) (02/01/2027)
+acestream://12a4595f177744ff0d7312c411db81893bc78727
 #EXTINF:-1 tvg-name="Rayo Vallecano vs At. Madrid (DAZN LaLiga) (HD) (958)" group-title="La Liga EA Sports",[14:00] Rayo Vallecano vs At. Madrid (DAZN LaLiga) (HD) (958) (02/01/2027)
 acestream://9586d1349312c0e7dd9090d6218f84f9f65392ad
 #EXTINF:-1 tvg-name="Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-dda)" group-title="La Liga EA Sports",[14:00] Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-dda) (02/01/2027)
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 tvg-name="Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-171)" group-title="La Liga EA Sports",[14:00] Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-171) (02/01/2027)
-acestream://171003f5dd8c0808d89b82c9a4a53cd6d0162a0b
 #EXTINF:-1 tvg-name="Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-309)" group-title="La Liga EA Sports",[14:00] Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-309) (02/01/2027)
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-name="Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-9a3)" group-title="La Liga EA Sports",[14:00] Rayo Vallecano vs At. Madrid (DAZN LaLiga) (I-9a3) (02/01/2027)
+acestream://9a3a98e6f1371e99eaa17a7551c7b15b17801850
 #EXTINF:-1 tvg-name="Eibar vs Real Sociedad B (LaLiga TV Hypermotion) (I-568)" group-title="LaLiga Hypermotion",[14:00] Eibar vs Real Sociedad B (LaLiga TV Hypermotion) (I-568) (02/01/2027)
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Eibar vs Real Sociedad B (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[14:00] Eibar vs Real Sociedad B (LaLiga TV Hypermotion) (I-135) (02/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Eibar vs Real Sociedad B (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[14:00] Eibar vs Real Sociedad B (LaLiga TV Hypermotion) (I-71a) (02/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="Gullegem (Bélgica) Carrera masculina (Eurosport 2) (HD) (d3a)" group-title="Superprestige Ciclocross",[15:10] Gullegem (Bélgica) Carrera masculina (Eurosport 2) (HD) (d3a) (02/01/2027)
 acestream://d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
 #EXTINF:-1 tvg-name="Gullegem (Bélgica) Carrera masculina (Eurosport 2) (FHD) (747)" group-title="Superprestige Ciclocross",[15:10] Gullegem (Bélgica) Carrera masculina (Eurosport 2) (FHD) (747) (02/01/2027)
 acestream://747e86f40c533b414f2299132aa2e04794eb233d
 #EXTINF:-1 tvg-name="Gullegem (Bélgica) Carrera masculina (Eurosport 2) (FHD) (c86)" group-title="Superprestige Ciclocross",[15:10] Gullegem (Bélgica) Carrera masculina (Eurosport 2) (FHD) (c86) (02/01/2027)
 acestream://c86a645257052206ef3a6b70e8c1519e0b6642a4
+#EXTINF:-1 tvg-name="Gullegem (Bélgica) Carrera masculina (Eurosport 2) (I-12a)" group-title="Superprestige Ciclocross",[15:10] Gullegem (Bélgica) Carrera masculina (Eurosport 2) (I-12a) (02/01/2027)
+acestream://12a4595f177744ff0d7312c411db81893bc78727
 #EXTINF:-1 tvg-name="Levante vs Valencia CF (DAZN LaLiga) (HD) (958)" group-title="La Liga EA Sports",[16:15] Levante vs Valencia CF (DAZN LaLiga) (HD) (958) (02/01/2027)
 acestream://9586d1349312c0e7dd9090d6218f84f9f65392ad
 #EXTINF:-1 tvg-name="Levante vs Valencia CF (DAZN LaLiga) (I-dda)" group-title="La Liga EA Sports",[16:15] Levante vs Valencia CF (DAZN LaLiga) (I-dda) (02/01/2027)
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 tvg-name="Levante vs Valencia CF (DAZN LaLiga) (I-171)" group-title="La Liga EA Sports",[16:15] Levante vs Valencia CF (DAZN LaLiga) (I-171) (02/01/2027)
-acestream://171003f5dd8c0808d89b82c9a4a53cd6d0162a0b
 #EXTINF:-1 tvg-name="Levante vs Valencia CF (DAZN LaLiga) (I-309)" group-title="La Liga EA Sports",[16:15] Levante vs Valencia CF (DAZN LaLiga) (I-309) (02/01/2027)
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-name="Levante vs Valencia CF (DAZN LaLiga) (I-9a3)" group-title="La Liga EA Sports",[16:15] Levante vs Valencia CF (DAZN LaLiga) (I-9a3) (02/01/2027)
+acestream://9a3a98e6f1371e99eaa17a7551c7b15b17801850
 #EXTINF:-1 tvg-name="Girona vs Sabadell (LaLiga TV Hypermotion) (I-568)" group-title="LaLiga Hypermotion",[16:15] Girona vs Sabadell (LaLiga TV Hypermotion) (I-568) (02/01/2027)
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Girona vs Sabadell (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[16:15] Girona vs Sabadell (LaLiga TV Hypermotion) (I-135) (02/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Girona vs Sabadell (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[16:15] Girona vs Sabadell (LaLiga TV Hypermotion) (I-71a) (02/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="RM Castilla vs CE Europa (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 2",[16:30] RM Castilla vs CE Europa (RFEF TV) (FHD) (57e) (02/01/2027)
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
+#EXTINF:-1 tvg-name="Monbus Obradoiro vs Valencia Basket (MOVISTAR PLUS) (I-23b)" group-title="Liga Endesa Liga Regular",[18:00] Monbus Obradoiro vs Valencia Basket (MOVISTAR PLUS) (I-23b) (02/01/2027)
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-name="Monbus Obradoiro vs Valencia Basket (MOVISTAR PLUS) (I-671)" group-title="Liga Endesa Liga Regular",[18:00] Monbus Obradoiro vs Valencia Basket (MOVISTAR PLUS) (I-671) (02/01/2027)
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-name="Monbus Obradoiro vs Valencia Basket (MOVISTAR PLUS) (I-fa9)" group-title="Liga Endesa Liga Regular",[18:00] Monbus Obradoiro vs Valencia Basket (MOVISTAR PLUS) (I-fa9) (02/01/2027)
@@ -141,6 +157,8 @@ acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 acestream://7da833de6dab3751eb0772638685628a0c92e54d
 #EXTINF:-1 tvg-name="Real Sociedad vs Osasuna (M+ LaLiga) (I-31c)" group-title="La Liga EA Sports",[18:30] Real Sociedad vs Osasuna (M+ LaLiga) (I-31c) (02/01/2027)
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-name="Real Sociedad vs Osasuna (M+ LaLiga) (I-4d8)" group-title="La Liga EA Sports",[18:30] Real Sociedad vs Osasuna (M+ LaLiga) (I-4d8) (02/01/2027)
+acestream://4d855d58d709dd80fad33c6ebc1914ce61db03e7
 #EXTINF:-1 tvg-name="Real Sociedad vs Osasuna (M+ LaLiga) (I-710)" group-title="La Liga EA Sports",[18:30] Real Sociedad vs Osasuna (M+ LaLiga) (I-710) (02/01/2027)
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-name="Real Sociedad vs Osasuna (M+ LaLiga) (I-0b5)" group-title="La Liga EA Sports",[18:30] Real Sociedad vs Osasuna (M+ LaLiga) (I-0b5) (02/01/2027)
@@ -149,6 +167,8 @@ acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Real Valladolid vs Burgos CF (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[18:30] Real Valladolid vs Burgos CF (LaLiga TV Hypermotion) (I-135) (02/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Real Valladolid vs Burgos CF (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[18:30] Real Valladolid vs Burgos CF (LaLiga TV Hypermotion) (I-71a) (02/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="Unionistas vs UD Logroñés (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 1",[18:45] Unionistas vs UD Logroñés (RFEF TV) (FHD) (57e) (02/01/2027)
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
 #EXTINF:-1 tvg-name="Monza vs AC Milan (M+ Vamos) (HD) (1c5)" group-title="Serie A Italiana",[20:45] Monza vs AC Milan (M+ Vamos) (HD) (1c5) (02/01/2027)
@@ -163,28 +183,58 @@ acestream://86262568aa72b956b06ac67b1c310a32248a0e98
 acestream://9586d1349312c0e7dd9090d6218f84f9f65392ad
 #EXTINF:-1 tvg-name="Espanyol vs FC Barcelona (DAZN LaLiga) (I-dda)" group-title="La Liga EA Sports",[21:00] Espanyol vs FC Barcelona (DAZN LaLiga) (I-dda) (02/01/2027)
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 tvg-name="Espanyol vs FC Barcelona (DAZN LaLiga) (I-171)" group-title="La Liga EA Sports",[21:00] Espanyol vs FC Barcelona (DAZN LaLiga) (I-171) (02/01/2027)
-acestream://171003f5dd8c0808d89b82c9a4a53cd6d0162a0b
 #EXTINF:-1 tvg-name="Espanyol vs FC Barcelona (DAZN LaLiga) (I-309)" group-title="La Liga EA Sports",[21:00] Espanyol vs FC Barcelona (DAZN LaLiga) (I-309) (02/01/2027)
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-name="Espanyol vs FC Barcelona (DAZN LaLiga) (I-9a3)" group-title="La Liga EA Sports",[21:00] Espanyol vs FC Barcelona (DAZN LaLiga) (I-9a3) (02/01/2027)
+acestream://9a3a98e6f1371e99eaa17a7551c7b15b17801850
 #EXTINF:-1 tvg-name="Granada CF vs UD Almería (LaLiga TV Hypermotion) (I-568)" group-title="LaLiga Hypermotion",[21:00] Granada CF vs UD Almería (LaLiga TV Hypermotion) (I-568) (02/01/2027)
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Granada CF vs UD Almería (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[21:00] Granada CF vs UD Almería (LaLiga TV Hypermotion) (I-135) (02/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Granada CF vs UD Almería (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[21:00] Granada CF vs UD Almería (LaLiga TV Hypermotion) (I-71a) (02/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="Hércules vs Alcorcón (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 2",[21:00] Hércules vs Alcorcón (RFEF TV) (FHD) (57e) (02/01/2027)
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
+#EXTINF:-1 tvg-name="A. Blockx vs TM. Etcheverry (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[00:30] A. Blockx vs TM. Etcheverry (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="E. Mertens vs S. Sierra (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[02:00] E. Mertens vs S. Sierra (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="Y. Hanfmann vs J. Kym (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[03:00] Y. Hanfmann vs J. Kym (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="Bélgica vs Argentina (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[04:00] Bélgica vs Argentina (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="T. Korpatsch vs B. Bencic (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[04:30] T. Korpatsch vs B. Bencic (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="Alemania vs Suiza (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[06:30] Alemania vs Suiza (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="T. Gibson vs E. Raducanu (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[07:30] T. Gibson vs E. Raducanu (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="R. Hijikata vs A. Fery (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[09:00] R. Hijikata vs A. Fery (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="V. Mboko vs E. Cocciaretto (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[10:00] V. Mboko vs E. Cocciaretto (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="Australia vs Gran Bretaña (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[11:00] Australia vs Gran Bretaña (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-name="F. Auger-Aliassime vs F. Cobolli (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[11:30] F. Auger-Aliassime vs F. Cobolli (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
 #EXTINF:-1 tvg-name="CBF Elda Prestigio vs BM Morvedre (Teledeporte) (I-404)" group-title="Liga Guerreras Iberdrola",[12:00] CBF Elda Prestigio vs BM Morvedre (Teledeporte) (I-404) (03/01/2027)
 acestream://4048be88f84250719e864868e537612f389df48e
 #EXTINF:-1 tvg-name="FC Cartagena vs Huesca (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 2",[12:00] FC Cartagena vs Huesca (RFEF TV) (FHD) (57e) (03/01/2027)
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
+#EXTINF:-1 tvg-name="Inter Milan vs Sassuolo (MOVISTAR PLUS) (I-23b)" group-title="Serie A Italiana",[12:30] Inter Milan vs Sassuolo (MOVISTAR PLUS) (I-23b) (03/01/2027)
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-name="Inter Milan vs Sassuolo (MOVISTAR PLUS) (I-671)" group-title="Serie A Italiana",[12:30] Inter Milan vs Sassuolo (MOVISTAR PLUS) (I-671) (03/01/2027)
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-name="Inter Milan vs Sassuolo (MOVISTAR PLUS) (I-fa9)" group-title="Serie A Italiana",[12:30] Inter Milan vs Sassuolo (MOVISTAR PLUS) (I-fa9) (03/01/2027)
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
+#EXTINF:-1 tvg-name="Canadá vs Italia (Tennis Channel) (I-039)" group-title="United Cup Fase de grupos",[13:30] Canadá vs Italia (Tennis Channel) (I-039) (03/01/2027)
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
 #EXTINF:-1 tvg-name="Villarreal vs Sevilla FC (SKY Sports LaLiga) (HD) (7da)" group-title="La Liga EA Sports",[14:00] Villarreal vs Sevilla FC (SKY Sports LaLiga) (HD) (7da) (03/01/2027)
 acestream://7da833de6dab3751eb0772638685628a0c92e54d
 #EXTINF:-1 tvg-name="Villarreal vs Sevilla FC (M+ LaLiga) (I-31c)" group-title="La Liga EA Sports",[14:00] Villarreal vs Sevilla FC (M+ LaLiga) (I-31c) (03/01/2027)
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-name="Villarreal vs Sevilla FC (M+ LaLiga) (I-4d8)" group-title="La Liga EA Sports",[14:00] Villarreal vs Sevilla FC (M+ LaLiga) (I-4d8) (03/01/2027)
+acestream://4d855d58d709dd80fad33c6ebc1914ce61db03e7
 #EXTINF:-1 tvg-name="Villarreal vs Sevilla FC (M+ LaLiga) (I-710)" group-title="La Liga EA Sports",[14:00] Villarreal vs Sevilla FC (M+ LaLiga) (I-710) (03/01/2027)
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-name="Villarreal vs Sevilla FC (M+ LaLiga) (I-0b5)" group-title="La Liga EA Sports",[14:00] Villarreal vs Sevilla FC (M+ LaLiga) (I-0b5) (03/01/2027)
@@ -193,6 +243,8 @@ acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Córdoba vs FC Andorra (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[14:00] Córdoba vs FC Andorra (LaLiga TV Hypermotion) (I-135) (03/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Córdoba vs FC Andorra (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[14:00] Córdoba vs FC Andorra (LaLiga TV Hypermotion) (I-71a) (03/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera femenina (Teledeporte) (I-404)" group-title="Copa del Mundo Ciclocross",[14:10] Zonhoven (Bélgica) Carrera femenina (Teledeporte) (I-404) (03/01/2027)
 acestream://4048be88f84250719e864868e537612f389df48e
 #EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera femenina (Eurosport 2) (HD) (d3a)" group-title="Copa del Mundo Ciclocross",[14:10] Zonhoven (Bélgica) Carrera femenina (Eurosport 2) (HD) (d3a) (03/01/2027)
@@ -201,6 +253,8 @@ acestream://d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
 acestream://747e86f40c533b414f2299132aa2e04794eb233d
 #EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera femenina (Eurosport 2) (FHD) (c86)" group-title="Copa del Mundo Ciclocross",[14:10] Zonhoven (Bélgica) Carrera femenina (Eurosport 2) (FHD) (c86) (03/01/2027)
 acestream://c86a645257052206ef3a6b70e8c1519e0b6642a4
+#EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera femenina (Eurosport 2) (I-12a)" group-title="Copa del Mundo Ciclocross",[14:10] Zonhoven (Bélgica) Carrera femenina (Eurosport 2) (I-12a) (03/01/2027)
+acestream://12a4595f177744ff0d7312c411db81893bc78727
 #EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera masculina (Teledeporte) (I-404)" group-title="Copa del Mundo Ciclocross",[15:00] Zonhoven (Bélgica) Carrera masculina (Teledeporte) (I-404) (03/01/2027)
 acestream://4048be88f84250719e864868e537612f389df48e
 #EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera masculina (Eurosport 2) (HD) (d3a)" group-title="Copa del Mundo Ciclocross",[15:00] Zonhoven (Bélgica) Carrera masculina (Eurosport 2) (HD) (d3a) (03/01/2027)
@@ -209,16 +263,22 @@ acestream://d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
 acestream://747e86f40c533b414f2299132aa2e04794eb233d
 #EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera masculina (Eurosport 2) (FHD) (c86)" group-title="Copa del Mundo Ciclocross",[15:00] Zonhoven (Bélgica) Carrera masculina (Eurosport 2) (FHD) (c86) (03/01/2027)
 acestream://c86a645257052206ef3a6b70e8c1519e0b6642a4
+#EXTINF:-1 tvg-name="Zonhoven (Bélgica) Carrera masculina (Eurosport 2) (I-12a)" group-title="Copa del Mundo Ciclocross",[15:00] Zonhoven (Bélgica) Carrera masculina (Eurosport 2) (I-12a) (03/01/2027)
+acestream://12a4595f177744ff0d7312c411db81893bc78727
 #EXTINF:-1 tvg-name="Algeciras CF vs Real Zaragoza (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 2",[16:00] Algeciras CF vs Real Zaragoza (RFEF TV) (FHD) (57e) (03/01/2027)
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
 #EXTINF:-1 tvg-name="Real Madrid vs Getafe (SKY Sports LaLiga) (HD) (7da)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (SKY Sports LaLiga) (HD) (7da) (03/01/2027)
 acestream://7da833de6dab3751eb0772638685628a0c92e54d
 #EXTINF:-1 tvg-name="Real Madrid vs Getafe (M+ LaLiga) (I-31c)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (M+ LaLiga) (I-31c) (03/01/2027)
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-name="Real Madrid vs Getafe (M+ LaLiga) (I-4d8)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (M+ LaLiga) (I-4d8) (03/01/2027)
+acestream://4d855d58d709dd80fad33c6ebc1914ce61db03e7
 #EXTINF:-1 tvg-name="Real Madrid vs Getafe (M+ LaLiga) (I-710)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (M+ LaLiga) (I-710) (03/01/2027)
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-name="Real Madrid vs Getafe (M+ LaLiga) (I-0b5)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (M+ LaLiga) (I-0b5) (03/01/2027)
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-name="Real Madrid vs Getafe (MOVISTAR PLUS) (I-23b)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (MOVISTAR PLUS) (I-23b) (03/01/2027)
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1 tvg-name="Real Madrid vs Getafe (MOVISTAR PLUS) (I-671)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (MOVISTAR PLUS) (I-671) (03/01/2027)
 acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 #EXTINF:-1 tvg-name="Real Madrid vs Getafe (MOVISTAR PLUS) (I-fa9)" group-title="La Liga EA Sports",[16:15] Real Madrid vs Getafe (MOVISTAR PLUS) (I-fa9) (03/01/2027)
@@ -227,6 +287,8 @@ acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Cádiz CF vs Albacete (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[16:15] Cádiz CF vs Albacete (LaLiga TV Hypermotion) (I-135) (03/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Cádiz CF vs Albacete (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[16:15] Cádiz CF vs Albacete (LaLiga TV Hypermotion) (I-71a) (03/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="Movistar Estudiantes vs CB Jairis (Teledeporte) (I-404)" group-title="Liga Femenina Endesa Liga Regular",[18:00] Movistar Estudiantes vs CB Jairis (Teledeporte) (I-404) (03/01/2027)
 acestream://4048be88f84250719e864868e537612f389df48e
 #EXTINF:-1 tvg-name="Sant Andreu vs Real Jaén (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 2",[18:15] Sant Andreu vs Real Jaén (RFEF TV) (FHD) (57e) (03/01/2027)
@@ -235,14 +297,16 @@ acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
 acestream://9586d1349312c0e7dd9090d6218f84f9f65392ad
 #EXTINF:-1 tvg-name="Málaga vs Elche (DAZN LaLiga) (I-dda)" group-title="La Liga EA Sports",[18:30] Málaga vs Elche (DAZN LaLiga) (I-dda) (03/01/2027)
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 tvg-name="Málaga vs Elche (DAZN LaLiga) (I-171)" group-title="La Liga EA Sports",[18:30] Málaga vs Elche (DAZN LaLiga) (I-171) (03/01/2027)
-acestream://171003f5dd8c0808d89b82c9a4a53cd6d0162a0b
 #EXTINF:-1 tvg-name="Málaga vs Elche (DAZN LaLiga) (I-309)" group-title="La Liga EA Sports",[18:30] Málaga vs Elche (DAZN LaLiga) (I-309) (03/01/2027)
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-name="Málaga vs Elche (DAZN LaLiga) (I-9a3)" group-title="La Liga EA Sports",[18:30] Málaga vs Elche (DAZN LaLiga) (I-9a3) (03/01/2027)
+acestream://9a3a98e6f1371e99eaa17a7551c7b15b17801850
 #EXTINF:-1 tvg-name="Racing Santander vs Athletic Club (SKY Sports LaLiga) (HD) (7da)" group-title="La Liga EA Sports",[18:30] Racing Santander vs Athletic Club (SKY Sports LaLiga) (HD) (7da) (03/01/2027)
 acestream://7da833de6dab3751eb0772638685628a0c92e54d
 #EXTINF:-1 tvg-name="Racing Santander vs Athletic Club (M+ LaLiga) (I-31c)" group-title="La Liga EA Sports",[18:30] Racing Santander vs Athletic Club (M+ LaLiga) (I-31c) (03/01/2027)
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-name="Racing Santander vs Athletic Club (M+ LaLiga) (I-4d8)" group-title="La Liga EA Sports",[18:30] Racing Santander vs Athletic Club (M+ LaLiga) (I-4d8) (03/01/2027)
+acestream://4d855d58d709dd80fad33c6ebc1914ce61db03e7
 #EXTINF:-1 tvg-name="Racing Santander vs Athletic Club (M+ LaLiga) (I-710)" group-title="La Liga EA Sports",[18:30] Racing Santander vs Athletic Club (M+ LaLiga) (I-710) (03/01/2027)
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-name="Racing Santander vs Athletic Club (M+ LaLiga) (I-0b5)" group-title="La Liga EA Sports",[18:30] Racing Santander vs Athletic Club (M+ LaLiga) (I-0b5) (03/01/2027)
@@ -251,16 +315,22 @@ acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="UD Las Palmas vs CD Tenerife (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[18:30] UD Las Palmas vs CD Tenerife (LaLiga TV Hypermotion) (I-135) (03/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="UD Las Palmas vs CD Tenerife (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[18:30] UD Las Palmas vs CD Tenerife (LaLiga TV Hypermotion) (I-71a) (03/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="Real Oviedo vs CD Castellón (LaLiga TV Hypermotion) (I-568)" group-title="LaLiga Hypermotion",[18:30] Real Oviedo vs CD Castellón (LaLiga TV Hypermotion) (I-568) (03/01/2027)
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Real Oviedo vs CD Castellón (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[18:30] Real Oviedo vs CD Castellón (LaLiga TV Hypermotion) (I-135) (03/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Real Oviedo vs CD Castellón (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[18:30] Real Oviedo vs CD Castellón (LaLiga TV Hypermotion) (I-71a) (03/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6
 #EXTINF:-1 tvg-name="Barakaldo vs AD Mérida (RFEF TV) (FHD) (57e)" group-title="Primera Federación Grupo 1",[20:30] Barakaldo vs AD Mérida (RFEF TV) (FHD) (57e) (03/01/2027)
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
 #EXTINF:-1 tvg-name="Celta vs Deportivo (SKY Sports LaLiga) (HD) (7da)" group-title="La Liga EA Sports",[21:00] Celta vs Deportivo (SKY Sports LaLiga) (HD) (7da) (03/01/2027)
 acestream://7da833de6dab3751eb0772638685628a0c92e54d
 #EXTINF:-1 tvg-name="Celta vs Deportivo (M+ LaLiga) (I-31c)" group-title="La Liga EA Sports",[21:00] Celta vs Deportivo (M+ LaLiga) (I-31c) (03/01/2027)
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-name="Celta vs Deportivo (M+ LaLiga) (I-4d8)" group-title="La Liga EA Sports",[21:00] Celta vs Deportivo (M+ LaLiga) (I-4d8) (03/01/2027)
+acestream://4d855d58d709dd80fad33c6ebc1914ce61db03e7
 #EXTINF:-1 tvg-name="Celta vs Deportivo (M+ LaLiga) (I-710)" group-title="La Liga EA Sports",[21:00] Celta vs Deportivo (M+ LaLiga) (I-710) (03/01/2027)
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-name="Celta vs Deportivo (M+ LaLiga) (I-0b5)" group-title="La Liga EA Sports",[21:00] Celta vs Deportivo (M+ LaLiga) (I-0b5) (03/01/2027)
@@ -269,3 +339,5 @@ acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d
 #EXTINF:-1 tvg-name="Mallorca vs Sporting Gijón (LaLiga TV Hypermotion) (I-135)" group-title="LaLiga Hypermotion",[21:00] Mallorca vs Sporting Gijón (LaLiga TV Hypermotion) (I-135) (03/01/2027)
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-name="Mallorca vs Sporting Gijón (LaLiga TV Hypermotion) (I-71a)" group-title="LaLiga Hypermotion",[21:00] Mallorca vs Sporting Gijón (LaLiga TV Hypermotion) (I-71a) (03/01/2027)
+acestream://71a6691cd58f93cec454d0d54441589db7da3da6

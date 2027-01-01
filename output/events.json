@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T17:58:49.985737+00:00",
+  "generated_at": "2027-01-01T19:03:12.554522+00:00",
   "count": 32,
-  "with_servers": 18,
+  "with_servers": 17,
   "events": [
     {
       "home": "Burnley",
@@ -24,26 +24,6 @@
       "ready_hint": true
     },
     {
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "time": "",
-      "next_day": false,
-      "status": "LIVE",
-      "league": "Unknown",
-      "page_url": "https://sportshaze.link/watch-1936-saudi-pro-league-al-hilal-al-nassr-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch15.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
       "home": "Notre Dame Fighting Irish",
       "away": "Iowa Hawkeyes",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
@@ -58,6 +38,26 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch23.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Nashville Predators",
+      "away": "Florida Panthers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "time": "",
+      "next_day": false,
+      "status": "LIVE",
+      "league": "Unknown",
+      "page_url": "https://sportshaze.link/watch-1946-hockey-florida-panthers-nashville-predators-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch26.html"
         }
       ],
       "resolved_at": null,
@@ -249,36 +249,6 @@
       "ready_hint": false
     },
     {
-      "home": "Abha",
-      "away": "Al Fateh",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Saudi Pro League",
-      "page_url": "https://sportshaze.link/watch-1934-saudi-pro-league-al-fateh-abha-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
-      "home": "Neom SC",
-      "away": "Al Ahli",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-      "time": "",
-      "next_day": false,
-      "status": "DONE",
-      "league": "Saudi Pro League",
-      "page_url": "https://sportshaze.link/watch-1935-saudi-pro-league-al-ahli-neom-sc-1/",
-      "source_category": "ALL",
-      "servers": [],
-      "resolved_at": null,
-      "ready_hint": false
-    },
-    {
       "home": "Georgia Bulldogs",
       "away": "BYU Cougars",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
@@ -303,8 +273,8 @@
       "away": "Texas Longhorns",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-      "time": "02:00",
-      "next_day": true,
+      "time": "22:00",
+      "next_day": false,
       "status": "NEXT",
       "league": "CFB",
       "page_url": "https://sportshaze.link/watch-1945-ncaab-texas-longhorns-wake-forest-demon-deacons-1/",
@@ -313,6 +283,86 @@
         {
           "server": "link",
           "url": "https://streamixsports.blogspot.com/p/ch24.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Chicago Blackhawks",
+      "away": "Boston Bruins",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+      "time": "21:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1947-hockey-boston-bruins-chicago-blackhawks-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch27.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Anaheim Ducks",
+      "away": "New Jersey Devils",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+      "time": "22:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1948-hockey-new-jersey-devils-anaheim-ducks-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch28.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "San Jose Sharks",
+      "away": "Philadelphia Flyers",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+      "time": "22:00",
+      "next_day": false,
+      "status": "NEXT",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1949-hockey-philadelphia-flyers-san-jose-sharks-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch29.html"
+        }
+      ],
+      "resolved_at": null,
+      "ready_hint": true
+    },
+    {
+      "home": "Pittsburgh Penguins",
+      "away": "Minnesota Wild",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "time": "00:00",
+      "next_day": true,
+      "status": "NEXT",
+      "league": "Hockey",
+      "page_url": "https://sportshaze.link/watch-1950-hockey-minnesota-wild-pittsburgh-penguins-1/",
+      "source_category": "ALL",
+      "servers": [
+        {
+          "server": "link",
+          "url": "https://streamixsports.blogspot.com/p/ch30.html"
         }
       ],
       "resolved_at": null,
@@ -439,111 +489,11 @@
       "ready_hint": true
     },
     {
-      "home": "Nashville Predators",
-      "away": "Florida Panthers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-      "time": "20:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1946-hockey-florida-panthers-nashville-predators-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch26.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Chicago Blackhawks",
-      "away": "Boston Bruins",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-      "time": "21:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1947-hockey-boston-bruins-chicago-blackhawks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch27.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Anaheim Ducks",
-      "away": "New Jersey Devils",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
-      "time": "22:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1948-hockey-new-jersey-devils-anaheim-ducks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch28.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "San Jose Sharks",
-      "away": "Philadelphia Flyers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
-      "time": "22:00",
-      "next_day": false,
-      "status": "NEXT",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1949-hockey-philadelphia-flyers-san-jose-sharks-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch29.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
-      "home": "Pittsburgh Penguins",
-      "away": "Minnesota Wild",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-      "time": "00:00",
-      "next_day": true,
-      "status": "NEXT",
-      "league": "Hockey",
-      "page_url": "https://sportshaze.link/watch-1950-hockey-minnesota-wild-pittsburgh-penguins-1/",
-      "source_category": "ALL",
-      "servers": [
-        {
-          "server": "link",
-          "url": "https://streamixsports.blogspot.com/p/ch30.html"
-        }
-      ],
-      "resolved_at": null,
-      "ready_hint": true
-    },
-    {
       "home": "Gloucester Rugby",
       "away": "Bristol Rugby",
       "home_logo": "https://a.espncdn.com/i/teamlogos/rugby/teams/500/25900.png",
       "away_logo": "",
-      "time": "20:45",
+      "time": "21:15",
       "next_day": false,
       "status": "NEXT",
       "league": "Rugby",
@@ -568,6 +518,51 @@
       "status": "NEXT",
       "league": "NCAAB",
       "page_url": "https://sportshaze.link/watch-1953-ncaab-westminster-ut-griffins-utah-state-aggies-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Abha",
+      "away": "Al Fateh",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Saudi Pro League",
+      "page_url": "https://sportshaze.link/watch-1934-saudi-pro-league-al-fateh-abha-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Neom SC",
+      "away": "Al Ahli",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Saudi Pro League",
+      "page_url": "https://sportshaze.link/watch-1935-saudi-pro-league-al-ahli-neom-sc-1/",
+      "source_category": "ALL",
+      "servers": [],
+      "resolved_at": null,
+      "ready_hint": false
+    },
+    {
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "time": "",
+      "next_day": false,
+      "status": "DONE",
+      "league": "Saudi Pro League",
+      "page_url": "https://sportshaze.link/watch-1936-saudi-pro-league-al-hilal-al-nassr-1/",
       "source_category": "ALL",
       "servers": [],
       "resolved_at": null,

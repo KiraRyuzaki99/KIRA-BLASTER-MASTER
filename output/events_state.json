@@ -1,13 +1,4 @@
 {
-  "https://sportshaze.link/watch-1903-basketball-brooklyn-nets-sacramento-kings-1/": {
-    "home": "Sacramento Kings",
-    "away": "Brooklyn Nets",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1904-basketball-los-angeles-lakers-new-orleans-pelicans-1/": {
     "home": "New Orleans Pelicans",
     "away": "Los Angeles Lakers",
@@ -26,20 +17,20 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1910-ncaab-baylor-bears-missouri-tigers-1/": {
-    "home": "Missouri Tigers",
-    "away": "Baylor Bears",
+  "https://sportshaze.link/watch-1906-basketball-new-york-knicks-phoenix-suns-1/": {
+    "home": "Phoenix Suns",
+    "away": "New York Knicks",
     "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1906-basketball-new-york-knicks-phoenix-suns-1/": {
-    "home": "Phoenix Suns",
-    "away": "New York Knicks",
-    "league": "Basketball",
-    "time": "03:00",
+  "https://sportshaze.link/watch-1910-ncaab-baylor-bears-missouri-tigers-1/": {
+    "home": "Missouri Tigers",
+    "away": "Baylor Bears",
+    "league": "Unknown",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -89,6 +80,15 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1903-basketball-brooklyn-nets-sacramento-kings-1/": {
+    "home": "Sacramento Kings",
+    "away": "Brooklyn Nets",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1907-ncaab-florida-gators-nebraska-cornhuskers-1/": {
     "home": "Nebraska Cornhuskers",
     "away": "Florida Gators",
@@ -116,15 +116,6 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1916-hockey-colorado-avalanche-utah-mammoth-1/": {
-    "home": "Utah Mammoth",
-    "away": "Colorado Avalanche",
-    "league": "Hockey",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1917-hockey-winnipeg-jets-calgary-flames-1/": {
     "home": "Calgary Flames",
     "away": "Winnipeg Jets",
@@ -138,7 +129,7 @@
     "home": "Dallas Stars",
     "away": "New York Rangers",
     "league": "Hockey",
-    "time": "03:00",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -188,10 +179,10 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1919-ncaab-uconn-huskies-butler-bulldogs-1/": {
-    "home": "Butler Bulldogs",
-    "away": "UConn Huskies",
-    "league": "NCAAB",
+  "https://sportshaze.link/watch-1916-hockey-colorado-avalanche-utah-mammoth-1/": {
+    "home": "Utah Mammoth",
+    "away": "Colorado Avalanche",
+    "league": "Hockey",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -201,7 +192,7 @@
     "home": "Cincinnati Bengals",
     "away": "Baltimore Ravens",
     "league": "NFL",
-    "time": "02:15",
+    "time": "",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -228,6 +219,15 @@
     "home": "Al Ittihad",
     "away": "Al Taawoun",
     "league": "Saudi Pro League",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1919-ncaab-uconn-huskies-butler-bulldogs-1/": {
+    "home": "Butler Bulldogs",
+    "away": "UConn Huskies",
+    "league": "NCAAB",
     "time": "",
     "servers": [],
     "resolved_at": null,

@@ -8,37 +8,10 @@
     "resolved_at": null,
     "ready_hint": false
   },
-  "https://sportshaze.link/watch-1910-ncaab-baylor-bears-missouri-tigers-1/": {
-    "home": "Missouri Tigers",
-    "away": "Baylor Bears",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1916-hockey-colorado-avalanche-utah-mammoth-1/": {
-    "home": "Utah Mammoth",
-    "away": "Colorado Avalanche",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1919-ncaab-uconn-huskies-butler-bulldogs-1/": {
-    "home": "Butler Bulldogs",
-    "away": "UConn Huskies",
-    "league": "Unknown",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
   "https://sportshaze.link/watch-1904-basketball-los-angeles-lakers-new-orleans-pelicans-1/": {
     "home": "New Orleans Pelicans",
     "away": "Los Angeles Lakers",
-    "league": "Basketball",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -47,7 +20,16 @@
   "https://sportshaze.link/watch-1905-basketball-miami-heat-oklahoma-city-thunder-1/": {
     "home": "Oklahoma City Thunder",
     "away": "Miami Heat",
-    "league": "Basketball",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1910-ncaab-baylor-bears-missouri-tigers-1/": {
+    "home": "Missouri Tigers",
+    "away": "Baylor Bears",
+    "league": "Unknown",
     "time": "",
     "servers": [],
     "resolved_at": null,
@@ -134,6 +116,15 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1916-hockey-colorado-avalanche-utah-mammoth-1/": {
+    "home": "Utah Mammoth",
+    "away": "Colorado Avalanche",
+    "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1917-hockey-winnipeg-jets-calgary-flames-1/": {
     "home": "Calgary Flames",
     "away": "Winnipeg Jets",
@@ -192,6 +183,15 @@
     "home": "Vegas Golden Knights",
     "away": "St. Louis Blues",
     "league": "Hockey",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1919-ncaab-uconn-huskies-butler-bulldogs-1/": {
+    "home": "Butler Bulldogs",
+    "away": "UConn Huskies",
+    "league": "NCAAB",
     "time": "",
     "servers": [],
     "resolved_at": null,

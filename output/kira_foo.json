@@ -55,7 +55,7 @@
     "end_iso": "2027-01-02T04:05:00.000Z",
     "date": "Saturday, 02 January 2027",
     "time": "03:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/houston-rockets-vs-dallas-mavericks",
     "servers": []
   },
@@ -67,7 +67,7 @@
     "end_iso": "2027-01-02T05:05:00.000Z",
     "date": "Saturday, 02 January 2027",
     "time": "04:30",
-    "status": "next",
+    "status": "live",
     "event_url": "https://footystreams.st/events/boston-celtics-vs-utah-jazz",
     "servers": []
   },
@@ -384,6 +384,18 @@
     "servers": []
   },
   {
+    "title": "Oklahoma City Thunder Utah Jazz",
+    "category": "Oklahoma City Thunder",
+    "logo": "https://cdn.img4every1.org/team/oklahoma-city-thunder/logo.webp",
+    "start_iso": "2027-01-03T01:00:00.000Z",
+    "end_iso": "2027-01-03T03:35:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "03:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/oklahoma-city-thunder-vs-utah-jazz",
+    "servers": []
+  },
+  {
     "title": "Los Angeles Chargers Kansas City Chiefs",
     "category": "Los Angeles Chargers",
     "logo": "https://cdn.img4every1.org/team/los-angeles-chargers/logo.webp",
@@ -393,6 +405,18 @@
     "time": "03:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/los-angeles-chargers-vs-kansas-city-chiefs",
+    "servers": []
+  },
+  {
+    "title": "Golden State Warriors Brooklyn Nets",
+    "category": "Golden State Warriors",
+    "logo": "https://cdn.img4every1.org/team/golden-state-warriors/logo.webp",
+    "start_iso": "2027-01-03T01:30:00.000Z",
+    "end_iso": "2027-01-03T04:05:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "03:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/golden-state-warriors-vs-brooklyn-nets",
     "servers": []
   },
   {

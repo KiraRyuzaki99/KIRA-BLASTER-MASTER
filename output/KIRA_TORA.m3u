@@ -1,26 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA Sportora - Playlist
 
-#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Semi Finals
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3534236bb.m3u8&name=Sky%20Sports%20F1%20UK
+#EXTINF:-1 group-title="Cricket",10:15 - Sydney Thunder vs Perth Scorchers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
 
-#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Semi Finals
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd3a255b05a.m3u8&name=FOX%20Sports%20507%20AU
-
-#EXTINF:-1 group-title="Darts",02:00 - PDC Darts Paddy Power World Darts Championship Semi Finals
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
-
-#EXTINF:-1 group-title="Snooker",02:00 - World Snooker Championship League Invitation Group 2 Day 1
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F4567c87440.m3u8&name=EuroSport%201%20UK
-
-#EXTINF:-1 group-title="Basketball",08:30 - Illawarra Hawks vs Cairns Taipans
-https://ondemand.st/embed/?id=mm-au-nbl-401875382
-
-#EXTINF:-1 group-title="Basketball",08:30 - Illawarra Hawks vs Cairns Taipans
-https://ondemand.st/embed/?id=nbl%2F2027-01-02%2Fhwk-cns_540p
-
-#EXTINF:-1 group-title="Basketball",08:30 - Illawarra Hawks vs Cairns Taipans
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0278c7d01a.m3u8&name=Sport%205%20Israel
+#EXTINF:-1 group-title="Cricket",10:15 - Sydney Thunder vs Perth Scorchers
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
 
 #EXTINF:-1 group-title="Basketball",10:30 - Adelaide 36ers vs South East Melbourne Phoenix
 https://ondemand.st/embed/?id=mm-au-nbl-401875345
@@ -259,6 +244,12 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60
 #EXTINF:-1 group-title="Basketball",23:30 - Rhode Island vs George Mason
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0ff8b6a8e2.m3u8&name=USA%20Network
 
+#EXTINF:-1 group-title="Basketball",23:30 - Coppin State vs Delaware State
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fda98cf8d61.m3u8&name=ACC%20Network%20USA
+
+#EXTINF:-1 group-title="Basketball",23:30 - Coppin State vs Delaware State
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
+
 #EXTINF:-1 group-title="Basketball",00:00 - Denver Nuggets vs New York Knicks
 https://ondemand.st/embed/?id=m401910242
 
@@ -282,24 +273,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a
 
 #EXTINF:-1 group-title="Basketball",00:00 - Tarleton State vs North Florida
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
-
-#EXTINF:-1 group-title="Basketball",00:00 - Coppin State vs Delaware State
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fda98cf8d61.m3u8&name=ACC%20Network%20USA
-
-#EXTINF:-1 group-title="Basketball",00:00 - Coppin State vs Delaware State
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9a5abf97ee.m3u8&name=ESPNU%20USA
-
-#EXTINF:-1 group-title="Cricket",10:15 - Sydney Thunder vs Perth Scorchers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1f31c3c89a.m3u8&name=Willow%20Cricket
-
-#EXTINF:-1 group-title="Cricket",10:15 - Sydney Thunder vs Perth Scorchers
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9bec686fd0.m3u8&name=Sky%20Sports%20Cricket%20UK
-
-#EXTINF:-1 group-title="Football",10:40 - Sydney FC vs Brisbane Roar FC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Football",10:40 - Sydney FC vs Brisbane Roar FC
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fdc53c01717.m3u8&name=Sky%20Sport%203%20NZ
 
 #EXTINF:-1 group-title="Football",13:30 - Cagliari vs Genoa
 https://ondemand.st/embed/?id=mm-own-6b0a91bce2
@@ -332,22 +305,19 @@ https://ondemand.st/embed/?id=mm-own-a63951acac
 https://ondemand.st/embed/?id=pl%2F2027-01-02%2Fbha-mun_540p
 
 #EXTINF:-1 group-title="Football",14:30 - Brighton & Hove Albion vs Manchester United
+https://ondemand.st/embed/?id=brighton--hove-albion-vs-manchester-united-34603_540p
+
+#EXTINF:-1 group-title="Football",14:30 - Brighton & Hove Albion vs Manchester United
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F0ff8b6a8e2.m3u8&name=USA%20Network
 
 #EXTINF:-1 group-title="Football",14:30 - Brighton & Hove Albion vs Manchester United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F8afdcdd622.m3u8&name=TNT%20Sports%201%20UK
-
-#EXTINF:-1 group-title="Football",14:30 - Brighton & Hove Albion vs Manchester United
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F57497055c3.m3u8&name=DAZN1%20Spain
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ffc64ae2be3.m3u8&name=Sky%20Sport%208%20NZ
 
 #EXTINF:-1 group-title="Football",14:55 - United FC Dubai vs Al Ain
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F040eb25460.m3u8&name=Abu%20Dhabi%20Sports%201%20UAE
 
 #EXTINF:-1 group-title="Football",15:00 - Eibar vs Real Sociedad II
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd5575e3510.m3u8&name=LALIGA%20TV%20Hypermotion
-
-#EXTINF:-1 group-title="Football",15:00 - Maccabi Haifa vs Hapoel Ironi Kiryat Shmona
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F48ee24a049.m3u8&name=Sport%204%20Israel
 
 #EXTINF:-1 group-title="Football",15:00 - Wealdstone vs Aldershot Town
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F52efad77d4.m3u8&name=DAZN%20USA
@@ -550,15 +520,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fb3
 #EXTINF:-1 group-title="Football",17:15 - Levante vs Valencia
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fe3c05f3d87.m3u8&name=DAZN%20LaLiga%202
 
-#EXTINF:-1 group-title="Football",17:30 - Maccabi Netanya vs Hapoel Ramat Gan
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F48ee24a049.m3u8&name=Sport%204%20Israel
-
-#EXTINF:-1 group-title="Football",18:00 - Bnei Sakhnin vs Hapoel Haifa
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1495b0c94b.m3u8&name=5%20STARS%20Israel%20HD
-
-#EXTINF:-1 group-title="Football",18:00 - Hapoel Jerusalem vs Ironi Tiberias
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F7d072bd4ba.m3u8&name=5%20LIVE%20Israel%20HD
-
 #EXTINF:-1 group-title="Football",18:00 - Hassania Agadir vs Amal Tiznit
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F82b7ce3571.m3u8&name=Arryadia
 
@@ -621,9 +582,6 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F88
 
 #EXTINF:-1 group-title="Football",19:30 - Real Valladolid vs Burgos
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd5575e3510.m3u8&name=LALIGA%20TV%20Hypermotion
-
-#EXTINF:-1 group-title="Football",19:30 - Maccabi Petah Tikva vs Beitar Jerusalem
-https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fab8098000b.m3u8&name=Sport%203%20Israel
 
 #EXTINF:-1 group-title="Football",19:30 - AFC Bournemouth vs Aston Villa
 https://ondemand.st/embed/?id=mm-own-b4c9b542a8
@@ -790,6 +748,12 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Faa
 #EXTINF:-1 group-title="Football",22:30 - Sporting CP vs Santa Clara
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff7cf235d3a.m3u8&name=DSports%201%20Argentina
 
+#EXTINF:-1 group-title="Motor-sports",16:00 - 2027 Hartford Snocross – Rounds 3 & 4
+https://sportora.ru/watch/mm-mot-dl-5a635a299e
+
+#EXTINF:-1 group-title="Motor-sports",18:00 - 2027 Tulsa Shootout
+https://sportora.ru/watch/mm-mot-dl-f3bd5576d9
+
 #EXTINF:-1 group-title="Rugby",17:00 - Zebre vs Glasgow
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F267f9c71ba.m3u8&name=Viaplay%20Sports%202%20UK
 
@@ -955,41 +919,50 @@ https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F81
 #EXTINF:-1 group-title="Hockey",23:00 - Princeton Tigers vs UMass Lowell  River Hawks
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F32ff1a6fd2.m3u8&name=NBC%20Sports%20Philadelphia
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - NFL Network
+#EXTINF:-1 group-title="Darts",21:30 - PDC Darts Paddy Power World Darts Championship Semi Finals
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Ff3534236bb.m3u8&name=Sky%20Sports%20F1%20UK
+
+#EXTINF:-1 group-title="Darts",21:30 - PDC Darts Paddy Power World Darts Championship Semi Finals
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2Fd3a255b05a.m3u8&name=FOX%20Sports%20507%20AU
+
+#EXTINF:-1 group-title="Darts",21:30 - PDC Darts Paddy Power World Darts Championship Semi Finals
+https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F60d47ba098.m3u8&name=Sky%20Sports%2B%20UK
+
+#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
 https://ondemand.st/embed/?id=247-nfl-network
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - NFL Network
+#EXTINF:-1 group-title="24/7-streams",12:59 - NFL Network
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F1ac9bf5091.m3u8&name=NFL%20RedZone
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Fox Footy
+#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Footy
 https://ondemand.st/embed/?id=247-247-fox-footy
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Willow
+#EXTINF:-1 group-title="24/7-streams",12:59 - Willow
 https://ondemand.st/embed/?id=247-247-willow
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Fox Cricket
+#EXTINF:-1 group-title="24/7-streams",12:59 - Fox Cricket
 https://ondemand.st/embed/?id=247-247-fox-cricket
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - NHL Network
+#EXTINF:-1 group-title="24/7-streams",12:59 - NHL Network
 https://ondemand.st/embed/?id=247-nhl-network-29780
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Fox League
+#EXTINF:-1 group-title="24/7-streams",12:59 - Fox League
 https://ondemand.st/embed/?id=247-247-fox-league
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - South Park
+#EXTINF:-1 group-title="24/7-streams",12:59 - South Park
 https://ondemand.st/embed/?id=247-247-south-park
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Family Guy
+#EXTINF:-1 group-title="24/7-streams",12:59 - Family Guy
 https://ondemand.st/embed/?id=247-247-family-guy
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - The Simpsons
+#EXTINF:-1 group-title="24/7-streams",12:59 - The Simpsons
 https://ondemand.st/embed/?id=247-247-the-simpsons
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Rally TV
+#EXTINF:-1 group-title="24/7-streams",12:59 - Rally TV
 https://ondemand.st/embed/?id=247-rally-tv
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Tennis Channel
+#EXTINF:-1 group-title="24/7-streams",12:59 - Tennis Channel
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F229d7c7755.m3u8&name=Tennis%20Channel
 
-#EXTINF:-1 group-title="24/7-streams",10:59 - Sky Sports Golf
+#EXTINF:-1 group-title="24/7-streams",12:59 - Sky Sports Golf
 https://ondemand.st/player/hls/?v=542&url=https%3A%2F%2Fmessi.damitv.st%2Fc%2F9f5dca47df.m3u8&name=Sky%20Sports%20Golf

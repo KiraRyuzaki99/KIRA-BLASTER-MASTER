@@ -1,4 +1,13 @@
 {
+  "https://sportshaze.link/watch-2042-boxing-floyd-mayweather-matty-floyd-1/": {
+    "home": "Matty Floyd",
+    "away": "Floyd Mayweather",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1954-premier-league-manchester-united-brighton-hove-albion-1/": {
     "home": "Brighton & Hove Albion",
     "away": "Manchester United",
@@ -29,8 +38,8 @@
   "https://sportshaze.link/watch-1957-premier-league-coventry-city-liverpool-1/": {
     "home": "Liverpool",
     "away": "Coventry City",
-    "league": "Unknown",
-    "time": "",
+    "league": "Premier League",
+    "time": "16:00",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false
@@ -337,6 +346,15 @@
     "away": "Iowa State Cyclones",
     "league": "CFB",
     "time": "01:30",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-2043-ncaab-texas-longhorns-wake-forest-demon-deacons-1/": {
+    "home": "Wake Forest Demon Deacons",
+    "away": "Texas Longhorns",
+    "league": "CFB",
+    "time": "22:00",
     "servers": [],
     "resolved_at": null,
     "ready_hint": false

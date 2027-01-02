@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="",KIRA PPVTV - Playlist
 
-#EXTINF:-1 group-title="Basketball – NBL",Oggi 06:30 - Illawarra Hawks vs. Cairns Taipans [HD | ESPN]
-https://august.ppvtv.icu/embed.html?match=frvd1gi&server=0
-
-#EXTINF:-1 group-title="Basketball – NBL",Oggi 06:30 - Illawarra Hawks vs. Cairns Taipans [SD | ESPN]
-https://august.ppvtv.icu/embed.html?match=frvd1gi&server=1
-
 #EXTINF:-1 group-title="Basketball – NBL",Oggi 08:30 - Adelaide 36ers vs. South East Melbourne Phoenix [HD | ESPN]
 https://august.ppvtv.icu/embed.html?match=f26j5t3&server=0
 
@@ -19,11 +13,17 @@ https://august.ppvtv.icu/embed.html?match=fokyy4w&server=0
 #EXTINF:-1 group-title="Football – Serie A",Oggi 11:30 - Cagliari vs. Genoa [SD | Paramount+]
 https://august.ppvtv.icu/embed.html?match=fokyy4w&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 12:30 - Brighton & Hove Albion vs. Manchester United [HD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 12:30 - Brighton & Hove Albion vs. Manchester United [HD | TNT Sports 1]
 https://august.ppvtv.icu/embed.html?match=f1tmi7f&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 12:30 - Brighton & Hove Albion vs. Manchester United [SD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 12:30 - Brighton & Hove Albion vs. Manchester United [SD | TNT Sports 1]
 https://august.ppvtv.icu/embed.html?match=f1tmi7f&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Oggi 12:30 - Brighton & Hove Albion vs. Manchester United [HD | Stan Sport]
+https://august.ppvtv.icu/embed.html?match=f1tmi7f&server=2
+
+#EXTINF:-1 group-title="Football – Premier League",Oggi 12:30 - Brighton & Hove Albion vs. Manchester United [SD | Stan Sport]
+https://august.ppvtv.icu/embed.html?match=f1tmi7f&server=3
 
 #EXTINF:-1 group-title="Football – LaLiga",Oggi 13:00 - Rayo Vallecano vs. Atlético Madrid [HD | ESPN+]
 https://august.ppvtv.icu/embed.html?match=ficbekd&server=0
@@ -43,35 +43,41 @@ https://august.ppvtv.icu/embed.html?match=fjlcogp&server=0
 #EXTINF:-1 group-title="Football – Serie A",Oggi 14:00 - Torino vs. Venezia [SD | Paramount+]
 https://august.ppvtv.icu/embed.html?match=fjlcogp&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Arsenal vs. Ipswich Town [HD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Arsenal vs. Ipswich Town [HD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=fz9rofd&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Arsenal vs. Ipswich Town [SD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Arsenal vs. Ipswich Town [SD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=fz9rofd&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Brentford vs. Crystal Palace [HD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Brentford vs. Crystal Palace [HD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=f1h2sse4&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Brentford vs. Crystal Palace [SD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Brentford vs. Crystal Palace [SD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=f1h2sse4&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Liverpool vs. Coventry City [HD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Liverpool vs. Coventry City [HD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=fmcdron&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Liverpool vs. Coventry City [SD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Liverpool vs. Coventry City [SD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=fmcdron&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Nottingham Forest vs. Fulham [HD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Nottingham Forest vs. Fulham [HD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=f1ujmdgp&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Nottingham Forest vs. Fulham [SD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Nottingham Forest vs. Fulham [SD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=f1ujmdgp&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Sunderland vs. Hull City [HD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Sunderland vs. Hull City [HD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=fvn79x8&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Sunderland vs. Hull City [SD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Sunderland vs. Hull City [SD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=fvn79x8&server=1
+
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Goal Rush [HD | Stan Sport]
+https://august.ppvtv.icu/embed.html?match=ck670kx&server=0
+
+#EXTINF:-1 group-title="Football – Premier League",Oggi 15:00 - Goal Rush [SD | Stan Sport]
+https://august.ppvtv.icu/embed.html?match=ck670kx&server=1
 
 #EXTINF:-1 group-title="Football – LaLiga",Oggi 15:15 - Levante vs. Valencia [HD | ESPN+]
 https://august.ppvtv.icu/embed.html?match=f1le3fup&server=0
@@ -79,11 +85,17 @@ https://august.ppvtv.icu/embed.html?match=f1le3fup&server=0
 #EXTINF:-1 group-title="Football – LaLiga",Oggi 15:15 - Levante vs. Valencia [SD | ESPN+]
 https://august.ppvtv.icu/embed.html?match=f1le3fup&server=1
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 16:00 - Brest vs. Marseille [HD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 16:00 - Brest vs. Marseille [HD | beIN SPORTS 3]
 https://august.ppvtv.icu/embed.html?match=fays0v8&server=0
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 16:00 - Brest vs. Marseille [SD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 16:00 - Brest vs. Marseille [SD | beIN SPORTS 3]
 https://august.ppvtv.icu/embed.html?match=fays0v8&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 16:00 - Germany vs. Norway [HD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f295052&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 16:00 - Germany vs. Norway [SD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f295052&server=1
 
 #EXTINF:-1 group-title="American Football – College Football",Oggi 17:00 - Oklahoma Sooners at Wisconsin Badgers [HD | ABC]
 https://august.ppvtv.icu/embed.html?match=c1llrg4b&server=0
@@ -115,10 +127,10 @@ https://august.ppvtv.icu/embed.html?match=fr1sp7j&server=0
 #EXTINF:-1 group-title="Football – LaLiga",Oggi 17:30 - Real Sociedad vs. Osasuna [SD | ESPN+]
 https://august.ppvtv.icu/embed.html?match=fr1sp7j&server=1
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 17:30 - AFC Bournemouth vs. Aston Villa [HD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 17:30 - AFC Bournemouth vs. Aston Villa [HD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=f9l09dr&server=0
 
-#EXTINF:-1 group-title="Football – Premier League",Oggi 17:30 - AFC Bournemouth vs. Aston Villa [SD | Premier League]
+#EXTINF:-1 group-title="Football – Premier League",Oggi 17:30 - AFC Bournemouth vs. Aston Villa [SD | Stan Sport]
 https://august.ppvtv.icu/embed.html?match=f9l09dr&server=1
 
 #EXTINF:-1 group-title="Basketball – NBA",Oggi 18:00 - Cleveland Cavaliers vs. Charlotte Hornets [HD | Home]
@@ -144,6 +156,12 @@ https://august.ppvtv.icu/embed.html?match=fvn9u9r&server=0
 
 #EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 18:00 - Montreal Canadiens vs. Florida Panthers [SD | Scripps Sports]
 https://august.ppvtv.icu/embed.html?match=fvn9u9r&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 18:00 - Finland vs. Switzerland [HD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f12o5br8&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 18:00 - Finland vs. Switzerland [SD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f12o5br8&server=1
 
 #EXTINF:-1 group-title="Basketball – College Basketball",Oggi 18:30 - West Virginia Mountaineers at Kansas Jayhawks [HD | CBS]
 https://august.ppvtv.icu/embed.html?match=cyoi864&server=0
@@ -187,28 +205,28 @@ https://august.ppvtv.icu/embed.html?match=fh1675v&server=0
 #EXTINF:-1 group-title="Football – LaLiga",Oggi 20:00 - Espanyol vs. Barcelona [SD | ESPN+]
 https://august.ppvtv.icu/embed.html?match=fh1675v&server=1
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - AS Monaco vs. Nice [HD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - AS Monaco vs. Nice [HD | beIN SPORTS 5]
 https://august.ppvtv.icu/embed.html?match=fex0wmc&server=0
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - AS Monaco vs. Nice [SD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - AS Monaco vs. Nice [SD | beIN SPORTS 5]
 https://august.ppvtv.icu/embed.html?match=fex0wmc&server=1
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Lorient vs. AJ Auxerre [HD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Lorient vs. AJ Auxerre [HD | beIN SPORTS 4]
 https://august.ppvtv.icu/embed.html?match=f18q631c&server=0
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Lorient vs. AJ Auxerre [SD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Lorient vs. AJ Auxerre [SD | beIN SPORTS 4]
 https://august.ppvtv.icu/embed.html?match=f18q631c&server=1
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Toulouse vs. Angers [HD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Toulouse vs. Angers [HD | beIN SPORTS 6]
 https://august.ppvtv.icu/embed.html?match=fkkdmhe&server=0
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Toulouse vs. Angers [SD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Toulouse vs. Angers [SD | beIN SPORTS 6]
 https://august.ppvtv.icu/embed.html?match=fkkdmhe&server=1
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Troyes vs. Stade Rennais [HD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Troyes vs. Stade Rennais [HD | beIN SPORTS 7]
 https://august.ppvtv.icu/embed.html?match=f1lxxzzn&server=0
 
-#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Troyes vs. Stade Rennais [SD | Ligue 1+]
+#EXTINF:-1 group-title="Football – Ligue 1",Oggi 20:00 - Troyes vs. Stade Rennais [SD | beIN SPORTS 7]
 https://august.ppvtv.icu/embed.html?match=f1lxxzzn&server=1
 
 #EXTINF:-1 group-title="American Football – College Football",Oggi 20:30 - Memphis Tigers at Louisiana Tech Bulldogs [HD | ABC]
@@ -228,6 +246,12 @@ https://august.ppvtv.icu/embed.html?match=f9ut7tv&server=0
 
 #EXTINF:-1 group-title="Ice Hockey – NHL",Oggi 20:30 - Edmonton Oilers vs. Detroit Red Wings [SD | DSN]
 https://august.ppvtv.icu/embed.html?match=f9ut7tv&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 20:30 - Czechia vs. Sweden [HD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=fhxzbpo&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 20:30 - Czechia vs. Sweden [SD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=fhxzbpo&server=1
 
 #EXTINF:-1 group-title="Basketball – College Basketball",Oggi 20:45 - Michigan State Spartans at Nebraska Cornhuskers [HD | CBS]
 https://august.ppvtv.icu/embed.html?match=cdwhl7k&server=0
@@ -288,6 +312,12 @@ https://august.ppvtv.icu/embed.html?match=czm4w3j&server=0
 
 #EXTINF:-1 group-title="Basketball – College Basketball",Oggi 23:00 - UCLA Bruins at Maryland Terrapins [SD | FS1]
 https://august.ppvtv.icu/embed.html?match=czm4w3j&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 23:00 - United States vs. Latvia [HD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f6p75gr&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Oggi 23:00 - United States vs. Latvia [SD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f6p75gr&server=1
 
 #EXTINF:-1 group-title="American Football – 24/7 channel",Oggi N/A - NFL Network [HD | NFL Network (ESPN)]
 https://august.ppvtv.icu/embed.html?match=c15q87wa&server=0
@@ -609,6 +639,12 @@ https://august.ppvtv.icu/embed.html?match=c174ythz&server=0
 
 #EXTINF:-1 group-title="Basketball – College Basketball",Domani 01:30 - Auburn Tigers at Texas A&M Aggies [SD | SEC Network]
 https://august.ppvtv.icu/embed.html?match=c174ythz&server=1
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Domani 01:30 - Canada vs. Slovakia [HD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f1lo4711&server=0
+
+#EXTINF:-1 group-title="Ice Hockey – IIHF World Juniors",Domani 01:30 - Canada vs. Slovakia [SD | IIHF World Juniors]
+https://august.ppvtv.icu/embed.html?match=f1lo4711&server=1
 
 #EXTINF:-1 group-title="Basketball – NBA",Domani 02:00 - Sacramento Kings vs. Phoenix Suns [HD | Home]
 https://august.ppvtv.icu/embed.html?match=fooaoe5&server=0

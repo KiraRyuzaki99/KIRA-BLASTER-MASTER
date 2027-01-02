@@ -12,18 +12,6 @@
     "servers": []
   },
   {
-    "title": "Boston Celtics Utah Jazz",
-    "category": "Boston Celtics",
-    "logo": "https://cdn.img4every1.org/team/boston-celtics/logo.webp",
-    "start_iso": "2027-01-02T02:30:00.000Z",
-    "end_iso": "2027-01-02T05:05:00.000Z",
-    "date": "Saturday, 02 January 2027",
-    "time": "04:30",
-    "status": "live",
-    "event_url": "https://footystreams.st/events/boston-celtics-vs-utah-jazz",
-    "servers": []
-  },
-  {
     "title": "Genoa Cagliari",
     "category": "Genoa",
     "logo": "https://cdn.img4every1.org/team/genoa/logo.webp",
@@ -156,6 +144,18 @@
     "servers": []
   },
   {
+    "title": "Olympique Marseille Brest",
+    "category": "Olympique Marseille",
+    "logo": "https://cdn.img4every1.org/team/olympique-marseille/logo.webp",
+    "start_iso": "2027-01-02T16:00:00.000Z",
+    "end_iso": "2027-01-02T18:10:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "18:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/olympique-marseille-vs-brest",
+    "servers": []
+  },
+  {
     "title": "AS Roma Frosinone Calcio",
     "category": "AS Roma",
     "logo": "https://cdn.img4every1.org/team/as-roma/logo.webp",
@@ -165,6 +165,18 @@
     "time": "19:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/roma-vs-frosinone",
+    "servers": []
+  },
+  {
+    "title": "Oklahoma Sooners Wisconsin Badgers",
+    "category": "Oklahoma Sooners",
+    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
+    "start_iso": "2027-01-02T17:00:00.000Z",
+    "end_iso": "2027-01-02T20:10:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "19:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/oklahoma-sooners-vs-wisconsin-badgers",
     "servers": []
   },
   {
@@ -252,6 +264,18 @@
     "servers": []
   },
   {
+    "title": "Nice AS Monaco",
+    "category": "Nice",
+    "logo": "https://cdn.img4every1.org/team/nice/logo.webp",
+    "start_iso": "2027-01-02T20:00:00.000Z",
+    "end_iso": "2027-01-02T22:10:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "22:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/nice-vs-monaco",
+    "servers": []
+  },
+  {
     "title": "Sporting CP Santa Clara",
     "category": "Sporting CP",
     "logo": "https://cdn.img4every1.org/team/sporting-cp/logo.webp",
@@ -261,6 +285,42 @@
     "time": "22:30",
     "status": "next",
     "event_url": "https://footystreams.st/events/sporting-cp-vs-santa-clara",
+    "servers": []
+  },
+  {
+    "title": "Texas Longhorns Wake Forest Demon Deacons",
+    "category": "Texas Longhorns",
+    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
+    "start_iso": "2027-01-02T21:00:00.000Z",
+    "end_iso": "2027-01-03T00:10:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "23:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/texas-longhorns-vs-wake-forest-demon-deacons",
+    "servers": []
+  },
+  {
+    "title": "Memphis Tigers Louisiana Tech Bulldogs",
+    "category": "Memphis Tigers",
+    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
+    "start_iso": "2027-01-02T21:00:00.000Z",
+    "end_iso": "2027-01-03T00:10:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "23:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/memphis-tigers-at-louisiana-tech-bulldogs",
+    "servers": []
+  },
+  {
+    "title": "Ohio Bobcats North Dakota State Bison",
+    "category": "Ohio Bobcats",
+    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
+    "start_iso": "2027-01-02T21:30:00.000Z",
+    "end_iso": "2027-01-03T00:40:00.000Z",
+    "date": "Saturday, 02 January 2027",
+    "time": "23:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/ohio-bobcats-at-north-dakota-state-bison",
     "servers": []
   },
   {
@@ -309,6 +369,18 @@
     "time": "02:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/miami-heat-vs-new-orleans-pelicans",
+    "servers": []
+  },
+  {
+    "title": "Iowa State Cyclones LSU Tigers",
+    "category": "Iowa State Cyclones",
+    "logo": "https://cdn.img4every1.org/league/college-football/logo.webp",
+    "start_iso": "2027-01-03T00:30:00.000Z",
+    "end_iso": "2027-01-03T03:40:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "02:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/iowa-state-cyclones-at-lsu-tigers",
     "servers": []
   },
   {
@@ -372,6 +444,66 @@
     "servers": []
   },
   {
+    "title": "Villarreal Sevilla",
+    "category": "Villarreal",
+    "logo": "https://cdn.img4every1.org/team/villarreal/logo.webp",
+    "start_iso": "2027-01-03T13:00:00.000Z",
+    "end_iso": "2027-01-03T15:10:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "15:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/villarreal-vs-sevilla",
+    "servers": []
+  },
+  {
+    "title": "Chelsea Newcastle United",
+    "category": "Chelsea",
+    "logo": "https://cdn.img4every1.org/team/chelsea/logo.webp",
+    "start_iso": "2027-01-03T14:00:00.000Z",
+    "end_iso": "2027-01-03T16:10:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "16:00",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/chelsea-vs-newcastle",
+    "servers": []
+  },
+  {
+    "title": "Real Madrid Getafe",
+    "category": "Real Madrid",
+    "logo": "https://cdn.img4every1.org/team/real-madrid/logo.webp",
+    "start_iso": "2027-01-03T15:15:00.000Z",
+    "end_iso": "2027-01-03T17:25:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "17:15",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/real-madrid-vs-getafe",
+    "servers": []
+  },
+  {
+    "title": "Racing Santander Athletic Club",
+    "category": "Racing Santander",
+    "logo": "https://cdn.img4every1.org/team/racing-santander/logo.webp",
+    "start_iso": "2027-01-03T17:30:00.000Z",
+    "end_iso": "2027-01-03T19:40:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/racing-santander-vs-athletic-club",
+    "servers": []
+  },
+  {
+    "title": "Málaga Elche CF",
+    "category": "Málaga",
+    "logo": "https://cdn.img4every1.org/team/malaga/logo.webp",
+    "start_iso": "2027-01-03T17:30:00.000Z",
+    "end_iso": "2027-01-03T19:40:00.000Z",
+    "date": "Sunday, 03 January 2027",
+    "time": "19:30",
+    "status": "next",
+    "event_url": "https://footystreams.st/events/malaga-vs-elche",
+    "servers": []
+  },
+  {
     "title": "New York Jets Minnesota Vikings",
     "category": "New York Jets",
     "logo": "https://cdn.img4every1.org/team/new-york-jets/logo.webp",
@@ -429,18 +561,6 @@
     "time": "20:00",
     "status": "next",
     "event_url": "https://footystreams.st/events/buffalo-bills-vs-miami-dolphins",
-    "servers": []
-  },
-  {
-    "title": "Atlanta Falcons New Orleans Saints",
-    "category": "Atlanta Falcons",
-    "logo": "https://cdn.img4every1.org/team/atlanta-falcons/logo.webp",
-    "start_iso": "2027-01-03T18:00:00.000Z",
-    "end_iso": "2027-01-03T21:10:00.000Z",
-    "date": "Sunday, 03 January 2027",
-    "time": "20:00",
-    "status": "next",
-    "event_url": "https://footystreams.st/events/atlanta-falcons-vs-new-orleans-saints",
     "servers": []
   }
 ]

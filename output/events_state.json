@@ -1,46 +1,4 @@
 {
-  "https://sportshaze.link/watch-1938-basketball-orlando-magic-detroit-pistons-1/": {
-    "home": "Detroit Pistons",
-    "away": "Orlando Magic",
-    "league": "Unknown",
-    "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch18.html"
-      }
-    ],
-    "resolved_at": "2027-01-02T03:03:30.818229+00:00",
-    "ready_hint": true
-  },
-  "https://sportshaze.link/watch-1940-basketball-philadelphia-76ers-milwaukee-bucks-1/": {
-    "home": "Milwaukee Bucks",
-    "away": "Philadelphia 76ers",
-    "league": "Unknown",
-    "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch20.html"
-      }
-    ],
-    "resolved_at": "2027-01-02T03:03:30.818260+00:00",
-    "ready_hint": true
-  },
-  "https://sportshaze.link/watch-1941-basketball-dallas-mavericks-houston-rockets-1/": {
-    "home": "Houston Rockets",
-    "away": "Dallas Mavericks",
-    "league": "Unknown",
-    "time": "",
-    "servers": [
-      {
-        "server": "link",
-        "url": "https://streamixsports.blogspot.com/p/ch21.html"
-      }
-    ],
-    "resolved_at": "2027-01-02T03:03:30.818264+00:00",
-    "ready_hint": true
-  },
   "https://sportshaze.link/watch-1942-basketball-boston-celtics-utah-jazz-1/": {
     "home": "Utah Jazz",
     "away": "Boston Celtics",
@@ -52,8 +10,17 @@
         "url": "https://streamixsports.blogspot.com/p/ch22.html"
       }
     ],
-    "resolved_at": "2027-01-02T03:03:30.818266+00:00",
+    "resolved_at": "2027-01-02T04:58:22.503810+00:00",
     "ready_hint": true
+  },
+  "https://sportshaze.link/watch-1921-premier-league-everton-leeds-united-1/": {
+    "home": "Leeds United",
+    "away": "Everton",
+    "league": "Unknown",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
   },
   "https://sportshaze.link/watch-1937-basketball-san-antonio-spurs-washington-wizards-1/": {
     "home": "Washington Wizards",
@@ -64,9 +31,36 @@
     "resolved_at": null,
     "ready_hint": false
   },
+  "https://sportshaze.link/watch-1938-basketball-orlando-magic-detroit-pistons-1/": {
+    "home": "Detroit Pistons",
+    "away": "Orlando Magic",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
   "https://sportshaze.link/watch-1939-basketball-la-clippers-toronto-raptors-1/": {
     "home": "Toronto Raptors",
     "away": "LA Clippers",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1940-basketball-philadelphia-76ers-milwaukee-bucks-1/": {
+    "home": "Milwaukee Bucks",
+    "away": "Philadelphia 76ers",
+    "league": "Basketball",
+    "time": "",
+    "servers": [],
+    "resolved_at": null,
+    "ready_hint": false
+  },
+  "https://sportshaze.link/watch-1941-basketball-dallas-mavericks-houston-rockets-1/": {
+    "home": "Houston Rockets",
+    "away": "Dallas Mavericks",
     "league": "Basketball",
     "time": "",
     "servers": [],
@@ -84,7 +78,7 @@
         "url": "https://streamixsports.blogspot.com/p/ch24.html"
       }
     ],
-    "resolved_at": "2027-01-02T03:03:30.818271+00:00",
+    "resolved_at": "2027-01-02T04:58:22.503845+00:00",
     "ready_hint": true
   },
   "https://sportshaze.link/watch-1943-ncaab-iowa-hawkeyes-notre-dame-fighting-irish-1/": {
@@ -100,15 +94,6 @@
     "home": "Georgia Bulldogs",
     "away": "BYU Cougars",
     "league": "CFB",
-    "time": "",
-    "servers": [],
-    "resolved_at": null,
-    "ready_hint": false
-  },
-  "https://sportshaze.link/watch-1921-premier-league-everton-leeds-united-1/": {
-    "home": "Leeds United",
-    "away": "Everton",
-    "league": "Premier League",
     "time": "",
     "servers": [],
     "resolved_at": null,
